@@ -32,3 +32,4 @@ venv/
 output.pdf
 *.log
 .vscode/
+/main.go
