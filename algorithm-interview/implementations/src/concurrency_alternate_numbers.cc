@@ -6,14 +6,21 @@
 #include <mutex>
 #include <thread>
 int main() {
-    std::mutex mutex; std::condition_variable ready; int next=1;
-    auto print=[&](int parity){
+    std::mutex mutex;
+    std::condition_variable ready;
+    int next = 1;
+    auto print = [&](int parity) {
         for (;;) {
             std::unique_lock<std::mutex> lock(mutex);
-            ready.wait(lock,[&]{return next>10 || next%2==parity;});
-            if (next>10) return;
-            std::cout<<next++<<'\n'; lock.unlock(); ready.notify_all();
+            ready.wait(lock, [&] { return next > 10 || next % 2 == parity; });
+            if (next > 10)
+                return;
+            std::cout << next++ << '\n';
+            lock.unlock();
+            ready.notify_all();
         }
     };
-    std::thread odd(print,1),even(print,0); odd.join(); even.join();
+    std::thread odd(print, 1), even(print, 0);
+    odd.join();
+    even.join();
 }

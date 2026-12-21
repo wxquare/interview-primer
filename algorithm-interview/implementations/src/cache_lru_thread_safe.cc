@@ -10,35 +10,50 @@
 #include <unordered_map>
 #include <utility>
 class ThreadSafeLRU {
-    using Items=std::list<std::pair<int,int>>;
+    using Items = std::list<std::pair<int, int>>;
     const std::size_t capacity_;
     Items items_;
-    std::unordered_map<int,Items::iterator> index_;
+    std::unordered_map<int, Items::iterator> index_;
     std::mutex mutex_;
-public:
-    explicit ThreadSafeLRU(std::size_t capacity):capacity_(capacity){}
+
+  public:
+    explicit ThreadSafeLRU(std::size_t capacity) : capacity_(capacity) {}
     std::optional<int> get(int key) {
         std::lock_guard<std::mutex> lock(mutex_);
-        auto it=index_.find(key);
-        if (it==index_.end()) return std::nullopt;
-        items_.splice(items_.begin(),items_,it->second); return it->second->second;
+        auto it = index_.find(key);
+        if (it == index_.end())
+            return std::nullopt;
+        items_.splice(items_.begin(), items_, it->second);
+        return it->second->second;
     }
-    void put(int key,int value) {
+    void put(int key, int value) {
         std::lock_guard<std::mutex> lock(mutex_);
-        auto it=index_.find(key);
-        if (it!=index_.end()) {
-            it->second->second=value; items_.splice(items_.begin(),items_,it->second); return;
+        auto it = index_.find(key);
+        if (it != index_.end()) {
+            it->second->second = value;
+            items_.splice(items_.begin(), items_, it->second);
+            return;
         }
-        if (!capacity_) return;
-        items_.emplace_front(key,value);
-        try { index_.emplace(key,items_.begin()); }
-        catch (...) { items_.pop_front(); throw; }
-        if (items_.size()>capacity_) { index_.erase(items_.back().first); items_.pop_back(); }
+        if (!capacity_)
+            return;
+        items_.emplace_front(key, value);
+        try {
+            index_.emplace(key, items_.begin());
+        } catch (...) {
+            items_.pop_front();
+            throw;
+        }
+        if (items_.size() > capacity_) {
+            index_.erase(items_.back().first);
+            items_.pop_back();
+        }
     }
 };
 int main() {
     ThreadSafeLRU cache(4);
-    std::thread a([&]{cache.put(1,10);});
-    std::thread b([&]{cache.put(2,20);});
-    a.join(); b.join(); std::cout<<cache.get(1).value_or(-1)<<'\n';
+    std::thread a([&] { cache.put(1, 10); });
+    std::thread b([&] { cache.put(2, 20); });
+    a.join();
+    b.join();
+    std::cout << cache.get(1).value_or(-1) << '\n';
 }

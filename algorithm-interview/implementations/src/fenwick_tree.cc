@@ -8,24 +8,26 @@
 - 初始化：根据给定数组的长度构建初始的树状数组结构。
 - 单点更新：将指定位置的元素进行更新，并相应地更新树状数组中的节点值。
 - 前缀和计算：计算数组的前缀和，即从起始位置到指定索引位置的元素之和。
-- 区间和计算：计算指定区间的元素之和，通过巧妙地利用前缀和的性质，可以在 O(logn) 的时间复杂度内完成计算。
+- 区间和计算：计算指定区间的元素之和，通过巧妙地利用前缀和的性质，可以在 O(logn)
+的时间复杂度内完成计算。
 
-总结起来，树状数组是一种用于高效处理前缀和（或区间和）的数据结构，适用于需要频繁更新和查询前缀和的场景。它的时间复杂度为 O(logn)，相较于其他数据结构（如线段树）具有较低的实现复杂度和较小的空间开销
+总结起来，树状数组是一种用于高效处理前缀和（或区间和）的数据结构，适用于需要频繁更新和查询前缀和的场景。它的时间复杂度为
+O(logn)，相较于其他数据结构（如线段树）具有较低的实现复杂度和较小的空间开销
 
 https://www.bilibili.com/video/BV1ce411u7qP/?spm_id_from=333.337.search-card.all.click&vd_source=04e82c25f6ff3d6a1a08a7f1c343987c
 
 */
 
-#include <vector>
 #include <iostream>
+#include <vector>
 
 using namespace std;
 
 class FenwickTree {
-public:
+  public:
     vector<int> tree;
 
-public:
+  public:
     FenwickTree(int size) {
         tree.resize(size + 1, 0);
     }
@@ -34,7 +36,7 @@ public:
     void update(int index, int val) {
         while (index < tree.size()) {
             tree[index] += val;
-            index += index & -index;  //lowbit(x)
+            index += index & -index; // lowbit(x)
         }
     }
 
@@ -54,17 +56,14 @@ public:
     }
 };
 
-int main(){
+int main() {
     FenwickTree ft(6);
-    for(int i=1;i<=6;i++){
-        ft.update(i,i);
+    for (int i = 1; i <= 6; i++) {
+        ft.update(i, i);
     }
 
-    for(int i=1;i<=6;i++){
+    for (int i = 1; i <= 6; i++) {
         std::cout << ft.tree[i] << std::endl;
     }
     // std::cout << ft.getPrefixSum(3) << std::endl;
 }
-
-
-

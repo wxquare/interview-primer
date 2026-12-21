@@ -1,7 +1,7 @@
-#include <vector>
-#include <unordered_map>
-#include <queue>
 #include <iostream>
+#include <queue>
+#include <unordered_map>
+#include <vector>
 using namespace std;
 
 /*
@@ -10,33 +10,33 @@ using namespace std;
     3. 最经典的问题是课程表问题
 */
 
-vector<int> topoSort(int n,vector<vector<int>>& edges){
-    unordered_map<int,vector<int>> g;
-    vector<int> in(n,0);
-    for(auto e : edges){
-        int u = e[0],v = e[1];
+vector<int> topoSort(int n, vector<vector<int>> &edges) {
+    unordered_map<int, vector<int>> g;
+    vector<int> in(n, 0);
+    for (auto e : edges) {
+        int u = e[0], v = e[1];
         in[v]++;
         g[u].push_back(v);
     }
     queue<int> q;
-    for(int i=0;i<n;i++){
-        if(in[i] == 0){
+    for (int i = 0; i < n; i++) {
+        if (in[i] == 0) {
             q.push(i);
         }
     }
     vector<int> ans;
-    while(q.empty()){
+    while (q.empty()) {
         int u = q.front();
         q.pop();
         ans.push_back(u);
-        for(int v : g[u]){
+        for (int v : g[u]) {
             in[v]--;
-            if(in[v] == 0){
+            if (in[v] == 0) {
                 q.push(v);
             }
         }
     }
-    if(ans.size() != n){
+    if (ans.size() != n) {
         std::cout << "has cycles" << std::endl;
         return {};
     }

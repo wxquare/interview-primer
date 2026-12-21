@@ -1,6 +1,6 @@
 #include <iostream>
-#include <vector>
 #include <queue>
+#include <vector>
 using namespace std;
 
 const int INF = 1e9;
@@ -10,11 +10,11 @@ struct Edge {
     int capacity;
     int flow;
     int rev; // 反向边在vector中的下标
-    Edge(int t,int c,int f,int r):to(t),capacity(c),flow(f),rev(r){}
+    Edge(int t, int c, int f, int r) : to(t), capacity(c), flow(f), rev(r) {}
 };
 
 class Dinic {
-public:
+  public:
     int n; // 图中顶点的数量
     vector<vector<Edge>> graph;
     vector<int> level; // 层次图
@@ -40,7 +40,7 @@ public:
             int u = q.front();
             q.pop();
 
-            for (const Edge& e : graph[u]) {
+            for (const Edge &e : graph[u]) {
                 if (level[e.to] < 0 && e.flow < e.capacity) {
                     level[e.to] = level[u] + 1;
                     q.push(e.to);
@@ -52,9 +52,10 @@ public:
     }
 
     int dfs(int u, int t, int f) {
-        if (u == t) return f;
+        if (u == t)
+            return f;
 
-        for (Edge& e : graph[u]) {
+        for (Edge &e : graph[u]) {
             if (e.capacity > e.flow && level[e.to] == level[u] + 1) {
                 int d = dfs(e.to, t, min(f, e.capacity - e.flow));
                 if (d > 0) {

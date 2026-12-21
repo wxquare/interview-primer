@@ -5,12 +5,37 @@
 #include <stack>
 #include <stdexcept>
 class StackQueue {
-    std::stack<int> input_,output_;
-    void prepare() { if (output_.empty()) while (!input_.empty()) { output_.push(input_.top()); input_.pop(); } }
-public:
-    void push(int value) { input_.push(value); }
-    int front() { prepare(); if (output_.empty()) throw std::out_of_range("empty queue"); return output_.top(); }
-    int pop() { int value=front(); output_.pop(); return value; }
-    bool empty() const { return input_.empty()&&output_.empty(); }
+    std::stack<int> input_, output_;
+    void prepare() {
+        if (output_.empty())
+            while (!input_.empty()) {
+                output_.push(input_.top());
+                input_.pop();
+            }
+    }
+
+  public:
+    void push(int value) {
+        input_.push(value);
+    }
+    int front() {
+        prepare();
+        if (output_.empty())
+            throw std::out_of_range("empty queue");
+        return output_.top();
+    }
+    int pop() {
+        int value = front();
+        output_.pop();
+        return value;
+    }
+    bool empty() const {
+        return input_.empty() && output_.empty();
+    }
 };
-int main() { StackQueue queue; queue.push(1); queue.push(2); std::cout<<queue.pop()<<'\n'; }
+int main() {
+    StackQueue queue;
+    queue.push(1);
+    queue.push(2);
+    std::cout << queue.pop() << '\n';
+}

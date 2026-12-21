@@ -2,16 +2,14 @@
 #include <vector>
 using namespace std;
 
-
-
 // 节点数量为n
 // 无向图
-vector<int> lca(int n,vector<vector<int>>& edges,vector<vector<int>>& queries){
+vector<int> lca(int n, vector<vector<int>> &edges, vector<vector<int>> &queries) {
 
     // build graph
     vector<vector<int>> g(n);
-    for(auto e : edges){
-        int v = e[0],u = e[1];
+    for (auto e : edges) {
+        int v = e[0], u = e[1];
         g[v].push_back(u);
         g[u].push_back(v);
     }
@@ -19,15 +17,11 @@ vector<int> lca(int n,vector<vector<int>>& edges,vector<vector<int>>& queries){
     int m = 32 - __builtin_clz(n);
     // traverse
     vector<int> depth(n);
-    vector<vector<int>> pa(n,vector<int>(n,-1));
-
+    vector<vector<int>> pa(n, vector<int>(n, -1));
 }
 
-
-
-
 const int MAXN = 10005; // 最大节点数
-const int LOGN = 14;   // 2^14 > MAXN，用于预处理
+const int LOGN = 14;    // 2^14 > MAXN，用于预处理
 
 vector<int> tree[MAXN]; // 树的邻接表
 int parent[MAXN][LOGN]; // parent[i][j] 表示节点i的2^j级祖先

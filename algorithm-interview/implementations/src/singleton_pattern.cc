@@ -3,11 +3,17 @@
 // 运行：g++ -std=c++17 singleton_pattern.cc -o singleton && ./singleton
 #include <iostream>
 class Singleton {
-    Singleton()=default;
-    ~Singleton()=default;
-public:
-    Singleton(const Singleton&)=delete;
-    Singleton& operator=(const Singleton&)=delete;
-    static Singleton* getInstance() { static Singleton instance; return &instance; }
+    Singleton() = default;
+    ~Singleton() = default;
+
+  public:
+    Singleton(const Singleton &) = delete;
+    Singleton &operator=(const Singleton &) = delete;
+    static Singleton *getInstance() {
+        static Singleton instance;
+        return &instance;
+    }
 };
-int main() { std::cout<<std::boolalpha<<(Singleton::getInstance()==Singleton::getInstance())<<'\n'; }
+int main() {
+    std::cout << std::boolalpha << (Singleton::getInstance() == Singleton::getInstance()) << '\n';
+}

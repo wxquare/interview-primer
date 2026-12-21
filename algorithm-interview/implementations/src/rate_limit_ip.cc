@@ -11,26 +11,37 @@
 #include <string>
 #include <unordered_map>
 class IpRateLimiter {
-    using Clock=std::chrono::steady_clock;
-    std::unordered_map<std::string,std::deque<Clock::time_point>> requests_;
+    using Clock = std::chrono::steady_clock;
+    std::unordered_map<std::string, std::deque<Clock::time_point>> requests_;
     std::mutex mutex_;
-public:
-    bool allow(const std::string& ip) {
-        if (ip.empty()) throw std::invalid_argument("empty IP");
+
+  public:
+    bool allow(const std::string &ip) {
+        if (ip.empty())
+            throw std::invalid_argument("empty IP");
         std::lock_guard<std::mutex> lock(mutex_);
-        auto now=Clock::now(); auto& times=requests_[ip];
-        while (!times.empty() && times.front()<=now-std::chrono::seconds(1)) times.pop_front();
-        if (times.size()>=10) return false;
-        times.push_back(now); return true;
+        auto now = Clock::now();
+        auto &times = requests_[ip];
+        while (!times.empty() && times.front() <= now - std::chrono::seconds(1))
+            times.pop_front();
+        if (times.size() >= 10)
+            return false;
+        times.push_back(now);
+        return true;
     }
     void cleanup_idle() {
-        std::lock_guard<std::mutex> lock(mutex_); auto cutoff=Clock::now()-std::chrono::seconds(1);
-        for (auto it=requests_.begin();it!=requests_.end();) {
-            if (it->second.empty() || it->second.back()<=cutoff) it=requests_.erase(it); else ++it;
+        std::lock_guard<std::mutex> lock(mutex_);
+        auto cutoff = Clock::now() - std::chrono::seconds(1);
+        for (auto it = requests_.begin(); it != requests_.end();) {
+            if (it->second.empty() || it->second.back() <= cutoff)
+                it = requests_.erase(it);
+            else
+                ++it;
         }
     }
 };
 int main() {
     IpRateLimiter limiter;
-    for (int i=0;i<11;++i) std::cout<<std::boolalpha<<limiter.allow("127.0.0.1")<<'\n';
+    for (int i = 0; i < 11; ++i)
+        std::cout << std::boolalpha << limiter.allow("127.0.0.1") << '\n';
 }

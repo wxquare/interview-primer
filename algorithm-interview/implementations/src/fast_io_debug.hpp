@@ -8,7 +8,7 @@ inline void fast_io() {
 }
 
 #ifdef LOCAL
-  #define debug(value) (std::cerr << #value << " = " << (value) << '\n')
+#define debug(value) (std::cerr << #value << " = " << (value) << '\n')
 #else
-  #define debug(value) ((void)0)
+#define debug(value) ((void)0)
 #endif

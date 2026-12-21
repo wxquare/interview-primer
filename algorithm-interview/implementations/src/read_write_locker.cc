@@ -2,19 +2,18 @@
 #include <mutex>
 
 class rw_lock {
-private:
+  private:
     std::mutex mtx;
-    std::condition_variable cv1; //block by a writer
-    std::condition_variable cv2; //block by a reader
+    std::condition_variable cv1; // block by a writer
+    std::condition_variable cv2; // block by a reader
     int waiteForWrite;
     int waiteForRead;
     int reading;
-    enum {
-        RLOCK, WLOCK, NOLOCK
-    };
+    enum { RLOCK, WLOCK, NOLOCK };
     int state;
-public:
-    //first write.
+
+  public:
+    // first write.
     void r_lock() {
         std::unique_lock<std::mutex> lck(mtx);
         while (state == WLOCK || waiteForWrite != 0) {
@@ -34,7 +33,7 @@ public:
         }
     }
 
-    //request write lock
+    // request write lock
     void w_lock() {
         std::unique_lock<std::mutex> lck(mtx);
         while (state == RLOCK || state == WLOCK) {
@@ -49,5 +48,4 @@ public:
         state = NOLOCK;
         cv1.notify_all();
     }
-
 };
