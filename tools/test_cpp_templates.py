@@ -7,7 +7,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IMPLEMENTATION_ROOT = ROOT / "algorithm-interview" / "implementations" / "src"
-EXAMPLE_ROOT = ROOT / "system-design-interview" / "examples" / "src"
 FAILING_TEMPLATES = (
     "c_string_operations.cc",
     "digit_dp.cc",
@@ -82,7 +81,7 @@ int main() {
     assert(cstring_ops::length(destination) == 6);
     assert(cstring_ops::compare(destination, "hello!") == 0);
 }
-""", root=EXAMPLE_ROOT))
+"""))
 
     def test_integer_conversion(self):
         compile_and_run(include_driver("integer_conversion.cc", r"""
@@ -97,7 +96,7 @@ int main() {
     assert(integer_conversion::format(-255, 16) == "-ff");
     assert(integer_conversion::format(10, 2) == "1010");
 }
-""", root=EXAMPLE_ROOT))
+"""))
 
     def test_valid_sudoku(self):
         compile_and_run(include_driver("interview_valid_sudoku.cc", r"""

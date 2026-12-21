@@ -642,10 +642,10 @@
 
 ##### 面经扩展
 
-- **[AI-127](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-127)** · 高准确性场景下如何控制幻觉？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
-- **[AI-128](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-128)** · 幻觉率与引用错误率如何衡量？业务上能接受多少？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
-- **[AI-129](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-129)** · 如何定义幻觉与引用错误？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
-- **[AI-133](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-133)** · 如何评估生成内容的真实性？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-127** · 高准确性场景下如何控制幻觉？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-128** · 幻觉率与引用错误率如何衡量？业务上能接受多少？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-129** · 如何定义幻觉与引用错误？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-133** · 如何评估生成内容的真实性？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="q-6"></a>
 
@@ -816,7 +816,7 @@ Temperature 为零仍有差异，应记录哪些版本和输入？
 
 ##### 面经扩展
 
-- **[AI-010](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-010)** · 模型选型时，如何权衡能力、稳定性和成本？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-010** · 模型选型时，如何权衡能力、稳定性和成本？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
 
 <a id="q-10"></a>
 
@@ -891,7 +891,7 @@ Qwen3 报告描述多阶段预训练与推理/非推理相关后训练，具体�
 
 ##### 面经来源
 
-- **[AI-170](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-170)** · Qwen 系列模型的架构与训练方法是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-170** · Qwen 系列模型的架构与训练方法是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-12"></a>
 
@@ -932,7 +932,7 @@ GRPO 对同题多条采样的奖励做组内相对优势，通常不训练独立
 
 ##### 面经来源
 
-- **[AI-181](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-181)** · PPO、DPO、GRPO 的主要区别是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-181** · PPO、DPO、GRPO 的主要区别是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-13"></a>
 
@@ -973,7 +973,7 @@ DPO 训练有哪些注意事项？ 回答时明确所用版本、输入假设与
 
 ##### 面经来源
 
-- **[AI-182](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-182)** · DPO 训练有哪些注意事项？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-182** · DPO 训练有哪些注意事项？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-14"></a>
 
@@ -1014,7 +1014,7 @@ Actor 用 ρ_t=πθ(a_t|s_t)/πold(a_t|s_t)，最大化 E[min(ρA,clip(ρ,1-ε,1
 
 ##### 面经来源
 
-- **[AI-183](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-183)** · PPO 优势函数如何计算？Critic 如何更新？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-183** · PPO 优势函数如何计算？Critic 如何更新？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-15"></a>
 
@@ -1055,7 +1055,7 @@ PPO 的 old policy 用于重要性比和单次更新控制，reference policy �
 
 ##### 面经来源
 
-- **[AI-184](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-184)** · PPO 中 KL 散度起什么作用？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-184** · PPO 中 KL 散度起什么作用？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="q-16"></a>
 
@@ -1096,7 +1096,7 @@ GRPO 不在定义上要求冷启动 SFT。若基础策略几乎不能产生有�
 
 ##### 面经来源
 
-- **[AI-185](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-185)** · 奖励函数如何设计？GRPO 前是否需要冷启动？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-185** · 奖励函数如何设计？GRPO 前是否需要冷启动？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-17"></a>
 
@@ -1137,7 +1137,7 @@ one-hot 标签下交叉熵为什么退化成正确类别的负 log 概率？
 
 ##### 面经来源
 
-- **[AI-186](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-186)** · 熵、交叉熵、KL 散度有什么联系与区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-186** · 熵、交叉熵、KL 散度有什么联系与区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-18"></a>
 
@@ -1178,7 +1178,7 @@ MSE 并非数学上不能分类：one-hot 概率的平方误差对应 Brier 类�
 
 ##### 面经来源
 
-- **[AI-187](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-187)** · 分类任务为什么通常不使用 MSE 作为损失函数？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-187** · 分类任务为什么通常不使用 MSE 作为损失函数？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-19"></a>
 
@@ -1219,7 +1219,7 @@ SFT 对目标 Token 做交叉熵并正确 shift/mask，偏好目标用成对相�
 
 ##### 面经来源
 
-- **[AI-188](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-188)** · 微调 Qwen 时如何选择训练阶段与 Loss？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-188** · 微调 Qwen 时如何选择训练阶段与 Loss？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="topic-12"></a>
 
@@ -1264,7 +1264,7 @@ SFT 对目标 Token 做交叉熵并正确 shift/mask，偏好目标用成对相�
 
 ##### 面经来源
 
-- **[AI-196](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-196)** · 词表超过 10 万 Token 时，Softmax 有哪些加速方法？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-196** · 词表超过 10 万 Token 时，Softmax 有哪些加速方法？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-21"></a>
 
@@ -1305,7 +1305,7 @@ FlashAttention 还维护输出累加器 o'=o exp(m-m')+Σ_b exp(s-m')v。初始�
 
 ##### 面经来源
 
-- **[AI-197](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-197)** · 如何处理 Softmax 数值稳定性？Online Softmax 的原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%A3%9E%E8%85%BE-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-197** · 如何处理 Softmax 数值稳定性？Online Softmax 的原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%A3%9E%E8%85%BE-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-22"></a>
 
@@ -1348,7 +1348,7 @@ NVFP4 用 E2M1 浮点编码，典型表示 x≈q_E2M1×s_block×s_global；基�
 
 ##### 面经来源
 
-- **[AI-202](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-202)** · NV FP4 如何量化？缩放因子维度和存储格式如何设计？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-202** · NV FP4 如何量化？缩放因子维度和存储格式如何设计？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="topic-29"></a>
 
@@ -1388,7 +1388,7 @@ NVFP4 用 E2M1 浮点编码，典型表示 x≈q_E2M1×s_block×s_global；基�
 
 ##### 面经来源
 
-- **[AI-156](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-156)** · 大模型是如何训练出来的？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-156** · 大模型是如何训练出来的？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-24"></a>
 
@@ -1422,7 +1422,7 @@ Decoder 都有 Cross-Attention；训练并行就等于生成并行；混用原�
 
 ##### 面经来源
 
-- **[AI-157](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-157)** · Transformer 的整体架构是什么？Encoder 与 Decoder 分别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-157** · Transformer 的整体架构是什么？Encoder 与 Decoder 分别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-25"></a>
 
@@ -1456,7 +1456,7 @@ Tokenizer 把文本转成词表 ID，模型输出 ID 后再解码。常用 BPE�
 
 ##### 面经来源
 
-- **[AI-158](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-158)** · 大模型分词器是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-158** · 大模型分词器是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-26"></a>
 
@@ -1492,7 +1492,7 @@ Token 向量等同文档向量；默认等同线上；忽略编码器迁移。
 
 ##### 面经来源
 
-- **[AI-159](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-159)** · Embedding 是什么？项目使用了什么模型？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-159** · Embedding 是什么？项目使用了什么模型？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-27"></a>
 
@@ -1526,7 +1526,7 @@ Token 向量等同文档向量；默认等同线上；忽略编码器迁移。
 
 ##### 面经来源
 
-- **[AI-160](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-160)** · 为什么多头注意力能提升表达能力？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-160** · 为什么多头注意力能提升表达能力？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-28"></a>
 
@@ -1560,7 +1560,7 @@ Softmax 维度错；忘缩放；把 mask 当授权；忽略缓存偏移和全掩
 
 ##### 面经来源
 
-- **[AI-161](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-161)** · Self-Attention 如何实现？为什么拆成 Q、K、V？如何计算？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
+- **AI-161** · Self-Attention 如何实现？为什么拆成 Q、K、V？如何计算？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
 
 <a id="q-29"></a>
 
@@ -1594,7 +1594,7 @@ K=V 仍能计算注意力，为何不等于原模型？
 
 ##### 面经来源
 
-- **[AI-162](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-162)** · QKV 中 K 起什么作用？能否省略 K，直接使用 V？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
+- **AI-162** · QKV 中 K 起什么作用？能否省略 K，直接使用 V？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-30"></a>
 
@@ -1628,7 +1628,7 @@ MLA 为何还需要单独处理部分 RoPE 表示？
 
 ##### 面经来源
 
-- **[AI-163](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-163)** · MHA、GQA、MLA 的设计思路与差异是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
+- **AI-163** · MHA、GQA、MLA 的设计思路与差异是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
 
 <a id="q-31"></a>
 
@@ -1662,7 +1662,7 @@ RMSNorm 就是 LayerNorm 改名；无条件更稳定更快；无需训练直接�
 
 ##### 面经来源
 
-- **[AI-164](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-164)** · 为什么使用 RMSNorm？与 LayerNorm 有什么差异？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-164** · 为什么使用 RMSNorm？与 LayerNorm 有什么差异？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-32"></a>
 
@@ -1696,7 +1696,7 @@ BatchNorm 通常训练用批统计、推理用运行统计，受批组成和小�
 
 ##### 面经来源
 
-- **[AI-165](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-165)** · BatchNorm、LayerNorm、RMSNorm 有什么区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
+- **AI-165** · BatchNorm、LayerNorm、RMSNorm 有什么区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-33"></a>
 
@@ -1730,7 +1730,7 @@ RoPE 无限制外推；位置窗口等同有效记忆；忽略缓存位置。
 
 ##### 面经来源
 
-- **[AI-166](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-166)** · 常见位置编码有哪些？各有什么特点？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
+- **AI-166** · 常见位置编码有哪些？各有什么特点？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-34"></a>
 
@@ -1764,7 +1764,7 @@ Encoder-decoder 显式编码源输入，再通过 Cross-Attention 生成，适�
 
 ##### 面经来源
 
-- **[AI-167](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-167)** · 为什么 Decoder-only 架构比 Encoder-decoder 更流行？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
+- **AI-167** · 为什么 Decoder-only 架构比 Encoder-decoder 更流行？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%99%BE%E5%BA%A6-ai-infra-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-35"></a>
 
@@ -1798,7 +1798,7 @@ LLaMA 与 BERT 有什么不同？ 说明理论机制、具体假设、实现取�
 
 ##### 面经来源
 
-- **[AI-168](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-168)** · LLaMA 与 BERT 有什么不同？ · [原文](https://www.nowcoder.com/feed/main/detail/c4d67691c5dd4c709d9be7b46e0f1f1d)
+- **AI-168** · LLaMA 与 BERT 有什么不同？ · [原文](https://www.nowcoder.com/feed/main/detail/c4d67691c5dd4c709d9be7b46e0f1f1d)
 
 <a id="q-36"></a>
 
@@ -1832,7 +1832,7 @@ T5 是 Encoder-only；GPT-2 有独立 Encoder；掩码目标一概相同。
 
 ##### 面经来源
 
-- **[AI-169](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-169)** · T5 与 GPT-2 在架构上有什么差异？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
+- **AI-169** · T5 与 GPT-2 在架构上有什么差异？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
 
 <a id="q-37"></a>
 
@@ -1866,7 +1866,7 @@ MoE 仍需保存或分布承载专家权重，增加负载均衡、专家通信�
 
 ##### 面经来源
 
-- **[AI-171](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-171)** · MoE 与 Dense 模型有什么区别？各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/13208853f0324dcea5d3c081933bf5da)
+- **AI-171** · MoE 与 Dense 模型有什么区别？各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/13208853f0324dcea5d3c081933bf5da)
 
 <a id="q-38"></a>
 
@@ -1900,7 +1900,7 @@ MoE 仍需保存或分布承载专家权重，增加负载均衡、专家通信�
 
 ##### 面经来源
 
-- **[AI-172](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-172)** · 多轮 Agent 对话中，Attention 有哪些局限？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-172** · 多轮 Agent 对话中，Attention 有哪些局限？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-39"></a>
 
@@ -1934,7 +1934,7 @@ SFT 可对助手调用与回答施加监督，工具结果通常作为条件而�
 
 ##### 面经来源
 
-- **[AI-173](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-173)** · Function Calling 能力如何训练？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-173** · Function Calling 能力如何训练？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-40"></a>
 
@@ -1968,7 +1968,7 @@ SFT 的流程是什么？数据集如何构建与筛选？ 说明理论机制、
 
 ##### 面经来源
 
-- **[AI-174](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-174)** · SFT 的流程是什么？数据集如何构建与筛选？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-174** · SFT 的流程是什么？数据集如何构建与筛选？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-41"></a>
 
@@ -2002,7 +2002,7 @@ SFT 不算后训练；统一固定顺序；一个 reward 代表全部能力。
 
 ##### 面经来源
 
-- **[AI-175](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-175)** · SFT 后的 Post-Training 包含哪些方法？各自优化什么目标？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-175** · SFT 后的 Post-Training 包含哪些方法？各自优化什么目标？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-42"></a>
 
@@ -2036,7 +2036,7 @@ LoRA 不需基础权重；永远必须或永远无需 Adapter；量化合并天�
 
 ##### 面经来源
 
-- **[AI-176](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-176)** · LoRA 原理是什么？推理时是否仍需加载额外 Adapter？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-176** · LoRA 原理是什么？推理时是否仍需加载额外 Adapter？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-43"></a>
 
@@ -2070,7 +2070,7 @@ Prompt Tuning 等同手写 Prompt；参数少必然好；忽略服务接口。
 
 ##### 面经来源
 
-- **[AI-177](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-177)** · LoRA 与 Prompt Tuning 有什么区别？分别适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-177** · LoRA 与 Prompt Tuning 有什么区别？分别适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-44"></a>
 
@@ -2104,7 +2104,7 @@ LoRA 与全参 SFT 如何选择？小模型 SFT 与大模型 LoRA 效果如何�
 
 ##### 面经来源
 
-- **[AI-178](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-178)** · LoRA 与全参 SFT 如何选择？小模型 SFT 与大模型 LoRA 效果如何比较？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-178** · LoRA 与全参 SFT 如何选择？小模型 SFT 与大模型 LoRA 效果如何比较？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="q-45"></a>
 
@@ -2138,7 +2138,7 @@ LoRA 与全参 SFT 如何选择？小模型 SFT 与大模型 LoRA 效果如何�
 
 ##### 面经来源
 
-- **[AI-179](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-179)** · 中文领域做 Instruction Tuning，需要注意哪些数据问题？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-179** · 中文领域做 Instruction Tuning，需要注意哪些数据问题？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-46"></a>
 
@@ -2172,7 +2172,7 @@ LoRA 与全参 SFT 如何选择？小模型 SFT 与大模型 LoRA 效果如何�
 
 ##### 面经来源
 
-- **[AI-180](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-180)** · 模型微调过拟合时如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-180** · 模型微调过拟合时如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="domain-2"></a>
 
@@ -2565,7 +2565,7 @@ TCP 分片当事件；断线当取消；只有增量无终态。
 
 ##### 面经来源
 
-- **[AI-060](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-060)** · 提示词模板是如何构建的？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
+- **AI-060** · 提示词模板是如何构建的？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
 
 <a id="q-58"></a>
 
@@ -2607,7 +2607,7 @@ TCP 分片当事件；断线当取消；只有增量无终态。
 
 ##### 面经来源
 
-- **[AI-061](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-061)** · 编写 Prompt 时有哪些实践经验或设计原则？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-061** · 编写 Prompt 时有哪些实践经验或设计原则？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="q-59"></a>
 
@@ -2649,7 +2649,7 @@ CoT 是什么？为什么有效？有什么缺点？ 先解释理论，再结合
 
 ##### 面经来源
 
-- **[AI-062](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-062)** · CoT 是什么？为什么有效？有什么缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-062** · CoT 是什么？为什么有效？有什么缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-60"></a>
 
@@ -2691,7 +2691,7 @@ CoT 与 ReAct 二选一；只有标签没有执行；将概念相似等同逐行
 
 ##### 面经来源
 
-- **[AI-063](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-063)** · ReAct 与 CoT 有什么区别？各适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
+- **AI-063** · ReAct 与 CoT 有什么区别？各适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
 
 <a id="q-61"></a>
 
@@ -2731,7 +2731,7 @@ T=0 保证正确与确定；top-p 按数量截取；所有后端都支持全部�
 
 ##### 面经来源
 
-- **[AI-064](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-064)** · Temperature、top-p、top-k 分别是什么？不同场景如何设置？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-064** · Temperature、top-p、top-k 分别是什么？不同场景如何设置？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-62"></a>
 
@@ -2773,7 +2773,7 @@ Langfuse 可管理 Prompt 版本、数据集和实验对照；它提供评测基
 
 ##### 面经来源
 
-- **[AI-065](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-065)** · Prompt 如何迭代优化？如何验证优化效果？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
+- **AI-065** · Prompt 如何迭代优化？如何验证优化效果？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
 
 <a id="topic-23"></a>
 
@@ -2821,7 +2821,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-066](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-066)** · Coding Agent 如何做会话管理与上下文管理？Token 如何计算，为什么这样算？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
+- **AI-066** · Coding Agent 如何做会话管理与上下文管理？Token 如何计算，为什么这样算？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
 
 <a id="q-64"></a>
 
@@ -2861,7 +2861,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-067](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-067)** · 上下文越来越长，超过模型限制时有哪些处理方法？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-067** · 上下文越来越长，超过模型限制时有哪些处理方法？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-65"></a>
 
@@ -2901,7 +2901,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-068](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-068)** · 压缩上下文时保留哪些信息？如何判断哪些内容可以丢弃？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-068** · 压缩上下文时保留哪些信息？如何判断哪些内容可以丢弃？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-66"></a>
 
@@ -2941,7 +2941,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-069](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-069)** · 压缩后如何判断没有破坏当前任务？有什么校验标准？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-069** · 压缩后如何判断没有破坏当前任务？有什么校验标准？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-67"></a>
 
@@ -2981,7 +2981,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-070](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-070)** · 任务摘要、文件摘要、过程笔记如何生成和维护，避免关键内容被压掉？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-070** · 任务摘要、文件摘要、过程笔记如何生成和维护，避免关键内容被压掉？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-68"></a>
 
@@ -3021,7 +3021,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-071](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-071)** · 压缩摘要遗漏关键约束并导致后续出错时，如何发现和纠正？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-071** · 压缩摘要遗漏关键约束并导致后续出错时，如何发现和纠正？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-69"></a>
 
@@ -3061,7 +3061,7 @@ Token 按目标模型 tokenizer 和多模态规则计数，实际输入还含消
 
 ##### 面经来源
 
-- **[AI-072](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-072)** · 项目规则文件应保存哪些不能在压缩时丢失的信息？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-072** · 项目规则文件应保存哪些不能在压缩时丢失的信息？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
 
 <a id="q-70"></a>
 
@@ -3101,7 +3101,7 @@ Todo 勾选已退款，但外部结果未知，真正状态应是什么？
 
 ##### 面经来源
 
-- **[AI-073](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-073)** · 上下文工程中的 To-do List 为什么能让模型更聚焦？如何实现？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
+- **AI-073** · 上下文工程中的 To-do List 为什么能让模型更聚焦？如何实现？ · [原文](https://www.nowcoder.com/feed/main/detail/91c5394e57c14927841d7a86bfe427c2)
 
 <a id="topic-24"></a>
 
@@ -3147,7 +3147,7 @@ Todo 勾选已退款，但外部结果未知，真正状态应是什么？
 
 ##### 面经来源
 
-- **[AI-074](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-074)** · 长期、中期、短期记忆分别如何设计和分层存储？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-074** · 长期、中期、短期记忆分别如何设计和分层存储？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
 
 <a id="q-72"></a>
 
@@ -3187,7 +3187,7 @@ Context 解决当前决策的信息可用性；Memory 解决跨任务复用和�
 
 ##### 面经来源
 
-- **[AI-075](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-075)** · 当前 Context 与长期 Memory 有什么区别？分别解决什么问题？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-075** · 当前 Context 与长期 Memory 有什么区别？分别解决什么问题？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-73"></a>
 
@@ -3227,7 +3227,7 @@ Memory 如何提取、存储和检索？ 先解释理论，再结合 Claude Code
 
 ##### 面经来源
 
-- **[AI-076](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-076)** · Memory 如何提取、存储和检索？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-076** · Memory 如何提取、存储和检索？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-74"></a>
 
@@ -3267,7 +3267,7 @@ Redis TTL 等同语义有效期；相似就合并；最新写入必然正确；�
 
 ##### 面经来源
 
-- **[AI-077](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-077)** · 长短期记忆如何实现过期管理与去重？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-077** · 长短期记忆如何实现过期管理与去重？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-75"></a>
 
@@ -3307,7 +3307,7 @@ Redis TTL 等同语义有效期；相似就合并；最新写入必然正确；�
 
 ##### 面经来源
 
-- **[AI-078](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-078)** · 记忆滚动更新、摘要压缩、结构化压缩分别如何实现？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-078** · 记忆滚动更新、摘要压缩、结构化压缩分别如何实现？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
 
 <a id="q-76"></a>
 
@@ -3347,7 +3347,7 @@ Redis TTL 等同语义有效期；相似就合并；最新写入必然正确；�
 
 ##### 面经来源
 
-- **[AI-079](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-079)** · 长期记忆保存了过时文件摘要时，如何处理记忆污染？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-079** · 长期记忆保存了过时文件摘要时，如何处理记忆污染？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-77"></a>
 
@@ -3387,7 +3387,7 @@ Redis TTL 等同语义有效期；相似就合并；最新写入必然正确；�
 
 ##### 面经来源
 
-- **[AI-080](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-080)** · 模型把错误结论写入记忆并被持续沿用时，如何纠错？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-080** · 模型把错误结论写入记忆并被持续沿用时，如何纠错？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-78"></a>
 
@@ -3429,7 +3429,7 @@ Redis TTL 等同语义有效期；相似就合并；最新写入必然正确；�
 
 ##### 面经来源
 
-- **[AI-081](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-081)** · 如何识别反复读同一文件、重复调用同一工具等重复状态？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-081** · 如何识别反复读同一文件、重复调用同一工具等重复状态？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-79"></a>
 
@@ -3469,7 +3469,7 @@ RAG 等同 Memory；Context 只含聊天；所有检索必须向量；旧经验�
 
 ##### 面经来源
 
-- **[AI-082](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-082)** · RAG、Memory、Context Engineering 各解决什么问题？在 Coding Agent 中如何协同？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-082** · RAG、Memory、Context Engineering 各解决什么问题？在 Coding Agent 中如何协同？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-80"></a>
 
@@ -3509,7 +3509,7 @@ RAG 等同 Memory；Context 只含聊天；所有检索必须向量；旧经验�
 
 ##### 面经来源
 
-- **[AI-083](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-083)** · 为什么可以用小模型做记忆管理与上下文压缩？相比大模型有什么优势？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-083** · 为什么可以用小模型做记忆管理与上下文压缩？相比大模型有什么优势？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-81"></a>
 
@@ -3549,7 +3549,7 @@ RAG 等同 Memory；Context 只含聊天；所有检索必须向量；旧经验�
 
 ##### 面经来源
 
-- **[AI-084](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-084)** · 为什么工具调用链应属于高优先级记忆？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-084** · 为什么工具调用链应属于高优先级记忆？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
 
 <a id="topic-25"></a>
 
@@ -3595,7 +3595,7 @@ RAG 等同 Memory；Context 只含聊天；所有检索必须向量；旧经验�
 
 ##### 面经来源
 
-- **[AI-085](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-085)** · 长周期对话间隔数周后继续时，如何管理历史与 Token 用量？ · [原文](https://www.nowcoder.com/discuss/879393838081597440)
+- **AI-085** · 长周期对话间隔数周后继续时，如何管理历史与 Token 用量？ · [原文](https://www.nowcoder.com/discuss/879393838081597440)
 
 <a id="q-83"></a>
 
@@ -3635,7 +3635,7 @@ Prompt Caching 是什么？ 先解释理论，再结合 Claude Code、Codex 与 
 
 ##### 面经来源
 
-- **[AI-086](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-086)** · Prompt Caching 是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-086** · Prompt Caching 是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-84"></a>
 
@@ -3675,7 +3675,7 @@ Prompt Cache 为什么能提升调用效率？如何提高缓存命中率？ 先
 
 ##### 面经来源
 
-- **[AI-087](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-087)** · Prompt Cache 为什么能提升调用效率？如何提高缓存命中率？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-087** · Prompt Cache 为什么能提升调用效率？如何提高缓存命中率？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="domain-3"></a>
 
@@ -4163,10 +4163,10 @@ Recall@K 提高而满意度下降，如何定位？
 
 ##### 面经扩展
 
-- **[AI-117](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-117)** · 知识库的准确率与召回率如何评估？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
-- **[AI-118](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-118)** · 如何分别量化检索效果与最终回答效果？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
-- **[AI-134](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-134)** · Precision 与 Recall 分别是什么？不同场景如何取舍？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
-- **[AI-135](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-135)** · Recall 很高而 Precision 很低时，如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-117** · 知识库的准确率与召回率如何评估？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-118** · 如何分别量化检索效果与最终回答效果？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-134** · Precision 与 Recall 分别是什么？不同场景如何取舍？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-135** · Recall 很高而 Precision 很低时，如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="q-97"></a>
 
@@ -4313,7 +4313,7 @@ Chunk 保留文档 ID、版本、页码/位置、父子关系与 ACL。写入索
 
 ##### 面经来源
 
-- **[AI-088](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-088)** · 完整介绍 RAG 从文档入库到检索、生成的流程。 · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-088** · 完整介绍 RAG 从文档入库到检索、生成的流程。 · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-101"></a>
 
@@ -4355,7 +4355,7 @@ Agent 必然优于固定链路；无限检索；换查询绕过权限；相关�
 
 ##### 面经来源
 
-- **[AI-089](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-089)** · 把 RAG 封装成 Agent 有什么好处？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-089** · 把 RAG 封装成 Agent 有什么好处？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-102"></a>
 
@@ -4397,7 +4397,7 @@ GraphRAG 等于 Agentic RAG；有图库就有高质量推理；图边等同事�
 
 ##### 面经来源
 
-- **[AI-090](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-090)** · 了解 Graph RAG 与 Agentic RAG 吗？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-090** · 了解 Graph RAG 与 Agentic RAG 吗？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="q-103"></a>
 
@@ -4439,7 +4439,7 @@ GraphRAG 等于 Agentic RAG；有图库就有高质量推理；图边等同事�
 
 ##### 面经来源
 
-- **[AI-091](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-091)** · 微调与 RAG 各有什么优缺点？如何选用和组合？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-091** · 微调与 RAG 各有什么优缺点？如何选用和组合？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-104"></a>
 
@@ -4481,7 +4481,7 @@ Embedding 模型如何选型？ 先解释理论，再结合 Claude Code、Codex 
 
 ##### 面经来源
 
-- **[AI-092](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-092)** · Embedding 模型如何选型？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
+- **AI-092** · Embedding 模型如何选型？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
 
 <a id="q-105"></a>
 
@@ -4523,7 +4523,7 @@ Embedding 模型如何选型？ 先解释理论，再结合 Claude Code、Codex 
 
 ##### 面经来源
 
-- **[AI-093](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-093)** · 为什么要向量化？直接做文本匹配不行吗？ · [原文](https://www.nowcoder.com/discuss/929911457448230912)
+- **AI-093** · 为什么要向量化？直接做文本匹配不行吗？ · [原文](https://www.nowcoder.com/discuss/929911457448230912)
 
 <a id="q-106"></a>
 
@@ -4563,7 +4563,7 @@ Chunk 记录来源、偏移/页码、标题路径、父块、版本及权限，�
 
 ##### 面经来源
 
-- **[AI-094](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-094)** · RAG 的文档切分粒度如何确定？具体怎么实现？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
+- **AI-094** · RAG 的文档切分粒度如何确定？具体怎么实现？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
 
 <a id="q-107"></a>
 
@@ -4603,7 +4603,7 @@ overlap 增加后 Recall 变高，怎样排除重复证据造成的假提升？
 
 ##### 面经来源
 
-- **[AI-095](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-095)** · Chunk 大小和重叠度如何设置？如何对比参数效果？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-095** · Chunk 大小和重叠度如何设置？如何对比参数效果？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-108"></a>
 
@@ -4645,7 +4645,7 @@ overlap 增加后 Recall 变高，怎样排除重复证据造成的假提升？
 
 ##### 面经来源
 
-- **[AI-096](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-096)** · 文档切割有哪些策略？如何避免破坏语义？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-096** · 文档切割有哪些策略？如何避免破坏语义？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-109"></a>
 
@@ -4687,7 +4687,7 @@ Markdown 文档没有标题时如何切分？ 先解释理论，再结合 Claude
 
 ##### 面经来源
 
-- **[AI-097](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-097)** · Markdown 文档没有标题时如何切分？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-097** · Markdown 文档没有标题时如何切分？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-110"></a>
 
@@ -4727,7 +4727,7 @@ PDF 一律 OCR；提取文本就算成功；忽略多栏、表头和单位；多
 
 ##### 面经来源
 
-- **[AI-098](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-098)** · 带表格、标题的 PDF 与 Word 复杂文档如何处理？多路召回如何设计？ · [原文](https://www.nowcoder.com/feed/main/detail/b408252227d7435ca0d1a5ee940fa1a7)
+- **AI-098** · 带表格、标题的 PDF 与 Word 复杂文档如何处理？多路召回如何设计？ · [原文](https://www.nowcoder.com/feed/main/detail/b408252227d7435ca0d1a5ee940fa1a7)
 
 <a id="q-111"></a>
 
@@ -4769,7 +4769,7 @@ PDF 一律 OCR；提取文本就算成功；忽略多栏、表头和单位；多
 
 ##### 面经来源
 
-- **[AI-099](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-099)** · 给定一部长篇小说，如何做文档切割？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-099** · 给定一部长篇小说，如何做文档切割？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-112"></a>
 
@@ -4809,7 +4809,7 @@ PDF 一律 OCR；提取文本就算成功；忽略多栏、表头和单位；多
 
 ##### 面经来源
 
-- **[AI-100](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-100)** · 短 Query 与长 Chunk 向量化后如何比较？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-100** · 短 Query 与长 Chunk 向量化后如何比较？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="topic-27"></a>
 
@@ -4855,7 +4855,7 @@ RRF 可按 `score(d)=Σ 1/(c+rank_i(d))` 融合排名，c 为待验证参数，�
 
 ##### 面经来源
 
-- **[AI-101](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-101)** · 关键词检索与向量检索各有什么优缺点？两路结果如何融合？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-101** · 关键词检索与向量检索各有什么优缺点？两路结果如何融合？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-114"></a>
 
@@ -4895,7 +4895,7 @@ ANN Recall 等同业务 Recall；HNSW 没有内存成本；所有数据库支持
 
 ##### 面经来源
 
-- **[AI-102](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-102)** · 向量检索使用什么索引类型？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-102** · 向量检索使用什么索引类型？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="q-115"></a>
 
@@ -4935,7 +4935,7 @@ Rerank 如何实现？排序特征权重如何分配？ 先解释理论，再结
 
 ##### 面经来源
 
-- **[AI-103](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-103)** · Rerank 如何实现？排序特征权重如何分配？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-103** · Rerank 如何实现？排序特征权重如何分配？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-116"></a>
 
@@ -4981,7 +4981,7 @@ Qdrant 提供 HNSW、payload 索引、量化及磁盘相关能力；瓶颈可能
 
 ##### 面经来源
 
-- **[AI-104](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-104)** · 如何对比向量数据库？Qdrant 的性能、数据量级与瓶颈如何？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-104** · 如何对比向量数据库？Qdrant 的性能、数据量级与瓶颈如何？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-117"></a>
 
@@ -5023,7 +5023,7 @@ RAG 必须图数据库；图路径等同因果；只过滤最终文本；不处�
 
 ##### 面经来源
 
-- **[AI-105](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-105)** · RAG 为什么使用图数据库？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-105** · RAG 为什么使用图数据库？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-118"></a>
 
@@ -5063,7 +5063,7 @@ RAG 的索引可以做哪些优化？ 先解释理论，再结合 Claude Code、
 
 ##### 面经来源
 
-- **[AI-106](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-106)** · RAG 的索引可以做哪些优化？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-106** · RAG 的索引可以做哪些优化？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="topic-28"></a>
 
@@ -5109,7 +5109,7 @@ RAG 的索引可以做哪些优化？ 先解释理论，再结合 Claude Code、
 
 ##### 面经来源
 
-- **[AI-107](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-107)** · 文档明确包含目标内容，但 RAG 召回失败，如何逐步排查？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
+- **AI-107** · 文档明确包含目标内容，但 RAG 召回失败，如何逐步排查？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
 
 <a id="q-120"></a>
 
@@ -5149,7 +5149,7 @@ Recall 定义不清；只命中一块就算充分；忽略适用范围；只换�
 
 ##### 面经来源
 
-- **[AI-108](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-108)** · RAG 召回率超过 90%，最终答案准确率仍低，如何排查？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-108** · RAG 召回率超过 90%，最终答案准确率仍低，如何排查？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-121"></a>
 
@@ -5189,7 +5189,7 @@ grep 理解完整调用图；RAG 只指向量；Coding Agent 必须预建索引�
 
 ##### 面经来源
 
-- **[AI-109](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-109)** · Coding Agent 使用 grep 检索与 RAG 检索有什么区别？为什么可能不用 RAG？ · [原文](https://www.nowcoder.com/discuss/888874988554448896)
+- **AI-109** · Coding Agent 使用 grep 检索与 RAG 检索有什么区别？为什么可能不用 RAG？ · [原文](https://www.nowcoder.com/discuss/888874988554448896)
 
 <a id="q-122"></a>
 
@@ -5233,7 +5233,7 @@ grep 理解完整调用图；RAG 只指向量；Coding Agent 必须预建索引�
 
 ##### 面经来源
 
-- **[AI-110](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-110)** · 当前 RAG 最大的瓶颈是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-110** · 当前 RAG 最大的瓶颈是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="q-123"></a>
 
@@ -5275,7 +5275,7 @@ grep 理解完整调用图；RAG 只指向量；Coding Agent 必须预建索引�
 
 ##### 面经来源
 
-- **[AI-111](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-111)** · 商品价格、描述动态更新时，知识库设计应考虑什么？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-111** · 商品价格、描述动态更新时，知识库设计应考虑什么？ · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="domain-4"></a>
 
@@ -5320,9 +5320,9 @@ grep 理解完整调用图；RAG 只指向量；Coding Agent 必须预建索引�
 
 ##### 面经扩展
 
-- **[AI-004](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-004)** · 项目为什么必须用 Agent？固定规则代码是否也能解决？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
-- **[AI-007](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-007)** · 为什么自研轻量 Agent，而不直接使用成熟框架？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
-- **[AI-012](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-012)** · OpenClaw 的核心亮点是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
+- **AI-004** · 项目为什么必须用 Agent？固定规则代码是否也能解决？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
+- **AI-007** · 为什么自研轻量 Agent，而不直接使用成熟框架？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-012** · OpenClaw 的核心亮点是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
 
 <a id="q-125"></a>
 
@@ -5669,7 +5669,7 @@ Agent 重复调用同一工具，如何识别无进展并停止？
 
 ##### 面经来源
 
-- **[AI-001](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-001)** · 一次 Agent 请求从用户输入到最终回答，完整链路是什么？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-001** · 一次 Agent 请求从用户输入到最终回答，完整链路是什么？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-135"></a>
 
@@ -5726,7 +5726,7 @@ Agent Harness 是什么？与单纯调用 LLM API 有什么区别？
 
 ##### 面经来源
 
-- **[AI-002](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-002)** · Agent Harness 是什么？与单纯调用 LLM API 有什么区别？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-002** · Agent Harness 是什么？与单纯调用 LLM API 有什么区别？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-136"></a>
 
@@ -5782,7 +5782,7 @@ Prompt Engineering、Context Engineering、Harness Engineering 有什么区别�
 
 ##### 面经来源
 
-- **[AI-003](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-003)** · Prompt Engineering、Context Engineering、Harness Engineering 有什么区别？ · [原文](https://www.nowcoder.com/discuss/921590204903723008)
+- **AI-003** · Prompt Engineering、Context Engineering、Harness Engineering 有什么区别？ · [原文](https://www.nowcoder.com/discuss/921590204903723008)
 
 <a id="q-137"></a>
 
@@ -5829,7 +5829,7 @@ Prompt Engineering、Context Engineering、Harness Engineering 有什么区别�
 
 ##### 面经来源
 
-- **[AI-005](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-005)** · 了解哪些 Agent 开发框架？框架包含哪些组件？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
+- **AI-005** · 了解哪些 Agent 开发框架？框架包含哪些组件？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
 
 <a id="q-138"></a>
 
@@ -5993,7 +5993,7 @@ Context Builder 至少检查相关性、来源与信任边界、适用性和 Tok
 
 ##### 面经来源
 
-- **[AI-006](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-006)** · LangChain 与 LangGraph 的核心区别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18)
+- **AI-006** · LangChain 与 LangGraph 的核心区别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18)
 
 <a id="q-140"></a>
 
@@ -6267,7 +6267,7 @@ Provider Adapter / 兼容网关
 
 ##### 面经来源
 
-- **[AI-009](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-009)** · 接入多个模型后端时，如何统一请求、响应、错误码与重试逻辑？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-009** · 接入多个模型后端时，如何统一请求、响应、错误码与重试逻辑？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-144"></a>
 
@@ -6336,7 +6336,7 @@ START → 收集证据 → 分析问题
 
 ##### 面经来源
 
-- **[AI-008](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-008)** · 基于 LangGraph 的 Agent 框架中，图的节点与边分别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-008** · 基于 LangGraph 的 Agent 框架中，图的节点与边分别是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-145"></a>
 
@@ -6414,7 +6414,7 @@ Claude Code 不只有终端，也提供 IDE、桌面和浏览器入口。它能�
 
 ##### 面经来源
 
-- **[AI-013](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-013)** · Trae、Claude Code、Codex 这些 Coding Agent 各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
+- **AI-013** · Trae、Claude Code、Codex 这些 Coding Agent 各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
 
 <a id="topic-17"></a>
 
@@ -6482,7 +6482,7 @@ Observation：接收执行结果
 
 ##### 面经来源
 
-- **[AI-015](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-015)** · ReAct 是什么？循环中的 Reasoning 与 Action 分别做什么？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-015** · ReAct 是什么？循环中的 Reasoning 与 Action 分别做什么？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-147"></a>
 
@@ -6545,7 +6545,7 @@ Observation：接收执行结果
 
 ##### 面经来源
 
-- **[AI-016](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-016)** · ReAct 与 Plan 模式有什么区别？各适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-016** · ReAct 与 Plan 模式有什么区别？各适合什么场景？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-148"></a>
 
@@ -6648,7 +6648,7 @@ Observation：接收执行结果
 
 ##### 面经来源
 
-- **[AI-017](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-017)** · Agent Loop 在什么条件下继续，在什么条件下结束？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-017** · Agent Loop 在什么条件下继续，在什么条件下结束？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-149"></a>
 
@@ -6732,7 +6732,7 @@ Hermes 的工具循环护栏与 Codex 的继续、停止机制见[第 148 题](#
 
 ##### 面经来源
 
-- **[AI-018](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-018)** · Agent 出现路径震荡、重复尝试的原因是什么？如何优化？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-018** · Agent 出现路径震荡、重复尝试的原因是什么？如何优化？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-150"></a>
 
@@ -6819,7 +6819,7 @@ Hermes 的工具循环护栏与 Codex 的继续、停止机制见[第 148 题](#
 
 ##### 面经来源
 
-- **[AI-019](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-019)** · 状态机与流式 Workflow 有什么区别？分别何时使用？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
+- **AI-019** · 状态机与流式 Workflow 有什么区别？分别何时使用？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
 
 <a id="q-151"></a>
 
@@ -6930,7 +6930,7 @@ S1、S2 在任务范围已明确且没有资源冲突时可以并行，S3 等待
 
 ##### 面经来源
 
-- **[AI-020](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-020)** · Modular Agent 如何实现多步规划？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
+- **AI-020** · Modular Agent 如何实现多步规划？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
 
 <a id="q-152"></a>
 
@@ -7031,7 +7031,7 @@ S1、S2 在任务范围已明确且没有资源冲突时可以并行，S3 等待
 
 ##### 面经来源
 
-- **[AI-021](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-021)** · 如何做任务拆分？为什么要拆分？如何衡量和提升效果？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-021** · 如何做任务拆分？为什么要拆分？如何衡量和提升效果？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-153"></a>
 
@@ -7145,7 +7145,7 @@ Hermes 的 Background Review 在满足触发条件时审查会话，将有价值
 
 ##### 面经来源
 
-- **[AI-022](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-022)** · 反思机制如何实现？为什么需要反思？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-022** · 反思机制如何实现？为什么需要反思？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-154"></a>
 
@@ -7234,7 +7234,7 @@ Hermes 的 Background Review 在满足触发条件时审查会话，将有价值
 
 ##### 面经来源
 
-- **[AI-023](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-023)** · 单 Agent 与多 Agent 有什么区别？分别适用于什么场景？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
+- **AI-023** · 单 Agent 与多 Agent 有什么区别？分别适用于什么场景？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
 
 <a id="q-155"></a>
 
@@ -7332,7 +7332,7 @@ Hermes 的 Background Review 在满足触发条件时审查会话，将有价值
 
 ##### 面经来源
 
-- **[AI-024](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-024)** · Multi-Agent 系统如何划分各 Agent 的职责？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-024** · Multi-Agent 系统如何划分各 Agent 的职责？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="topic-18"></a>
 
@@ -7459,7 +7459,7 @@ Hermes 的 Background Review 在满足触发条件时审查会话，将有价值
 
 ##### 面经来源
 
-- **[AI-027](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-027)** · 如何保证多 Agent 通信结果明确、可验证，避免自然语言歧义？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
+- **AI-027** · 如何保证多 Agent 通信结果明确、可验证，避免自然语言歧义？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
 
 <a id="q-157"></a>
 
@@ -7509,7 +7509,7 @@ ACK 时机取决于恢复设计：可处理完成后 ACK，也可先幂等创建
 
 ##### 面经来源
 
-- **[AI-026](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-026)** · 多 Agent 通信采用信箱、共享内存、事件驱动时，底层如何实现？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
+- **AI-026** · 多 Agent 通信采用信箱、共享内存、事件驱动时，底层如何实现？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
 
 <a id="q-158"></a>
 
@@ -7551,7 +7551,7 @@ ACK 时机取决于恢复设计：可处理完成后 ACK，也可先幂等创建
 
 ##### 面经来源
 
-- **[AI-025](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-025)** · 中心式与分布式多 Agent 协作通信各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
+- **AI-025** · 中心式与分布式多 Agent 协作通信各有什么优缺点？ · [原文](https://www.nowcoder.com/feed/main/detail/3c305b0c1565458ba05c9906322f5327)
 
 <a id="q-159"></a>
 
@@ -7724,7 +7724,7 @@ Git worktree 隔离了工作区与索引，但仍共享部分仓库元数据；�
 
 ##### 面经来源
 
-- **[AI-028](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-028)** · 多个 Agent 同时修改同一文件，如何避免冲突？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-028** · 多个 Agent 同时修改同一文件，如何避免冲突？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-162"></a>
 
@@ -7844,7 +7844,7 @@ ContextItem {
 
 ##### 面经来源
 
-- **[AI-029](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-029)** · 多个 Agent 如何处理输入？动态上下文使用什么数据结构？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
+- **AI-029** · 多个 Agent 如何处理输入？动态上下文使用什么数据结构？ · [原文](https://www.nowcoder.com/feed/main/detail/566fa6594dcc446a82bd203f139c45c2)
 
 <a id="topic-19"></a>
 
@@ -7896,7 +7896,7 @@ ContextItem {
 
 ##### 面经来源
 
-- **[AI-030](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-030)** · 如何避免 Agent 无限循环，或多个 Agent 互相推诿任务？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-030** · 如何避免 Agent 无限循环，或多个 Agent 互相推诿任务？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-164"></a>
 
@@ -7949,7 +7949,7 @@ ContextItem {
 
 ##### 面经来源
 
-- **[AI-031](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-031)** · 持续运行很久的 Agent 任务如何保证稳定性？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-031** · 持续运行很久的 Agent 任务如何保证稳定性？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
 
 <a id="q-165"></a>
 
@@ -8017,7 +8017,7 @@ TaskStep {
 
 ##### 面经来源
 
-- **[AI-032](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-032)** · 运行数天的 Agent 遇到第三方接口报错，如何从断点继续而不重头运行？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-032** · 运行数天的 Agent 遇到第三方接口报错，如何从断点继续而不重头运行？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
 
 <a id="q-166"></a>
 
@@ -8089,7 +8089,7 @@ TaskStep {
 
 ##### 面经来源
 
-- **[AI-033](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-033)** · 如何定制任务调度、状态回退、Checkpoint 与 Trace 回放能力？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-033** · 如何定制任务调度、状态回退、Checkpoint 与 Trace 回放能力？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
 
 <a id="q-167"></a>
 
@@ -8152,7 +8152,7 @@ running → cancel_requested → cancelling → interrupted
 
 ##### 面经来源
 
-- **[AI-034](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-034)** · 需要人工强制中断 Agent 时，如何处理 Human-in-the-Loop？ · [原文](https://www.nowcoder.com/discuss/879393838081597440)
+- **AI-034** · 需要人工强制中断 Agent 时，如何处理 Human-in-the-Loop？ · [原文](https://www.nowcoder.com/discuss/879393838081597440)
 
 <a id="domain-5"></a>
 
@@ -8358,7 +8358,7 @@ Agent 代用户操作多个系统，如何避免服务账号越权？
 
 ##### 面经扩展
 
-- **[AI-147](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-147)** · Agent 的写操作边界如何划分？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-147** · Agent 的写操作边界如何划分？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-174"></a>
 
@@ -8393,9 +8393,9 @@ Agent 能执行代码，如何隔离文件、网络和资源？
 
 ##### 面经扩展
 
-- **[AI-146](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-146)** · 如何实现 Agent 不同任务之间的隔离？ · [原文](https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18)
-- **[AI-150](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-150)** · AI 生成代码的执行安全如何保障？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
-- **[AI-151](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-151)** · Python 的 exec 与 eval 能直接用于执行 AI 代码吗？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-146** · 如何实现 Agent 不同任务之间的隔离？ · [原文](https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18)
+- **AI-150** · AI 生成代码的执行安全如何保障？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
+- **AI-151** · Python 的 exec 与 eval 能直接用于执行 AI 代码吗？ · [原文](https://www.nowcoder.com/discuss/913902338543259648)
 
 <a id="q-175"></a>
 
@@ -8465,8 +8465,8 @@ Agent 修改代码后声称已修复，系统如何验证？
 
 ##### 面经扩展
 
-- **[AI-152](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-152)** · Agent 生成错误 Patch 时，如何回滚、验证与重试？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
-- **[AI-153](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-153)** · 大型仓库跨模块修改时，如何安排架构理解、检索、规划和验证？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-152** · Agent 生成错误 Patch 时，如何回滚、验证与重试？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-153** · 大型仓库跨模块修改时，如何安排架构理解、检索、规划和验证？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-177"></a>
 
@@ -8541,7 +8541,7 @@ Agent 修改代码后声称已修复，系统如何验证？
 
 ##### 面经来源
 
-- **[AI-035](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-035)** · 模型如何判断是否需要调用工具？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-035** · 模型如何判断是否需要调用工具？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-179"></a>
 
@@ -8587,7 +8587,7 @@ Function Call 与 Tool Result 如何重新进入模型上下文？ 说明理论�
 
 ##### 面经来源
 
-- **[AI-036](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-036)** · Function Call 与 Tool Result 如何重新进入模型上下文？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-036** · Function Call 与 Tool Result 如何重新进入模型上下文？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-180"></a>
 
@@ -8627,7 +8627,7 @@ Schema 写清必填、类型、枚举、范围、时间格式、时区、单位�
 
 ##### 面经来源
 
-- **[AI-037](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-037)** · 哪些能力适合抽象为 Tool？参数 Schema 和错误码如何设计？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-037** · 哪些能力适合抽象为 Tool？参数 Schema 和错误码如何设计？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-181"></a>
 
@@ -8667,7 +8667,7 @@ Schema 写清必填、类型、枚举、范围、时间格式、时区、单位�
 
 ##### 面经来源
 
-- **[AI-038](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-038)** · 一个工具从定义、注册、被 Agent 发现到被调用，完整生命周期是什么？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-038** · 一个工具从定义、注册、被 Agent 发现到被调用，完整生命周期是什么？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-182"></a>
 
@@ -8707,7 +8707,7 @@ Schema 写清必填、类型、枚举、范围、时间格式、时区、单位�
 
 ##### 面经来源
 
-- **[AI-039](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-039)** · 工具遇到文件不存在、超时、权限不足时，如何恢复和重试？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-039** · 工具遇到文件不存在、超时、权限不足时，如何恢复和重试？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-183"></a>
 
@@ -8747,7 +8747,7 @@ Schema 写清必填、类型、枚举、范围、时间格式、时区、单位�
 
 ##### 面经来源
 
-- **[AI-040](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-040)** · 工具入参由模型结合上下文生成时，如何保障调用可靠性？ · [原文](https://www.nowcoder.com/discuss/925342611194286080)
+- **AI-040** · 工具入参由模型结合上下文生成时，如何保障调用可靠性？ · [原文](https://www.nowcoder.com/discuss/925342611194286080)
 
 <a id="q-184"></a>
 
@@ -8787,7 +8787,7 @@ Skill 等同强制状态机；盲并行写入；降级不标缺口；重跑整�
 
 ##### 面经来源
 
-- **[AI-041](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-041)** · 多个工具调用链路如何调度？异常时如何 Fallback？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
+- **AI-041** · 多个工具调用链路如何调度？异常时如何 Fallback？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
 
 <a id="q-185"></a>
 
@@ -8834,7 +8834,7 @@ Server 必须是 Agent；发现等同授权；只说 API 而不说明初始化�
 
 ##### 面经来源
 
-- **[AI-042](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-042)** · MCP 是什么？Agent 通过 MCP 调用工具的流程是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-042** · MCP 是什么？Agent 通过 MCP 调用工具的流程是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-186"></a>
 
@@ -8878,7 +8878,7 @@ HTTP 200 且 JSON-RPC 有 result，工具是否一定成功？
 
 ##### 面经来源
 
-- **[AI-043](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-043)** · MCP 的底层实现原理是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
+- **AI-043** · MCP 的底层实现原理是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
 
 <a id="q-187"></a>
 
@@ -8920,7 +8920,7 @@ MCP 与 Function Calling 有什么区别？有何实践？ 说明理论机制，
 
 ##### 面经来源
 
-- **[AI-044](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-044)** · MCP 与 Function Calling 有什么区别？有何实践？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-044** · MCP 与 Function Calling 有什么区别？有何实践？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-188"></a>
 
@@ -8966,7 +8966,7 @@ HTTP、SSE 当同级互斥项；stdout 打日志；任务 SSE 当 MCP；连接�
 
 ##### 面经来源
 
-- **[AI-045](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-045)** · MCP 如何适配 stdio、HTTP、SSE、Streamable HTTP？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
+- **AI-045** · MCP 如何适配 stdio、HTTP、SSE、Streamable HTTP？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
 
 <a id="q-189"></a>
 
@@ -9006,7 +9006,7 @@ initialize 成功但工具 outputSchema 已变化，如何发现问题？
 
 ##### 面经来源
 
-- **[AI-046](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-046)** · 如何处理 MCP 版本兼容问题？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
+- **AI-046** · 如何处理 MCP 版本兼容问题？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
 
 <a id="q-190"></a>
 
@@ -9050,7 +9050,7 @@ RPC 调用等同 A2A；用名称猜协议；将 MCP 与 A2A 视为必须二选�
 
 ##### 面经来源
 
-- **[AI-047](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-047)** · A2A 协议是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
+- **AI-047** · A2A 协议是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
 
 <a id="topic-21"></a>
 
@@ -9094,7 +9094,7 @@ Skill 底层如何实现？渐进式披露的原理是什么？ 说明理论机�
 
 ##### 面经来源
 
-- **[AI-048](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-048)** · Skill 底层如何实现？渐进式披露的原理是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
+- **AI-048** · Skill 底层如何实现？渐进式披露的原理是什么？ · [原文](https://www.nowcoder.com/feed/main/detail/6506d4b4addf447c8e2c135b5088cdc8)
 
 <a id="q-192"></a>
 
@@ -9136,7 +9136,7 @@ Skills 如何管理和加载？ 说明理论机制，再对照 Claude Code、Cod
 
 ##### 面经来源
 
-- **[AI-049](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-049)** · Skills 如何管理和加载？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
+- **AI-049** · Skills 如何管理和加载？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)
 
 <a id="q-193"></a>
 
@@ -9176,7 +9176,7 @@ Skill 等同工具函数；一对一绑定；文本流程自动具备执行权�
 
 ##### 面经来源
 
-- **[AI-050](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-050)** · Skill 与 Tool 有什么区别？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-050** · Skill 与 Tool 有什么区别？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-194"></a>
 
@@ -9216,7 +9216,7 @@ Skill 与 MCP 二选一；自封装不能用 MCP；协议优越论。
 
 ##### 面经来源
 
-- **[AI-051](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-051)** · Skill 与 MCP 的核心区别是什么？为什么选择自封装工具而不使用 MCP？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
+- **AI-051** · Skill 与 MCP 的核心区别是什么？为什么选择自封装工具而不使用 MCP？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
 
 <a id="q-195"></a>
 
@@ -9256,7 +9256,7 @@ Skill 一定共享上下文；子 Agent 自动隔离权限；拆分必然提质�
 
 ##### 面经来源
 
-- **[AI-052](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-052)** · Skills 与子 Agent 有什么区别？不同场景如何选择？ · [原文](https://www.nowcoder.com/discuss/871774510138023936)
+- **AI-052** · Skills 与子 Agent 有什么区别？不同场景如何选择？ · [原文](https://www.nowcoder.com/discuss/871774510138023936)
 
 <a id="q-196"></a>
 
@@ -9296,7 +9296,7 @@ MCP 必然优于 CLI；Skill 能替代脚本执行；为简单任务强加服务
 
 ##### 面经来源
 
-- **[AI-053](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-053)** · 为什么组合使用 MCP 与 Skill，而不是脚本或命令行？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/520a8fd058b64965a036b5c92376fc90)
+- **AI-053** · 为什么组合使用 MCP 与 Skill，而不是脚本或命令行？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/520a8fd058b64965a036b5c92376fc90)
 
 <a id="q-197"></a>
 
@@ -9344,7 +9344,7 @@ Skill 便于版本管理、分发操作知识与按需加载长说明；MCP 擅�
 
 ##### 面经来源
 
-- **[AI-054](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-054)** · Skill 的目录结构是什么？相比 MCP 有什么优点？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
+- **AI-054** · Skill 的目录结构是什么？相比 MCP 有什么优点？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
 
 <a id="q-198"></a>
 
@@ -9384,7 +9384,7 @@ Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ 说
 
 ##### 面经来源
 
-- **[AI-055](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-055)** · Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-055** · Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-199"></a>
 
@@ -9424,7 +9424,7 @@ Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ 说
 
 ##### 面经来源
 
-- **[AI-056](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-056)** · 工具很多时，如何避免工具描述使 Prompt 过长？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-056** · 工具很多时，如何避免工具描述使 Prompt 过长？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-200"></a>
 
@@ -9464,7 +9464,7 @@ Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ 说
 
 ##### 面经来源
 
-- **[AI-057](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-057)** · 工具返回结果过大，超过上下文窗口时如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
+- **AI-057** · 工具返回结果过大，超过上下文窗口时如何处理？ · [原文](https://www.nowcoder.com/feed/main/detail/8a553bb6ea8445d0b0abe11e87614cea)
 
 <a id="q-201"></a>
 
@@ -9504,7 +9504,7 @@ Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ 说
 
 ##### 面经来源
 
-- **[AI-058](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-058)** · 现有 Skill 无法解决问题时，Agent 应如何处理？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
+- **AI-058** · 现有 Skill 无法解决问题时，Agent 应如何处理？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
 
 <a id="q-202"></a>
 
@@ -9553,7 +9553,7 @@ Skill 是知识库，还是融合在 Agent 内部？在什么阶段获取？ 说
 
 ##### 面经来源
 
-- **[AI-059](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-059)** · 如何约束模型输出格式，使生成内容能与后续工具代码对接？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
+- **AI-059** · 如何约束模型输出格式，使生成内容能与后续工具代码对接？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
 
 <a id="domain-6"></a>
 
@@ -9727,7 +9727,7 @@ JSONL 适合追加不同类型的消息与事件，SQLite 适合索引、搜索�
 
 ##### 面经扩展
 
-- **[AI-155](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-155)** · ChatGPT 类对话 Agent 的会话表、消息表应如何设计字段？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
+- **AI-155** · ChatGPT 类对话 Agent 的会话表、消息表应如何设计字段？ · [原文](https://www.nowcoder.com/discuss/926917172448759808)
 
 状态机与流式的区别见[第 150 题](#q-150)。
 
@@ -10004,7 +10004,7 @@ SDK、网关和 Worker 都重试，如何避免一次失败变成数十次调用
 
 ##### 面经扩展
 
-- **[AI-139](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-139)** · 模型调用超时或异常时如何处理？稳定性、监控与可观测性如何建设？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-139** · 模型调用超时或异常时如何处理？稳定性、监控与可观测性如何建设？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-214"></a>
 
@@ -10039,7 +10039,7 @@ SDK、网关和 Worker 都重试，如何避免一次失败变成数十次调用
 
 ##### 面经扩展
 
-- **[AI-140](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-140)** · 如何用 Redis 实现每个 Key 每分钟 N 次请求、100 万 Token 的限流？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-140** · 如何用 Redis 实现每个 Key 每分钟 N 次请求、100 万 Token 的限流？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
 
 <a id="q-215"></a>
 
@@ -10175,7 +10175,7 @@ SDK、网关和 Worker 都重试，如何避免一次失败变成数十次调用
 
 ##### 面经扩展
 
-- **[AI-145](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-145)** · Agent 面向 5000–6000 人、每天十几万次请求时如何扩容？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-145** · Agent 面向 5000–6000 人、每天十几万次请求时如何扩容？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-219"></a>
 
@@ -10375,7 +10375,7 @@ GPU 利用率高就认为用户体验好；量化无损假设；无真实长度�
 
 ##### 面经扩展
 
-- **[AI-143](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-143)** · Agent 链路含 3 个工具且请求频繁，如何降低整体延迟？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
+- **AI-143** · Agent 链路含 3 个工具且请求频繁，如何降低整体延迟？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
 
 <a id="q-225"></a>
 
@@ -10410,9 +10410,9 @@ GPU 利用率高就认为用户体验好；量化无损假设；无真实长度�
 
 ##### 面经扩展
 
-- **[AI-141](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-141)** · 流式调用结束才知道实际费用时，如何防止并发请求超出剩余预算？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
-- **[AI-142](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-142)** · 输出到一半预算归零时，继续输出还是截断？如何取舍？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
-- **[AI-144](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-144)** · 如何同时降低 RAG 延迟与 LLM 调用成本？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-141** · 流式调用结束才知道实际费用时，如何防止并发请求超出剩余预算？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-142** · 输出到一半预算归零时，继续输出还是截断？如何取舍？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-144** · 如何同时降低 RAG 延迟与 LLM 调用成本？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
 
 <a id="q-226"></a>
 
@@ -10447,7 +10447,7 @@ GPU 利用率高就认为用户体验好；量化无损假设；无真实长度�
 
 ##### 面经扩展
 
-- **[AI-011](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-011)** · 使用不同模型时，如何保证 Agent 表现一致？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
+- **AI-011** · 使用不同模型时，如何保证 Agent 表现一致？ · [原文](https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8)
 
 <a id="q-227"></a>
 
@@ -10528,9 +10528,9 @@ LLM 输出不固定，哪些部分仍能写确定性测试？
 
 ##### 面经扩展
 
-- **[AI-125](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-125)** · 自动更新 AGENTS.md 或 Skills 后，如何验证效果提升？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
-- **[AI-131](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-131)** · 模块分阶段开发时如何验证效果？Bad Case 如何用于优化？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
-- **[AI-154](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-154)** · 引入 SDD 或 TDD 后 AI 仍可能引入问题，如何防护并做端到端验证？ · [原文](https://www.nowcoder.com/feed/main/detail/64e31a28581b4e21a1e8e1aee236b6b4)
+- **AI-125** · 自动更新 AGENTS.md 或 Skills 后，如何验证效果提升？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-131** · 模块分阶段开发时如何验证效果？Bad Case 如何用于优化？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c)
+- **AI-154** · 引入 SDD 或 TDD 后 AI 仍可能引入问题，如何防护并做端到端验证？ · [原文](https://www.nowcoder.com/feed/main/detail/64e31a28581b4e21a1e8e1aee236b6b4)
 
 <a id="q-229"></a>
 
@@ -10565,12 +10565,12 @@ LLM 输出不固定，哪些部分仍能写确定性测试？
 
 ##### 面经扩展
 
-- **[AI-112](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-112)** · 评测数据集如何构建？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
-- **[AI-119](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-119)** · 评测数据哪些由人工标注，哪些由模型生成？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
-- **[AI-120](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-120)** · 项目接近 100% 的命中率是否可信？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
-- **[AI-121](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-121)** · 高命中率如何排除数据量小、针对性优化或过拟合的影响？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
-- **[AI-122](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-122)** · 公开文档可能进入预训练数据，会怎样影响评测？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
-- **[AI-123](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-123)** · 如何使用私有或未见数据集，提高评测结论的可信度？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-112** · 评测数据集如何构建？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-119** · 评测数据哪些由人工标注，哪些由模型生成？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-120** · 项目接近 100% 的命中率是否可信？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-121** · 高命中率如何排除数据量小、针对性优化或过拟合的影响？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-122** · 公开文档可能进入预训练数据，会怎样影响评测？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
+- **AI-123** · 如何使用私有或未见数据集，提高评测结论的可信度？ · [原文](https://www.nowcoder.com/feed/main/detail/40920533fad14136bff01c3928c7e953)
 
 <a id="q-230"></a>
 
@@ -10605,11 +10605,11 @@ Agent 最终答案正确但曾越权调用工具，应如何评分？
 
 ##### 面经扩展
 
-- **[AI-113](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-113)** · 每个 Case 跑几遍？使用什么指标评价？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
-- **[AI-114](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-114)** · 如何设计 Agent 的 Benchmark、Case 与指标，判断一次改动确实提升能力？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
-- **[AI-115](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-115)** · 不考虑底层模型时，如何评价 Agent 自身的能力？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
-- **[AI-116](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-116)** · Agent 评估有哪些维度？如何分别衡量规划能力与幻觉率？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
-- **[AI-124](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-124)** · 如何设计 Benchmark，保证不同方案在相同环境下比较？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-113** · 每个 Case 跑几遍？使用什么指标评价？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-114** · 如何设计 Agent 的 Benchmark、Case 与指标，判断一次改动确实提升能力？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-115** · 不考虑底层模型时，如何评价 Agent 自身的能力？ · [原文](https://www.nowcoder.com/feed/main/detail/708ff271220c4ccf86da290e265dfc4a)
+- **AI-116** · Agent 评估有哪些维度？如何分别衡量规划能力与幻觉率？ · [原文](https://www.nowcoder.com/feed/main/detail/78d6c8c30f1741e6b0a1a02d7b4bbfab)
+- **AI-124** · 如何设计 Benchmark，保证不同方案在相同环境下比较？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-231"></a>
 
@@ -10645,8 +10645,8 @@ Agent 最终答案正确但曾越权调用工具，应如何评分？
 
 ##### 面经扩展
 
-- **[AI-126](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-126)** · 如何使用评价脚本或模型评审，对比两个 Skill 的输出？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
-- **[AI-132](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-132)** · 如何评价 AIGC 文本？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-126** · 如何使用评价脚本或模型评审，对比两个 Skill 的输出？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-132** · 如何评价 AIGC 文本？ · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 <a id="q-232"></a>
 
@@ -10683,7 +10683,7 @@ Agent 最终答案正确但曾越权调用工具，应如何评分？
 
 ##### 面经扩展
 
-- **[AI-138](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-138)** · 如何记录每轮实验的耗时、Token 消耗、结果与失败路线？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
+- **AI-138** · 如何记录每轮实验的耗时、Token 消耗、结果与失败路线？ · [原文](https://www.nowcoder.com/discuss/917561494512861184)
 
 <a id="q-233"></a>
 
@@ -10718,9 +10718,9 @@ Agent 最终答案正确但曾越权调用工具，应如何评分？
 
 ##### 面经扩展
 
-- **[AI-130](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-130)** · 项目最大的 Bad Case 是什么？如何定位并解决模型幻觉？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
-- **[AI-136](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-136)** · Agent 从用户提问到返回结果，端到端耗时如何控制？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
-- **[AI-137](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-137)** · 原本 5 分钟完成的长任务突然耗时 15–20 分钟，如何分析延迟来源？ · [原文](https://www.nowcoder.com/discuss/925342611194286080)
+- **AI-130** · 项目最大的 Bad Case 是什么？如何定位并解决模型幻觉？ · [原文](https://api-cdn.nowcoder.com/feed/main/detail/15af3788a038477bba99f2f9d94b2cef)
+- **AI-136** · Agent 从用户提问到返回结果，端到端耗时如何控制？ · [原文](https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a)
+- **AI-137** · 原本 5 分钟完成的长任务突然耗时 15–20 分钟，如何分析延迟来源？ · [原文](https://www.nowcoder.com/discuss/925342611194286080)
 
 <a id="q-234"></a>
 
@@ -10875,7 +10875,7 @@ Agent 需要处理客户资料，如何减少不必要的数据暴露？
 
 ##### 面经扩展
 
-- **[AI-148](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-148)** · 通过 Skill 实现功能时，如何避免泄露业务数据与核心脚本？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
+- **AI-148** · 通过 Skill 实现功能时，如何避免泄露业务数据与核心脚本？ · [原文](https://www.nowcoder.com/feed/main/detail/ee971b755cbd475a91ef62cee38cdac8)
 
 <a id="q-239"></a>
 
@@ -11017,7 +11017,7 @@ DDP 通常在各数据并行 rank 复制模型，以梯度 bucket 和 All-Reduce
 
 ##### 面经来源
 
-- **[AI-206](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-206)** · DeepSpeed、DDP、FlashAttention 各有什么功能与原理？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-206** · DeepSpeed、DDP、FlashAttention 各有什么功能与原理？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-243"></a>
 
@@ -11058,7 +11058,7 @@ ZeRO 的核心思想及各阶段区别是什么？ 回答时明确所用版本�
 
 ##### 面经来源
 
-- **[AI-207](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-207)** · ZeRO 的核心思想及各阶段区别是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
+- **AI-207** · ZeRO 的核心思想及各阶段区别是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
 
 <a id="q-244"></a>
 
@@ -11099,7 +11099,7 @@ microbatch 数太少时为什么流水线并行利用率低？
 
 ##### 面经来源
 
-- **[AI-208](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-208)** · 3D 并行如何组合？适合什么场景？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
+- **AI-208** · 3D 并行如何组合？适合什么场景？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
 
 <a id="q-245"></a>
 
@@ -11140,7 +11140,7 @@ microbatch 数太少时为什么流水线并行利用率低？
 
 ##### 面经来源
 
-- **[AI-209](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-209)** · 流水线并行中，各卡显存、计算量和激活值分布是否相同？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
+- **AI-209** · 流水线并行中，各卡显存、计算量和激活值分布是否相同？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
 
 <a id="q-246"></a>
 
@@ -11181,7 +11181,7 @@ Reduce-Scatter 先归约再只保留对应分片，常与 All-Gather 组合。co
 
 ##### 面经来源
 
-- **[AI-210](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-210)** · All-Reduce、All-Gather、All-to-All 各做什么数据交换？适合哪些并行策略？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-210** · All-Reduce、All-Gather、All-to-All 各做什么数据交换？适合哪些并行策略？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-247"></a>
 
@@ -11222,7 +11222,7 @@ Reduce-Scatter 先归约再只保留对应分片，常与 All-Gather 组合。co
 
 ##### 面经来源
 
-- **[AI-211](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-211)** · 序列并行如何实现？通信开销如何优化？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-211** · 序列并行如何实现？通信开销如何优化？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%B6%E8%B7%83%E6%98%9F%E8%BE%B0-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-248"></a>
 
@@ -11263,7 +11263,7 @@ Reduce-Scatter 先归约再只保留对应分片，常与 All-Gather 组合。co
 
 ##### 面经来源
 
-- **[AI-212](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-212)** · 千卡集群出现 NCCL Timeout 时如何定位和解决？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
+- **AI-212** · 千卡集群出现 NCCL Timeout 时如何定位和解决？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
 
 <a id="q-249"></a>
 
@@ -11306,7 +11306,7 @@ DDP 并不自动提供全部异步 Checkpoint；可用 PyTorch DCP 等实现，D
 
 ##### 面经来源
 
-- **[AI-213](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-213)** · DDP 与 DeepSpeed 的异步保存机制如何实现？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
+- **AI-213** · DDP 与 DeepSpeed 的异步保存机制如何实现？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%8D%8E%E4%B8%BA-ai-infra-2/)
 
 <a id="topic-14"></a>
 
@@ -11351,7 +11351,7 @@ DDP 并不自动提供全部异步 Checkpoint；可用 PyTorch DCP 等实现，D
 
 ##### 面经来源
 
-- **[AI-215](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-215)** · 什么时候算子融合有收益？哪些场景适合融合？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
+- **AI-215** · 什么时候算子融合有收益？哪些场景适合融合？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
 
 <a id="q-251"></a>
 
@@ -11392,7 +11392,7 @@ Kernel Fusion 后性能反而变差，可能是什么原因？ 回答时明确�
 
 ##### 面经来源
 
-- **[AI-216](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-216)** · Kernel Fusion 后性能反而变差，可能是什么原因？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
+- **AI-216** · Kernel Fusion 后性能反而变差，可能是什么原因？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
 
 <a id="q-252"></a>
 
@@ -11435,7 +11435,7 @@ Triton 以块级张量操作、显式 mask 和编译调度简化部分 GPU kerne
 
 ##### 面经来源
 
-- **[AI-217](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-217)** · Triton 与 CUDA 开发算子有什么区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
+- **AI-217** · Triton 与 CUDA 开发算子有什么区别？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
 
 <a id="q-253"></a>
 
@@ -11476,7 +11476,7 @@ Block 之间执行顺序一般无保证，普通 kernel 不能用全局忙等当
 
 ##### 面经来源
 
-- **[AI-218](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-218)** · Thread、Warp、Block、SM、Grid 的层级关系是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
+- **AI-218** · Thread、Warp、Block、SM、Grid 的层级关系是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
 
 <a id="q-254"></a>
 
@@ -11517,7 +11517,7 @@ CUDA Stream 如何异步执行？需要满足什么前提？ 回答时明确所�
 
 ##### 面经来源
 
-- **[AI-219](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-219)** · CUDA Stream 如何异步执行？需要满足什么前提？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
+- **AI-219** · CUDA Stream 如何异步执行？需要满足什么前提？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
 
 <a id="q-255"></a>
 
@@ -11558,7 +11558,7 @@ CUDA Stream 如何异步执行？需要满足什么前提？ 回答时明确所�
 
 ##### 面经来源
 
-- **[AI-220](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-220)** · 特定 Shape 下 Shared Memory 导致结果错误，如何排查？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
+- **AI-220** · 特定 Shape 下 Shared Memory 导致结果错误，如何排查？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/oppo-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%BA%8C%E9%9D%A2/)
 
 <a id="q-256"></a>
 
@@ -11599,7 +11599,7 @@ Shared Memory Bank Conflict 为什么产生？ 回答时明确所用版本、输
 
 ##### 面经来源
 
-- **[AI-221](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-221)** · Shared Memory Bank Conflict 为什么产生？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BD%91%E6%98%93-ai-infra-%E6%A0%A1%E6%8B%9B/)
+- **AI-221** · Shared Memory Bank Conflict 为什么产生？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BD%91%E6%98%93-ai-infra-%E6%A0%A1%E6%8B%9B/)
 
 <a id="q-257"></a>
 
@@ -11640,7 +11640,7 @@ Shared Memory Bank Conflict 为什么产生？ 回答时明确所用版本、输
 
 ##### 面经来源
 
-- **[AI-222](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-222)** · 如何通过 Padding 或内存布局避免 Bank Conflict？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BD%91%E6%98%93-ai-infra-%E6%A0%A1%E6%8B%9B/)
+- **AI-222** · 如何通过 Padding 或内存布局避免 Bank Conflict？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BD%91%E6%98%93-ai-infra-%E6%A0%A1%E6%8B%9B/)
 
 <a id="q-258"></a>
 
@@ -11683,7 +11683,7 @@ TVM 面向多后端的张量程序/模型编译与调度生态，XLA 针对张�
 
 ##### 面经来源
 
-- **[AI-224](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-224)** · TVM、XLA、TensorRT 等编译框架有什么异同？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/vivo-ai-infra-%E6%A0%A1%E6%8B%9B/)
+- **AI-224** · TVM、XLA、TensorRT 等编译框架有什么异同？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/vivo-ai-infra-%E6%A0%A1%E6%8B%9B/)
 
 <a id="q-259"></a>
 
@@ -11726,7 +11726,7 @@ TVM 图级优化与算子级优化如何实现？ 回答时明确所用版本、
 
 ##### 面经来源
 
-- **[AI-225](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-225)** · TVM 图级优化与算子级优化如何实现？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/vivo-ai-infra-%E6%A0%A1%E6%8B%9B/)
+- **AI-225** · TVM 图级优化与算子级优化如何实现？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/vivo-ai-infra-%E6%A0%A1%E6%8B%9B/)
 
 <a id="q-260"></a>
 
@@ -11767,7 +11767,7 @@ TVM 图级优化与算子级优化如何实现？ 回答时明确所用版本、
 
 ##### 面经来源
 
-- **[AI-226](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-226)** · 静态图与动态图有何特点？为何融合前常转静态图？如何处理转换开销？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
+- **AI-226** · 静态图与动态图有何特点？为何融合前常转静态图？如何处理转换开销？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="topic-15"></a>
 
@@ -11827,7 +11827,7 @@ def gqa_sample(q, k, v):
 
 ##### 面经来源
 
-- **[AI-238](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-238)** · 手写 GQA（Grouped Query Attention）。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-238** · 手写 GQA（Grouped Query Attention）。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-262"></a>
 
@@ -11897,7 +11897,7 @@ MHA 取 Hq=Hkv；省略 QKV/W_O 投影、padding mask 和增量缓存。若加�
 
 ##### 面经来源
 
-- **[AI-239](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-239)** · 手写 Multi-Head Attention（MHA）。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
+- **AI-239** · 手写 Multi-Head Attention（MHA）。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
 
 <a id="q-263"></a>
 
@@ -11962,7 +11962,7 @@ def sft_loss(logits, labels):
 
 ##### 面经来源
 
-- **[AI-240](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-240)** · 用 PyTorch 编写 SFT Loss，注意原文要求的标签 shift right 对齐。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-240** · 用 PyTorch 编写 SFT Loss，注意原文要求的标签 shift right 对齐。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/minimax-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-264"></a>
 
@@ -12033,7 +12033,7 @@ def kmeans(x, k, steps=50, seed=0):
 
 ##### 面经来源
 
-- **[AI-241](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-241)** · 手写 K-means；实现简单 MLP，并从 CSV 读取数据（同一来源的两道题）。 · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-241** · 手写 K-means；实现简单 MLP，并从 CSV 读取数据（同一来源的两道题）。 · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 该来源条目包含两道题，本题与[第 265 题](#q-265)分别保留 K-means 和 MLP 的考点。
 
@@ -12112,7 +12112,7 @@ with torch.no_grad():
 
 ##### 面经来源
 
-- **[AI-241](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-241)** · 手写 K-means；实现简单 MLP，并从 CSV 读取数据（同一来源的两道题）。 · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
+- **AI-241** · 手写 K-means；实现简单 MLP，并从 CSV 读取数据（同一来源的两道题）。 · [原文](https://www.nowcoder.com/feed/main/detail/109e91e100d842ac94b9f806a245e542)
 
 该来源条目包含两道题，本题与[第 264 题](#q-264)分别保留 K-means 和 MLP 的考点。
 
@@ -12182,7 +12182,7 @@ def calibrate_int8(x, percentile=None):
 
 ##### 面经来源
 
-- **[AI-242](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-242)** · 分别实现 minmax 校准和 percentile 校准算法。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-242** · 分别实现 minmax 校准和 percentile 校准算法。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-267"></a>
 
@@ -12252,7 +12252,7 @@ Host 端反复执行：申请不重叠 scratch，设 blocks=ceil(n/256)，启动
 
 ##### 面经来源
 
-- **[AI-243](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-243)** · 用 CUDA 对大数组求和：Shared Memory 块内归约，多级 Kernel 完成全局汇总。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-243** · 用 CUDA 对大数组求和：Shared Memory 块内归约，多级 Kernel 完成全局汇总。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-268"></a>
 
@@ -12321,7 +12321,7 @@ rows=0 时不启动；cols=0 每行得到 0。调用方保证 buffer、grid 范�
 
 ##### 面经来源
 
-- **[AI-244](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-244)** · 编写 CUDA 算子，计算矩阵每一行的 Reduce Sum。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%B2%90%E6%9B%A6-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-244** · 编写 CUDA 算子，计算矩阵每一行的 Reduce Sum。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%B2%90%E6%9B%A6-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="topic-30"></a>
 
@@ -12361,7 +12361,7 @@ GQA 的 KV 头减少四倍，模型权重也会整体减少四倍吗？
 
 ##### 面经来源
 
-- **[AI-189](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-189)** · KV Cache 如何起作用？为什么对长上下文推理关键？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
+- **AI-189** · KV Cache 如何起作用？为什么对长上下文推理关键？ · [原文](https://www.nowcoder.com/feed/main/detail/bc89e6d705794c81838dd48c4a46acd9)
 
 <a id="q-270"></a>
 
@@ -12395,7 +12395,7 @@ vLLM 是模型推理服务框架，重点包括块式 KV 管理、连续批处�
 
 ##### 面经来源
 
-- **[AI-190](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-190)** · vLLM 推理框架有哪些核心机制与特点？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%97%B7%E8%A7%86%E7%A7%91%E6%8A%80-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-190** · vLLM 推理框架有哪些核心机制与特点？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%97%B7%E8%A7%86%E7%A7%91%E6%8A%80-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-271"></a>
 
@@ -12429,7 +12429,7 @@ vLLM 如何设计推理调度与 KV Cache 管理？ 说明理论机制、具体�
 
 ##### 面经来源
 
-- **[AI-191](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-191)** · vLLM 如何设计推理调度与 KV Cache 管理？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
+- **AI-191** · vLLM 如何设计推理调度与 KV Cache 管理？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-272"></a>
 
@@ -12463,7 +12463,7 @@ PagedAttention 将每个序列的 KV 分成固定大小逻辑块，通过块表�
 
 ##### 面经来源
 
-- **[AI-192](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-192)** · PagedAttention 的原理与工作方式是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
+- **AI-192** · PagedAttention 的原理与工作方式是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%8B%BC%E5%A4%9A%E5%A4%9A-ai-infra/)
 
 <a id="q-273"></a>
 
@@ -12497,7 +12497,7 @@ FlashAttention 分块加载 Q/K/V 到片上存储，在线维护行最大值和�
 
 ##### 面经来源
 
-- **[AI-193](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-193)** · FlashAttention 的核心原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BE%8E%E5%9B%A2-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-193** · FlashAttention 的核心原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E7%BE%8E%E5%9B%A2-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-274"></a>
 
@@ -12533,7 +12533,7 @@ AF 术语未确认；PD 解决所有不均衡；分离永远更快。
 
 ##### 面经来源
 
-- **[AI-194](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-194)** · Prefill-Decode 分离与 AF 分离分别为了解决什么问题？为什么已有 PD 分离仍需要 AF 分离？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%BF%AB%E6%89%8B-ai-infra-%E4%B8%80%E9%9D%A2/)
+- **AI-194** · Prefill-Decode 分离与 AF 分离分别为了解决什么问题？为什么已有 PD 分离仍需要 AF 分离？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E5%BF%AB%E6%89%8B-ai-infra-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-275"></a>
 
@@ -12569,7 +12569,7 @@ GB/GiB 混淆；8B 就能精确估全部；漏 KV 并发；直接把 TP 卡数�
 
 ##### 面经来源
 
-- **[AI-195](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-195)** · 估算 Qwen3-8B 推理所需显存。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
+- **AI-195** · 估算 Qwen3-8B 推理所需显存。 · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E4%BA%AC%E4%B8%9C-ai-infra-%E5%AE%9E%E4%B9%A0/)
 
 <a id="q-276"></a>
 
@@ -12603,7 +12603,7 @@ per-group 的 group 跨哪些轴，会怎样改变元数据量？
 
 ##### 面经来源
 
-- **[AI-198](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-198)** · per-tensor、per-channel、per-group 量化有什么区别？哪种粒度最细？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-198** · per-tensor、per-channel、per-group 量化有什么区别？哪种粒度最细？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-277"></a>
 
@@ -12637,7 +12637,7 @@ percentile 无损；校准集越常见越够；不区分对称非对称。
 
 ##### 面经来源
 
-- **[AI-199](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-199)** · minmax 与 percentile 校准有什么差异？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-199** · minmax 与 percentile 校准有什么差异？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-278"></a>
 
@@ -12671,7 +12671,7 @@ KL 天然更准；直方图随意；不做任务回归；零概率无处理。
 
 ##### 面经来源
 
-- **[AI-200](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-200)** · KL 散度校准与 MSE 校准的原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-200** · KL 散度校准与 MSE 校准的原理是什么？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-279"></a>
 
@@ -12705,7 +12705,7 @@ SmoothQuant 就是统一 per-tensor；AWQ 全保留高精度；GPTQ 等同直接
 
 ##### 面经来源
 
-- **[AI-201](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-201)** · SmoothQuant 的粒度与原理是什么？与 AWQ、GPTQ 如何比较？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-201** · SmoothQuant 的粒度与原理是什么？与 AWQ、GPTQ 如何比较？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-280"></a>
 
@@ -12741,7 +12741,7 @@ FP8 比 FP16 减少存储和带宽，有 E4M3/E5M2 等格式；NVFP4 位宽更�
 
 ##### 面经来源
 
-- **[AI-203](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-203)** · FP8 与 NV FP4 分别适合什么部署场景？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-203** · FP8 与 NV FP4 分别适合什么部署场景？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E6%99%BA%E8%B0%B1-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-281"></a>
 
@@ -12775,7 +12775,7 @@ AWQ 常见低 bit 权重可减少 HBM 传输及缓存占用；优化 kernel 在�
 
 ##### 面经来源
 
-- **[AI-204](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-204)** · AWQ 增加反量化步骤后，为什么推理仍能加速？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
+- **AI-204** · AWQ 增加反量化步骤后，为什么推理仍能加速？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-282"></a>
 
@@ -12811,7 +12811,7 @@ AWQ 常见低 bit 权重可减少 HBM 传输及缓存占用；优化 kernel 在�
 
 ##### 面经来源
 
-- **[AI-205](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-205)** · 如何从零推进模型量化，选择粒度和校准方法，并验证精度与性能？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
+- **AI-205** · 如何从零推进模型量化，选择粒度和校准方法，并验证精度与性能？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="q-283"></a>
 
@@ -12845,7 +12845,7 @@ GPU 利用率低但 DRAM 也低，可能是什么瓶颈？
 
 ##### 面经来源
 
-- **[AI-214](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-214)** · 如何用 Profiling 判断 GPU 算子受限于访存还是计算？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
+- **AI-214** · 如何用 Profiling 判断 GPU 算子受限于访存还是计算？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/b%E7%AB%99-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2/)
 
 <a id="q-284"></a>
 
@@ -12879,7 +12879,7 @@ reserved 都算泄漏；OOM 全因参数大；只 empty_cache；忽略取消与�
 
 ##### 面经来源
 
-- **[AI-223](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-223)** · 长轮次推理显存异常增长、OOM 或随机崩溃，如何排查？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
+- **AI-223** · 长轮次推理显存异常增长、OOM 或随机崩溃，如何排查？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E8%9A%82%E8%9A%81-ai-infra-%E5%AE%9E%E4%B9%A0-%E4%B8%80%E9%9D%A2-1/)
 
 <a id="domain-8"></a>
 
@@ -13022,7 +13022,7 @@ reserved 都算泄漏；OOM 全因参数大；只 empty_cache；忽略取消与�
 
 ##### 面经扩展
 
-- **[AI-149](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-149)** · Coding Agent 作为团队工具时，如何处理文件、命令权限、安全与审计？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
+- **AI-149** · Coding Agent 作为团队工具时，如何处理文件、命令权限、安全与审计？ · [原文](https://www.nowcoder.com/discuss/905861577826463744)
 
 <a id="q-288"></a>
 
@@ -13160,7 +13160,7 @@ Agent 根据用户请求创建订单、申请退款或发送通知，每秒接�
 
 ##### 面经扩展
 
-- **[AI-014](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-014)** · 为什么把 Agent 做成云端服务，而不是本地 Harness 或 CLI？ · [原文](https://www.nowcoder.com/feed/main/detail/64e31a28581b4e21a1e8e1aee236b6b4)
+- **AI-014** · 为什么把 Agent 做成云端服务，而不是本地 Harness 或 CLI？ · [原文](https://www.nowcoder.com/feed/main/detail/64e31a28581b4e21a1e8e1aee236b6b4)
 
 <a id="topic-31"></a>
 
@@ -13202,7 +13202,7 @@ Agent 为了通过测试修改了参考答案，如何阻止？
 
 ##### 面经来源
 
-- **[AI-227](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-227)** · 如何使用 Agent 自动生成 CUDA Kernel？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
+- **AI-227** · 如何使用 Agent 自动生成 CUDA Kernel？ · [原文](https://caomaolufei.github.io/AIInfraGuide/interview/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-ai-infra-1/)
 
 <a id="q-292"></a>
 
@@ -13238,7 +13238,7 @@ Agent 为了通过测试修改了参考答案，如何阻止？
 
 ##### 面经来源
 
-- **[AI-228](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-228)** · 设计词包 Agent，对 10 万余词分类：给出架构并指出模型方案的坑点，是否需要子 Agent 或专用模块？ · [原文](https://www.nowcoder.com/discuss/871774510138023936)
+- **AI-228** · 设计词包 Agent，对 10 万余词分类：给出架构并指出模型方案的坑点，是否需要子 Agent 或专用模块？ · [原文](https://www.nowcoder.com/discuss/871774510138023936)
 
 <a id="q-293"></a>
 
@@ -13274,7 +13274,7 @@ LLM 自由排满；价格当常量；不确认预算口径；问路等同授权�
 
 ##### 面经来源
 
-- **[AI-229](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-229)** · 设计行程规划 Agent：周末南京两天、预算 2000 元，如何编排工具、处理异常和多轮澄清？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-229** · 设计行程规划 Agent：周末南京两天、预算 2000 元，如何编排工具、处理异常和多轮澄清？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-294"></a>
 
@@ -13308,7 +13308,7 @@ LLM 自由排满；价格当常量；不确认预算口径；问路等同授权�
 
 ##### 面经来源
 
-- **[AI-230](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-230)** · 行程中遇到下雨或用户将两天改成一天时，Agent 如何调整？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-230** · 行程中遇到下雨或用户将两天改成一天时，Agent 如何调整？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-295"></a>
 
@@ -13342,7 +13342,7 @@ LLM 自由排满；价格当常量；不确认预算口径；问路等同授权�
 
 ##### 面经来源
 
-- **[AI-231](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-231)** · 面对“想找个好吃的”等模糊需求，如何通过多轮对话澄清？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
+- **AI-231** · 面对“想找个好吃的”等模糊需求，如何通过多轮对话澄清？ · [原文](https://www.nowcoder.com/discuss/929137837901873152)
 
 <a id="q-296"></a>
 
@@ -13380,7 +13380,7 @@ LLM 自由排满；价格当常量；不确认预算口径；问路等同授权�
 
 ##### 面经来源
 
-- **[AI-232](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-232)** · 设计全自动 AI 漫剧创作 Agent：从给定场景生成内容，按创作节点反馈并迭代。 · [原文](https://www.nowcoder.com/feed/main/detail/416c3118a9c84fe0a43dc00f9eb9bec2)
+- **AI-232** · 设计全自动 AI 漫剧创作 Agent：从给定场景生成内容，按创作节点反馈并迭代。 · [原文](https://www.nowcoder.com/feed/main/detail/416c3118a9c84fe0a43dc00f9eb9bec2)
 
 <a id="q-297"></a>
 
@@ -13416,7 +13416,7 @@ seed 等同身份锁；单帧漂亮即整片正确；无人工校准；只用一
 
 ##### 面经来源
 
-- **[AI-233](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-233)** · AI 漫剧如何保证人物前后一致？片段质量如何评估？ · [原文](https://www.nowcoder.com/feed/main/detail/416c3118a9c84fe0a43dc00f9eb9bec2)
+- **AI-233** · AI 漫剧如何保证人物前后一致？片段质量如何评估？ · [原文](https://www.nowcoder.com/feed/main/detail/416c3118a9c84fe0a43dc00f9eb9bec2)
 
 <a id="q-298"></a>
 
@@ -13452,7 +13452,7 @@ seed 等同身份锁；单帧漂亮即整片正确；无人工校准；只用一
 
 ##### 面经来源
 
-- **[AI-234](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-234)** · 设计百万或千万级商品知识库问答系统。 · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
+- **AI-234** · 设计百万或千万级商品知识库问答系统。 · [原文](https://www.nowcoder.com/feed/main/detail/bf798cd6ace343d7bb88364c6703d47a)
 
 <a id="q-299"></a>
 
@@ -13490,7 +13490,7 @@ Prompt 决定租户；拼接参数；SELECT 开头就安全；无限试 SQL。
 
 ##### 面经来源
 
-- **[AI-235](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-235)** · Text-to-SQL 如何实现？如何提高准确率？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
+- **AI-235** · Text-to-SQL 如何实现？如何提高准确率？ · [原文](https://www.nowcoder.com/feed/main/detail/129eaa1c20444651ac3b932e200d3da4)
 
 <a id="q-300"></a>
 
@@ -13526,7 +13526,7 @@ Prompt 决定租户；拼接参数；SELECT 开头就安全；无限试 SQL。
 
 ##### 面经来源
 
-- **[AI-236](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-236)** · 长视频问答中，如何检索相关片段并组装 Prompt？ · [原文](https://www.nowcoder.com/feed/main/detail/d95927b94e994681beee22975766721e)
+- **AI-236** · 长视频问答中，如何检索相关片段并组装 Prompt？ · [原文](https://www.nowcoder.com/feed/main/detail/d95927b94e994681beee22975766721e)
 
 <a id="q-301"></a>
 
@@ -13562,7 +13562,7 @@ Prompt 决定租户；拼接参数；SELECT 开头就安全；无限试 SQL。
 
 ##### 面经来源
 
-- **[AI-237](../../../wxquare-private/tools/interview-results/AI与Agent面试题汇总.md#ai-237)** · 如何支持跨多个视频的资源库检索？ · [原文](https://www.nowcoder.com/feed/main/detail/d95927b94e994681beee22975766721e)
+- **AI-237** · 如何支持跨多个视频的资源库检索？ · [原文](https://www.nowcoder.com/feed/main/detail/d95927b94e994681beee22975766721e)
 
 ## 参考资料
 
