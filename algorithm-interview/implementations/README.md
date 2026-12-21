@@ -134,7 +134,8 @@
 | 编写三个线程形成死锁的程序 | [concurrency_three_thread_deadlock.cc](src/concurrency_three_thread_deadlock.cc) | 【三锁环形等待 + 屏障；需显式 --deadlock，启用后不会自行结束】 |
 | 三个 goroutine 顺序打印 123，共循环 100 次 | [concurrency_print_123.go](src/concurrency_print_123.go) | 【三个令牌通道传递打印权；123 循环 100 次，最后一轮停止传递】 |
 | 线程安全的 LRU 缓存 | [cache_lru_thread_safe.cc](src/cache_lru_thread_safe.cc) | 【同一 mutex 保护哈希、链表移动和淘汰；返回值副本】 |
-| 两个栈实现线程安全队列 | [queue_two_stacks_thread_safe.cc](src/queue_two_stacks_thread_safe.cc) | 【整次双栈转移持锁；非阻塞 try_pop，空队列返回 nullopt】 |
+| 两个栈实现线程安全队列 | [queue_two_stacks_thread_safe.cc](src/queue_two_stacks_thread_safe.cc) | 【模板双栈队列；互斥锁保护转移，支持 try_pop、阻塞 wait_pop 与 close；含 FIFO 和多生产者/多消费者测试】 |
+| 两个栈实现线程安全队列（Go） | [queue_two_stacks_thread_safe.go](src/queue_two_stacks_thread_safe.go) | 【int 双栈 + mutex/Cond；TryPop、WaitPop、Close，含 FIFO 与并发无丢失/重复校验】 |
 
 ### 3. 语言机制、模式与代码阅读
 
