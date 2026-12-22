@@ -37,7 +37,7 @@ vector<int> topoSort(int n, vector<vector<int>> &edges) {
         }
     }
     if (ans.size() != n) {
-        std::cout << "has cycles" << std::endl;
+        cout << "has cycles" << endl;
         return {};
     }
     return ans;

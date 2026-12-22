@@ -38,6 +38,6 @@ int main() {
     vector<int> nums = {1, 2, 3, 4, 5, 2, 2, 7};
     mergeSort(nums);
     for (int i = 0; i < nums.size(); i++) {
-        std::cout << nums[i] << std::endl;
+        cout << nums[i] << endl;
     }
 }

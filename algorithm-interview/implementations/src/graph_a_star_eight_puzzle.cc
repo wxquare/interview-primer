@@ -16,14 +16,14 @@ struct Node {
     }
 };
 
-int getH(const string &state, const string &goal_state, int level) {
+int getH(const string &state, const string &goalState, int level) {
     int h = 0;
     int n = state.length();
     for (int i = 0; i < n; ++i) {
-        if (state[i] != 0 && state[i] != goal_state[i]) {
-            int cur_x = i % level, cur_y = i / level;
-            int goal_i = goal_state[i] - 1, goal_x = goal_i % 3, goal_y = goal_i / 3;
-            h += abs(cur_x - goal_x) + abs(cur_y - goal_y);
+        if (state[i] != 0 && state[i] != goalState[i]) {
+            int curX = i % level, curY = i / level;
+            int goalI = goalState[i] - 1, goalX = goalI % 3, goalY = goalI / 3;
+            h += abs(curX - goalX) + abs(curY - goalY);
         }
     }
     return h;
@@ -79,6 +79,6 @@ class Solution {
 };
 
 int main() {
-    std::cout << Solution().eightPuzzle("123456780", "352610784", 3) << std::endl;
+    cout << Solution().eightPuzzle("123456780", "352610784", 3) << endl;
     return 0;
 }

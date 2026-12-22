@@ -1,11 +1,13 @@
 #include <condition_variable>
 #include <mutex>
 
-class rw_lock {
+using namespace std;
+
+class ReadWriteLock {
   private:
-    std::mutex mtx;
-    std::condition_variable cv1; // block by a writer
-    std::condition_variable cv2; // block by a reader
+    mutex mtx;
+    condition_variable cv1; // block by a writer
+    condition_variable cv2; // block by a reader
     int waiteForWrite;
     int waiteForRead;
     int reading;
@@ -14,8 +16,8 @@ class rw_lock {
 
   public:
     // first write.
-    void r_lock() {
-        std::unique_lock<std::mutex> lck(mtx);
+    void rLock() {
+        unique_lock<mutex> lck(mtx);
         while (state == WLOCK || waiteForWrite != 0) {
             waiteForRead++;
             cv1.wait(lck);
@@ -24,8 +26,8 @@ class rw_lock {
         state = RLOCK;
     }
 
-    void r_unlock() {
-        std::unique_lock<std::mutex> lck(mtx);
+    void rUnlock() {
+        unique_lock<mutex> lck(mtx);
         reading--;
         if (reading == 0) {
             state = NOLOCK;
@@ -34,8 +36,8 @@ class rw_lock {
     }
 
     // request write lock
-    void w_lock() {
-        std::unique_lock<std::mutex> lck(mtx);
+    void wLock() {
+        unique_lock<mutex> lck(mtx);
         while (state == RLOCK || state == WLOCK) {
             waiteForWrite++;
             cv2.wait(lck);
@@ -43,8 +45,8 @@ class rw_lock {
         state = WLOCK;
     }
 
-    void w_unlock() {
-        std::unique_lock<std::mutex> lck(mtx);
+    void wUnlock() {
+        unique_lock<mutex> lck(mtx);
         state = NOLOCK;
         cv1.notify_all();
     }

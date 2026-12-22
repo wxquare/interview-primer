@@ -1,5 +1,7 @@
 #include <iostream>
 
+using namespace std;
+
 class ConcreteElement1;
 class ConcreteElement2;
 
@@ -15,10 +17,10 @@ class ConcreteVisitor : public Visitor {
     virtual ~ConcreteVisitor() {};
 
     void visit(ConcreteElement1 &e) {
-        std::cout << "ConcreteElement1::visit" << std::endl;
+        cout << "ConcreteElement1::visit" << endl;
     }
     void visit(ConcreteElement2 &e) {
-        std::cout << "ConcreteElement2::visit" << std::endl;
+        cout << "ConcreteElement2::visit" << endl;
     }
 };
 

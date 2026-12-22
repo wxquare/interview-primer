@@ -6,20 +6,22 @@
 #include <memory>
 #include <stdexcept>
 #include <string>
+
+using namespace std;
 class Trie {
     struct Node {
-        std::array<std::unique_ptr<Node>, 26> children{};
+        array<unique_ptr<Node>, 26> children{};
         bool terminal = false;
     };
-    Node root_;
-    static void validate(const std::string &word) {
+    Node root;
+    static void validate(const string &word) {
         for (unsigned char c : word)
             if (c < 'a' || c > 'z')
-                throw std::invalid_argument("expected a-z");
+                throw invalid_argument("expected a-z");
     }
-    const Node *walk(const std::string &word) const {
+    const Node *walk(const string &word) const {
         validate(word);
-        const Node *node = &root_;
+        const Node *node = &root;
         for (char c : word) {
             node = node->children[c - 'a'].get();
             if (!node)
@@ -29,22 +31,22 @@ class Trie {
     }
 
   public:
-    void insert(const std::string &word) {
+    void insert(const string &word) {
         validate(word);
-        Node *node = &root_;
+        Node *node = &root;
         for (char c : word) {
             auto &child = node->children[c - 'a'];
             if (!child)
-                child = std::make_unique<Node>();
+                child = make_unique<Node>();
             node = child.get();
         }
         node->terminal = true;
     }
-    bool search(const std::string &word) const {
+    bool search(const string &word) const {
         const Node *node = walk(word);
         return node && node->terminal;
     }
-    bool startsWith(const std::string &prefix) const {
+    bool startsWith(const string &prefix) const {
         return walk(prefix) != nullptr;
     }
 };
@@ -52,5 +54,5 @@ int main() {
     Trie trie;
     trie.insert("apple");
     trie.insert("app");
-    std::cout << std::boolalpha << trie.search("app") << ' ' << trie.startsWith("ap") << '\n';
+    cout << boolalpha << trie.search("app") << ' ' << trie.startsWith("ap") << '\n';
 }

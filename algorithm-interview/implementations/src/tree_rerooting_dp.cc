@@ -1,9 +1,10 @@
 #include <vector>
 
-std::vector<long long> sum_of_distances_in_tree(int n, const std::vector<std::vector<int>> &graph,
-                                                int root = 0) {
-    std::vector<int> size(n, 1);
-    std::vector<long long> answer(n);
+using namespace std;
+
+vector<long long> sumOfDistancesInTree(int n, const vector<vector<int>> &graph, int root = 0) {
+    vector<int> size(n, 1);
+    vector<long long> answer(n);
     auto first = [&](auto &&self, int u, int p, int depth) -> void {
         answer[root] += depth;
         for (int v : graph[u])

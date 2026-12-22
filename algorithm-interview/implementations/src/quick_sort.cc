@@ -4,7 +4,7 @@ using namespace std;
 
 void sort(vector<int> &nums) {
     int n = nums.size();
-    function<void(int, int)> quick_sort = [&](int l, int r) {
+    function<void(int, int)> quickSort = [&](int l, int r) {
         if (l >= r)
             return;
         int p = random() % (r - l + 1);
@@ -27,17 +27,17 @@ void sort(vector<int> &nums) {
             }
         }
         swap(nums[less], nums[l]);
-        quick_sort(l, less - 1);
-        quick_sort(more, r);
+        quickSort(l, less - 1);
+        quickSort(more, r);
     };
-    return quick_sort(0, nums.size() - 1);
+    return quickSort(0, nums.size() - 1);
 }
 
 int main() {
     vector<int> nums = {3, 2, 1, 2, 2, 3, 1, 5, 6, 4, 4};
     sort(nums);
     for (int i = 0; i < nums.size(); i++) {
-        std::cout << nums[i] << '\t';
+        cout << nums[i] << '\t';
     }
-    std::cout << '\n';
+    cout << '\n';
 }

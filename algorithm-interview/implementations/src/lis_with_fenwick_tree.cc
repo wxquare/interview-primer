@@ -13,14 +13,14 @@ class BinaryIndexedTree {
 
     // 将index值改为val
     void update(int index, int val) {
-        std::cout << "update" << index << std::endl;
+        cout << "update" << index << endl;
         for (int i = index; i <= tree.size(); i += i & -i) {
             tree[i] = max(tree[i], val);
         }
     }
 
     int ask(int index) {
-        std::cout << "ask" << index << std::endl;
+        cout << "ask" << index << endl;
         int ans = 0;
         for (int i = index; i > 0; i -= i & -i) {
             ans = max(ans, tree[i]);
@@ -38,7 +38,7 @@ class Solution {
         int ans = 0;
         int n = nums.size();
         for (int i = 0; i < n; i++) {
-            std::cout << i << std::endl;
+            cout << i << endl;
             int v = bt.ask(nums[i]);
             ans = max(ans, v + 1);
             bt.update(nums[i] + 1, v + 1);
@@ -49,6 +49,6 @@ class Solution {
 
 int main(int argc, char const *argv[]) {
     vector<int> nums = {10, 9, 2, 5, 3, 7, 101, 18};
-    std::cout << Solution().lengthOfLIS(nums) << std::endl;
+    cout << Solution().lengthOfLIS(nums) << endl;
     return 0;
 }

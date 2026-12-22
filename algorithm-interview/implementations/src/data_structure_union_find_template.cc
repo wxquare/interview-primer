@@ -2,10 +2,12 @@
 #include <numeric>
 #include <vector>
 
+using namespace std;
+
 class UnionFind {
   public:
     explicit UnionFind(int n) : parent(n), size(n, 1), components(n) {
-        std::iota(parent.begin(), parent.end(), 0);
+        iota(parent.begin(), parent.end(), 0);
     }
 
     int find(int x) {
@@ -18,7 +20,7 @@ class UnionFind {
         if (a == b)
             return false;
         if (size[a] < size[b])
-            std::swap(a, b);
+            swap(a, b);
         parent[b] = a;
         size[a] += size[b];
         --components;
@@ -28,7 +30,7 @@ class UnionFind {
     bool connected(int a, int b) {
         return find(a) == find(b);
     }
-    int component_size(int x) {
+    int componentSize(int x) {
         return size[find(x)];
     }
     int count() const {
@@ -36,6 +38,6 @@ class UnionFind {
     }
 
   private:
-    std::vector<int> parent, size;
+    vector<int> parent, size;
     int components;
 };

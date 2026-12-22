@@ -69,10 +69,10 @@ class Solution {
             // 搜索相邻的节点
             for (int v : graph[u]) {
                 // 将 mask 的第 v 位置为 1
-                int mask_v = mask | (1 << v);
-                if (!seen[v][mask_v]) {
-                    q.emplace(v, mask_v, dist + 1);
-                    seen[v][mask_v] = true;
+                int maskV = mask | (1 << v);
+                if (!seen[v][maskV]) {
+                    q.emplace(v, maskV, dist + 1);
+                    seen[v][maskV] = true;
                 }
             }
         }

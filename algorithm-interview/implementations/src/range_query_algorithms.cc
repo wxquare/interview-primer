@@ -78,9 +78,9 @@ struct SegNode {
     SegNode *rightChild;
     int x;  // 区间内的聚合值，可以是区间和、区间最大最小值、平均值等
     int lz; // 懒加载
-    SegNode(int l_, int r_) {
-        l = l_;
-        r = r_;
+    SegNode(int l, int r) {
+        l = l;
+        r = r;
         leftChild = nullptr;
         rightChild = nullptr;
         x = 0; // 注意初始化值
@@ -176,8 +176,8 @@ class SegTree {
 
   public:
     SegNode *root;
-    SegTree(int l_, int r_) {
-        root = new SegNode(l_, r_);
+    SegTree(int l, int r) {
+        root = new SegNode(l, r);
     }
     // 将某个区间[left,right]内的数都变为val
     void Update(int left, int right, int val) {

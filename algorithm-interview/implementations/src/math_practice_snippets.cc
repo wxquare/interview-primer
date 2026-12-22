@@ -4,8 +4,10 @@
 #include <stdexcept>
 #include <vector>
 
-namespace math_practice {
-bool is_prime(int value) {
+using namespace std;
+
+namespace mathPractice {
+bool isPrime(int value) {
     if (value < 2)
         return false;
     for (int divisor = 2; divisor <= value / divisor; ++divisor) {
@@ -15,21 +17,21 @@ bool is_prime(int value) {
     return true;
 }
 
-std::vector<int> primes_up_to(int limit) {
+vector<int> primesUpTo(int limit) {
     if (limit < 2)
         return {};
-    std::vector<bool> prime(static_cast<std::size_t>(limit + 1), true);
+    vector<bool> prime(static_cast<size_t>(limit + 1), true);
     prime[0] = prime[1] = false;
     for (int value = 2; value <= limit / value; ++value) {
-        if (!prime[static_cast<std::size_t>(value)])
+        if (!prime[static_cast<size_t>(value)])
             continue;
         for (int multiple = value * value; multiple <= limit; multiple += value) {
-            prime[static_cast<std::size_t>(multiple)] = false;
+            prime[static_cast<size_t>(multiple)] = false;
         }
     }
-    std::vector<int> result;
+    vector<int> result;
     for (int value = 2; value <= limit; ++value) {
-        if (prime[static_cast<std::size_t>(value)])
+        if (prime[static_cast<size_t>(value)])
             result.push_back(value);
     }
     return result;
@@ -54,11 +56,11 @@ long long power(long long base, unsigned exponent) {
     return result;
 }
 
-int rand10(const std::function<int()> &rand7) {
+int rand10(const function<int()> &rand7) {
     while (true) {
         const int value = (rand7() - 1) * 7 + (rand7() - 1);
         if (value >= 0 && value < 40)
             return value % 10 + 1;
     }
 }
-} // namespace math_practice
+} // namespace mathPractice

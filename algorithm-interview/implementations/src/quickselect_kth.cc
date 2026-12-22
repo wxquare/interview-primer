@@ -28,8 +28,8 @@ int selectKth(int a[], int start, int end, int k) {
 int main() {
     int a[10] = {1, 3, 5, 6, 7, 8, 2, 4};
 
-    std::cout << selectKth(a, 0, 7, 2) << std::endl;
-    std::cout << selectKth(a, 0, 7, 7) << std::endl;
+    cout << selectKth(a, 0, 7, 2) << endl;
+    cout << selectKth(a, 0, 7, 7) << endl;
 
     return 0;
 }

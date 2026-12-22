@@ -6,78 +6,80 @@
 #include <optional>
 #include <stdexcept>
 #include <vector>
+
+using namespace std;
 class ArrayMap {
     enum class State { Empty, Occupied, Deleted };
     struct Slot {
         int key = 0, value = 0;
         State state = State::Empty;
     };
-    std::vector<Slot> slots_;
-    std::size_t size_ = 0, used_ = 0; // used 含墓碑，防止删插后探测链无限增长。
-    std::size_t locate(int key) const {
-        auto start = std::hash<int>{}(key) % slots_.size();
-        for (std::size_t step = 0; step < slots_.size(); ++step) {
-            auto pos = (start + step) % slots_.size();
-            if (slots_[pos].state == State::Empty)
+    vector<Slot> slots;
+    size_t itemCount = 0, used = 0; // used 含墓碑，防止删插后探测链无限增长。
+    size_t locate(int key) const {
+        auto start = hash<int>{}(key) % slots.size();
+        for (size_t step = 0; step < slots.size(); ++step) {
+            auto pos = (start + step) % slots.size();
+            if (slots[pos].state == State::Empty)
                 break;
-            if (slots_[pos].state == State::Occupied && slots_[pos].key == key)
+            if (slots[pos].state == State::Occupied && slots[pos].key == key)
                 return pos;
         }
-        return slots_.size();
+        return slots.size();
     }
-    void insert_new(int key, int value) {
-        auto start = std::hash<int>{}(key) % slots_.size();
-        for (std::size_t step = 0; step < slots_.size(); ++step) {
-            auto &slot = slots_[(start + step) % slots_.size()];
+    void insertNew(int key, int value) {
+        auto start = hash<int>{}(key) % slots.size();
+        for (size_t step = 0; step < slots.size(); ++step) {
+            auto &slot = slots[(start + step) % slots.size()];
             if (slot.state != State::Occupied) {
                 if (slot.state == State::Empty)
-                    ++used_;
+                    ++used;
                 slot = {key, value, State::Occupied};
-                ++size_;
+                ++itemCount;
                 return;
             }
         }
-        throw std::logic_error("table full");
+        throw logic_error("table full");
     }
-    void rehash(std::size_t capacity) {
+    void rehash(size_t capacity) {
         ArrayMap fresh(capacity);
-        for (const auto &slot : slots_)
+        for (const auto &slot : slots)
             if (slot.state == State::Occupied)
-                fresh.insert_new(slot.key, slot.value);
-        slots_.swap(fresh.slots_);
-        size_ = fresh.size_;
-        used_ = fresh.used_;
+                fresh.insertNew(slot.key, slot.value);
+        slots.swap(fresh.slots);
+        itemCount = fresh.itemCount;
+        used = fresh.used;
     }
 
   public:
-    explicit ArrayMap(std::size_t capacity = 8) : slots_(capacity) {
+    explicit ArrayMap(size_t capacity = 8) : slots(capacity) {
         if (!capacity)
-            throw std::invalid_argument("zero capacity");
+            throw invalid_argument("zero capacity");
     }
     void put(int key, int value) {
         auto pos = locate(key);
-        if (pos != slots_.size()) {
-            slots_[pos].value = value;
+        if (pos != slots.size()) {
+            slots[pos].value = value;
             return;
         }
-        if (static_cast<double>(used_ + 1) / slots_.size() > 0.7)
-            rehash(slots_.size() * 2);
-        insert_new(key, value);
+        if (static_cast<double>(used + 1) / slots.size() > 0.7)
+            rehash(slots.size() * 2);
+        insertNew(key, value);
     }
-    std::optional<int> get(int key) const {
+    optional<int> get(int key) const {
         auto pos = locate(key);
-        return pos == slots_.size() ? std::nullopt : std::optional<int>(slots_[pos].value);
+        return pos == slots.size() ? nullopt : optional<int>(slots[pos].value);
     }
     bool erase(int key) {
         auto pos = locate(key);
-        if (pos == slots_.size())
+        if (pos == slots.size())
             return false;
-        slots_[pos].state = State::Deleted;
-        --size_;
+        slots[pos].state = State::Deleted;
+        --itemCount;
         return true;
     }
-    std::size_t size() const {
-        return size_;
+    size_t size() const {
+        return itemCount;
     }
 };
 int main() {
@@ -85,5 +87,5 @@ int main() {
     map.put(1, 10);
     map.put(9, 90);
     map.erase(1);
-    std::cout << map.get(9).value_or(-1) << '\n';
+    cout << map.get(9).value_or(-1) << '\n';
 }

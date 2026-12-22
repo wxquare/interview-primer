@@ -8,55 +8,57 @@
 #include <stdexcept>
 #include <utility>
 #include <vector>
+
+using namespace std;
 class HashMap {
-    using Bucket = std::list<std::pair<int, int>>;
-    std::vector<Bucket> buckets_;
-    std::size_t size_ = 0;
-    std::size_t bucket(int key) const {
-        return std::hash<int>{}(key) % buckets_.size();
+    using Bucket = list<pair<int, int>>;
+    vector<Bucket> buckets;
+    size_t itemCount = 0;
+    size_t bucket(int key) const {
+        return hash<int>{}(key) % buckets.size();
     }
-    void rehash(std::size_t capacity) {
-        std::vector<Bucket> fresh(capacity);
-        for (const auto &entries : buckets_)
+    void rehash(size_t capacity) {
+        vector<Bucket> fresh(capacity);
+        for (const auto &entries : buckets)
             for (const auto &entry : entries)
-                fresh[std::hash<int>{}(entry.first) % capacity].push_back(entry);
-        buckets_.swap(fresh);
+                fresh[hash<int>{}(entry.first) % capacity].push_back(entry);
+        buckets.swap(fresh);
     }
 
   public:
-    explicit HashMap(std::size_t capacity = 8) : buckets_(capacity) {
+    explicit HashMap(size_t capacity = 8) : buckets(capacity) {
         if (!capacity)
-            throw std::invalid_argument("zero bucket count");
+            throw invalid_argument("zero bucket count");
     }
     void put(int key, int value) {
-        for (auto &entry : buckets_[bucket(key)])
+        for (auto &entry : buckets[bucket(key)])
             if (entry.first == key) {
                 entry.second = value;
                 return;
             }
-        if (static_cast<double>(size_ + 1) / buckets_.size() > 0.75)
-            rehash(buckets_.size() * 2);
-        buckets_[bucket(key)].emplace_back(key, value);
-        ++size_;
+        if (static_cast<double>(itemCount + 1) / buckets.size() > 0.75)
+            rehash(buckets.size() * 2);
+        buckets[bucket(key)].emplace_back(key, value);
+        ++itemCount;
     }
-    std::optional<int> get(int key) const {
-        for (const auto &entry : buckets_[bucket(key)])
+    optional<int> get(int key) const {
+        for (const auto &entry : buckets[bucket(key)])
             if (entry.first == key)
                 return entry.second;
-        return std::nullopt;
+        return nullopt;
     }
     bool erase(int key) {
-        auto &entries = buckets_[bucket(key)];
+        auto &entries = buckets[bucket(key)];
         for (auto it = entries.begin(); it != entries.end(); ++it)
             if (it->first == key) {
                 entries.erase(it);
-                --size_;
+                --itemCount;
                 return true;
             }
         return false;
     }
-    std::size_t size() const {
-        return size_;
+    size_t size() const {
+        return itemCount;
     }
 };
 int main() {
@@ -64,6 +66,6 @@ int main() {
     map.put(-1, 5);
     map.put(7, 9);
     map.put(-1, 6);
-    std::cout << map.get(-1).value_or(0) << '\n';
+    cout << map.get(-1).value_or(0) << '\n';
     map.erase(7);
 }

@@ -4,34 +4,36 @@
 #include <iostream>
 #include <queue>
 #include <stdexcept>
+
+using namespace std;
 class QueueStack {
-    std::queue<int> queue_;
+    queue<int> queue;
 
   public:
     void push(int value) {
-        queue_.push(value);
-        for (std::size_t i = 1, n = queue_.size(); i < n; ++i) {
-            queue_.push(queue_.front());
-            queue_.pop();
+        queue.push(value);
+        for (size_t i = 1, n = queue.size(); i < n; ++i) {
+            queue.push(queue.front());
+            queue.pop();
         }
     }
     int top() const {
         if (empty())
-            throw std::out_of_range("empty stack");
-        return queue_.front();
+            throw out_of_range("empty stack");
+        return queue.front();
     }
     int pop() {
         int value = top();
-        queue_.pop();
+        queue.pop();
         return value;
     }
     bool empty() const {
-        return queue_.empty();
+        return queue.empty();
     }
 };
 int main() {
     QueueStack stack;
     stack.push(1);
     stack.push(2);
-    std::cout << stack.pop() << '\n';
+    cout << stack.pop() << '\n';
 }

@@ -4,43 +4,45 @@
 #include <algorithm>
 #include <iostream>
 #include <stdexcept>
+
+using namespace std;
 struct PricingStrategy {
     virtual ~PricingStrategy() = default;
     virtual long long discount(long long cents) const = 0;
 };
 class FlatDiscount : public PricingStrategy {
-    long long threshold_, reduction_;
+    long long threshold, reduction;
 
   public:
     FlatDiscount(long long threshold, long long reduction)
-        : threshold_(threshold), reduction_(reduction) {
+        : threshold(threshold), reduction(reduction) {
         if (threshold < 0 || reduction < 0)
-            throw std::invalid_argument("negative rule");
+            throw invalid_argument("negative rule");
     }
     long long discount(long long cents) const override {
-        return cents >= threshold_ ? std::min(cents, reduction_) : 0;
+        return cents >= threshold ? min(cents, reduction) : 0;
     }
 };
 class RateDiscount : public PricingStrategy {
-    int basis_points_;
+    int basisPoints;
 
   public:
-    explicit RateDiscount(int points) : basis_points_(points) {
+    explicit RateDiscount(int points) : basisPoints(points) {
         if (points < 0 || points > 10000)
-            throw std::invalid_argument("discount outside 0..10000");
+            throw invalid_argument("discount outside 0..10000");
     }
     long long discount(long long cents) const override {
         // 分段计算，避免 cents*basis_points 溢出。
-        return cents / 10000 * basis_points_ + (cents % 10000) * basis_points_ / 10000;
+        return cents / 10000 * basisPoints + (cents % 10000) * basisPoints / 10000;
     }
 };
 long long checkout(long long cents, const PricingStrategy &strategy) {
     if (cents < 0)
-        throw std::invalid_argument("negative price");
+        throw invalid_argument("negative price");
     return cents - strategy.discount(cents);
 }
 int main() {
     FlatDiscount flat(10000, 2000);
     RateDiscount rate(1500);
-    std::cout << checkout(12000, flat) << ' ' << checkout(12000, rate) << '\n';
+    cout << checkout(12000, flat) << ' ' << checkout(12000, rate) << '\n';
 }

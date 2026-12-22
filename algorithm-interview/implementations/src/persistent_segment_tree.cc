@@ -1,27 +1,29 @@
 #include <algorithm>
 #include <vector>
 
+using namespace std;
+
 class PersistentSegmentTree {
     struct Node {
         int left = 0, right = 0, sum = 0;
     };
 
   public:
-    explicit PersistentSegmentTree(int value_count) : n(value_count) {
+    explicit PersistentSegmentTree(int valueCount) : n(valueCount) {
         nodes.push_back({});
         roots.push_back(0);
     }
     void append(int position) {
         roots.push_back(update(roots.back(), 0, n - 1, position));
     }
-    int kth(int left_version, int right_version, int k) const {
-        return kth(roots[left_version], roots[right_version], 0, n - 1, k);
+    int kth(int leftVersion, int rightVersion, int k) const {
+        return kth(roots[leftVersion], roots[rightVersion], 0, n - 1, k);
     }
 
   private:
     int n;
-    std::vector<Node> nodes;
-    std::vector<int> roots;
+    vector<Node> nodes;
+    vector<int> roots;
     int clone(int index) {
         nodes.push_back(nodes[index]);
         return (int)nodes.size() - 1;
@@ -38,13 +40,13 @@ class PersistentSegmentTree {
             nodes[now].right = update(nodes[old].right, mid + 1, right, position);
         return now;
     }
-    int kth(int left_root, int right_root, int left, int right, int k) const {
+    int kth(int leftRoot, int rightRoot, int left, int right, int k) const {
         if (left == right)
             return left;
-        int left_count = nodes[nodes[right_root].left].sum - nodes[nodes[left_root].left].sum,
+        int leftCount = nodes[nodes[rightRoot].left].sum - nodes[nodes[leftRoot].left].sum,
             mid = left + (right - left) / 2;
-        if (k <= left_count)
-            return kth(nodes[left_root].left, nodes[right_root].left, left, mid, k);
-        return kth(nodes[left_root].right, nodes[right_root].right, mid + 1, right, k - left_count);
+        if (k <= leftCount)
+            return kth(nodes[leftRoot].left, nodes[rightRoot].left, left, mid, k);
+        return kth(nodes[leftRoot].right, nodes[rightRoot].right, mid + 1, right, k - leftCount);
     }
 };

@@ -36,7 +36,7 @@ int kmp(string text, string pattern) {
             }
         }
         if (j == pattern.length()) {
-            std::cout << "find target " << pattern << std::endl;
+            cout << "find target " << pattern << endl;
             return j - pattern.length();
         }
     }
@@ -81,7 +81,7 @@ class Trie {
     }
 };
 
-namespace ac_actomation {
+namespace acActomation {
 
 const int ALPHABET_SIZE = 26;
 
@@ -98,10 +98,10 @@ struct Node {
     }
 };
 
-class acAutomaton {
+class ACAutomaton {
   public:
     Node *root;
-    acAutomaton() {
+    ACAutomaton() {
         root = new Node();
     }
 
@@ -167,11 +167,11 @@ class acAutomaton {
             Node *p = cur;
             while (p) {
                 if (p->isEnd) {
-                    std::cout << i + 1 - p->len << std::endl;
+                    cout << i + 1 - p->len << endl;
                 }
                 p = p->fail;
             }
         }
     }
 };
-}; // namespace ac_actomation
+}; // namespace acActomation

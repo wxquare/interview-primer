@@ -69,9 +69,9 @@ int main() {
     vector<vector<int>> sccs = tarjan(edges, 6);
     for (auto sc : sccs) {
         for (auto node : sc) {
-            std::cout << node << '\t';
+            cout << node << '\t';
         }
-        std::cout << std::endl;
+        cout << endl;
     }
     return 0;
 }

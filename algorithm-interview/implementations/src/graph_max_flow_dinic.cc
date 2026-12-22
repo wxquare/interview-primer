@@ -4,32 +4,33 @@
 #include <stdexcept>
 #include <vector>
 
+using namespace std;
+
 class Dinic {
   public:
-    explicit Dinic(int vertex_count)
-        : graph_(checked_size(vertex_count)), level_(graph_.size()), next_edge_(graph_.size()) {}
+    explicit Dinic(int vertexCount)
+        : graph(checkedSize(vertexCount)), level(graph.size()), nextEdge(graph.size()) {}
 
-    void add_edge(int from, int to, long long capacity) {
-        check_vertex(from);
-        check_vertex(to);
+    void addEdge(int from, int to, long long capacity) {
+        checkVertex(from);
+        checkVertex(to);
         if (capacity < 0)
-            throw std::invalid_argument("capacity must be non-negative");
-        const int reverse_from = static_cast<int>(graph_[static_cast<std::size_t>(to)].size());
-        const int reverse_to = static_cast<int>(graph_[static_cast<std::size_t>(from)].size());
-        graph_[static_cast<std::size_t>(from)].push_back({to, reverse_from, capacity});
-        graph_[static_cast<std::size_t>(to)].push_back({from, reverse_to, 0});
+            throw invalid_argument("capacity must be non-negative");
+        const int reverseFrom = static_cast<int>(graph[static_cast<size_t>(to)].size());
+        const int reverseTo = static_cast<int>(graph[static_cast<size_t>(from)].size());
+        graph[static_cast<size_t>(from)].push_back({to, reverseFrom, capacity});
+        graph[static_cast<size_t>(to)].push_back({from, reverseTo, 0});
     }
 
-    long long max_flow(int source, int sink) {
-        check_vertex(source);
-        check_vertex(sink);
+    long long maxFlow(int source, int sink) {
+        checkVertex(source);
+        checkVertex(sink);
         if (source == sink)
             return 0;
         long long result = 0;
-        while (build_levels(source, sink)) {
-            std::fill(next_edge_.begin(), next_edge_.end(), 0);
-            while (const long long pushed =
-                       send(source, sink, std::numeric_limits<long long>::max())) {
+        while (buildLevels(source, sink)) {
+            fill(nextEdge.begin(), nextEdge.end(), 0);
+            while (const long long pushed = send(source, sink, numeric_limits<long long>::max())) {
                 result += pushed;
             }
         }
@@ -42,54 +43,53 @@ class Dinic {
         int reverse;
         long long capacity;
     };
-    std::vector<std::vector<Edge>> graph_;
-    std::vector<int> level_;
-    std::vector<std::size_t> next_edge_;
+    vector<vector<Edge>> graph;
+    vector<int> level;
+    vector<size_t> nextEdge;
 
-    static std::size_t checked_size(int vertex_count) {
-        if (vertex_count < 0)
-            throw std::invalid_argument("vertex count must be non-negative");
-        return static_cast<std::size_t>(vertex_count);
+    static size_t checkedSize(int vertexCount) {
+        if (vertexCount < 0)
+            throw invalid_argument("vertex count must be non-negative");
+        return static_cast<size_t>(vertexCount);
     }
-    void check_vertex(int vertex) const {
-        if (vertex < 0 || static_cast<std::size_t>(vertex) >= graph_.size()) {
-            throw std::out_of_range("vertex is outside the graph");
+    void checkVertex(int vertex) const {
+        if (vertex < 0 || static_cast<size_t>(vertex) >= graph.size()) {
+            throw out_of_range("vertex is outside the graph");
         }
     }
-    bool build_levels(int source, int sink) {
-        std::fill(level_.begin(), level_.end(), -1);
-        std::queue<int> pending;
-        level_[static_cast<std::size_t>(source)] = 0;
+    bool buildLevels(int source, int sink) {
+        fill(level.begin(), level.end(), -1);
+        queue<int> pending;
+        level[static_cast<size_t>(source)] = 0;
         pending.push(source);
         while (!pending.empty()) {
             const int current = pending.front();
             pending.pop();
-            for (const Edge &edge : graph_[static_cast<std::size_t>(current)]) {
-                if (edge.capacity > 0 && level_[static_cast<std::size_t>(edge.to)] == -1) {
-                    level_[static_cast<std::size_t>(edge.to)] =
-                        level_[static_cast<std::size_t>(current)] + 1;
+            for (const Edge &edge : graph[static_cast<size_t>(current)]) {
+                if (edge.capacity > 0 && level[static_cast<size_t>(edge.to)] == -1) {
+                    level[static_cast<size_t>(edge.to)] = level[static_cast<size_t>(current)] + 1;
                     pending.push(edge.to);
                 }
             }
         }
-        return level_[static_cast<std::size_t>(sink)] != -1;
+        return level[static_cast<size_t>(sink)] != -1;
     }
     long long send(int current, int sink, long long available) {
         if (current == sink)
             return available;
-        auto &edges = graph_[static_cast<std::size_t>(current)];
-        for (std::size_t &index = next_edge_[static_cast<std::size_t>(current)];
-             index < edges.size(); ++index) {
+        auto &edges = graph[static_cast<size_t>(current)];
+        for (size_t &index = nextEdge[static_cast<size_t>(current)]; index < edges.size();
+             ++index) {
             Edge &edge = edges[index];
-            if (edge.capacity == 0 || level_[static_cast<std::size_t>(edge.to)] !=
-                                          level_[static_cast<std::size_t>(current)] + 1)
+            if (edge.capacity == 0 ||
+                level[static_cast<size_t>(edge.to)] != level[static_cast<size_t>(current)] + 1)
                 continue;
-            const long long pushed = send(edge.to, sink, std::min(available, edge.capacity));
+            const long long pushed = send(edge.to, sink, min(available, edge.capacity));
             if (pushed == 0)
                 continue;
             edge.capacity -= pushed;
-            graph_[static_cast<std::size_t>(edge.to)][static_cast<std::size_t>(edge.reverse)]
-                .capacity += pushed;
+            graph[static_cast<size_t>(edge.to)][static_cast<size_t>(edge.reverse)].capacity +=
+                pushed;
             return pushed;
         }
         return 0;

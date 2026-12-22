@@ -117,6 +117,6 @@ int main() {
     st->Update(2, 4, 2);
     st->Update(3, 4, 5);
     st->Update(4, 4, 1);
-    std::cout << st->Query(1, 3) << std::endl;
+    cout << st->Query(1, 3) << endl;
     return 0;
 }

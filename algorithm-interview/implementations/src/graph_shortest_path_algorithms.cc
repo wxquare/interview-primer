@@ -91,7 +91,7 @@ vector<int> bellmanFord(vector<vector<int>> &edges, int n, int start) {
         for (auto [v, w] : g[i]) {
             if (dis[i] != INT_MAX) {
                 if (dis[i] + w < dis[v]) {
-                    std::cout << "has negative cycle" << std::endl;
+                    cout << "has negative cycle" << endl;
                     return vector<int>();
                 }
             }
@@ -129,7 +129,7 @@ vector<vector<int>> floyd(vector<vector<int>> &edges, int n) {
     // 检测负环
     for (int i = 1; i <= n; i++) {
         if (dist[i][i] < 0) {
-            std::cout << "has negative cycle" << std::endl;
+            cout << "has negative cycle" << endl;
         }
     }
     return dist;

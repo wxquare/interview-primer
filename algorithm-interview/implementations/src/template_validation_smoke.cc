@@ -19,31 +19,33 @@
 #include "tree_rerooting_dp.cc"
 #include "z_function.cc"
 
+using namespace std;
+
 int main() {
     UnionFind uf(3);
     assert(uf.unite(0, 1) && uf.connected(0, 1) && uf.count() == 2);
     BridgeAndCutVertex bridge(3);
-    bridge.add_edge(0, 1);
-    bridge.add_edge(1, 2);
+    bridge.addEdge(0, 1);
+    bridge.addEdge(1, 2);
     bridge.build();
     assert(bridge.bridges().size() == 2);
-    assert(zero_one_bfs(3, {{0, 1, 0}, {1, 2, 1}}, 0)[2] == 1);
+    assert(zeroOneBfs(3, {{0, 1, 0}, {1, 2, 1}}, 0)[2] == 1);
     HeavyLightDecomposition hld(3);
-    hld.add_edge(0, 1);
-    hld.add_edge(1, 2);
+    hld.addEdge(0, 1);
+    hld.addEdge(1, 2);
     hld.build();
-    assert(!hld.path_segments(0, 2).empty());
-    std::vector<std::vector<int>> tree{{1}, {0, 2}, {1}};
-    assert(sum_of_distances_in_tree(3, tree) == std::vector<long long>({3, 2, 3}));
+    assert(!hld.pathSegments(0, 2).empty());
+    vector<vector<int>> tree{{1}, {0, 2}, {1}};
+    assert(sumOfDistancesInTree(3, tree) == vector<long long>({3, 2, 3}));
     assert(SparseTableMin({3, 1, 2}).query(0, 2) == 1);
-    assert(next_greater_index({2, 1, 3}) == std::vector<int>({2, 2, -1}));
-    assert(sliding_window_maximum({1, 3, 2}, 2) == std::vector<int>({3, 3}));
-    assert(longest_palindromic_substring("babad").size() == 3);
-    assert(z_function("aaaa") == std::vector<int>({4, 3, 2, 1}));
+    assert(nextGreaterIndex({2, 1, 3}) == vector<int>({2, 2, -1}));
+    assert(slidingWindowMaximum({1, 3, 2}, 2) == vector<int>({3, 3}));
+    assert(longestPalindromicSubstring("babad").size() == 3);
+    assert(zFunction("aaaa") == vector<int>({4, 3, 2, 1}));
     MinCostMaxFlow flow(2);
-    flow.add_edge(0, 1, 2, 3);
-    auto flow_result = flow.flow(0, 1);
-    assert(flow_result.first == 2 && flow_result.second == 6);
+    flow.addEdge(0, 1, 2, 3);
+    auto flowResult = flow.flow(0, 1);
+    assert(flowResult.first == 2 && flowResult.second == 6);
     PersistentSegmentTree pst(5);
     pst.append(2);
     pst.append(1);
@@ -51,11 +53,11 @@ int main() {
     LinearBasis basis;
     basis.insert(3);
     basis.insert(5);
-    assert(basis.max_xor() == 6 && basis.representable(6));
+    assert(basis.maxXor() == 6 && basis.representable(6));
     Matrix fibonacci{{1, 1}, {1, 0}};
-    assert(matrix_power(fibonacci, 5, 1000000007LL)[0][1] == 5);
+    assert(matrixPower(fibonacci, 5, 1000000007LL)[0][1] == 5);
     CoordinateCompression<int> compression({30, 10, 30, 20});
     assert(compression.size() == 3 && compression.index(20) == 1);
-    fast_io();
+    fastIo();
     debug(0);
 }

@@ -41,5 +41,5 @@ class UnionFind {
 int main() {
     UnionFind uf(10);
     uf.merge(1, 2);
-    std::cout << uf.cnt << '\t' << uf.isConnect(1, 2) << std::endl;
+    cout << uf.cnt << '\t' << uf.isConnect(1, 2) << endl;
 }

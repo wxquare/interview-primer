@@ -63,7 +63,7 @@ int main() {
     }
 
     for (int i = 1; i <= 6; i++) {
-        std::cout << ft.tree[i] << std::endl;
+        cout << ft.tree[i] << endl;
     }
     // std::cout << ft.getPrefixSum(3) << std::endl;
 }

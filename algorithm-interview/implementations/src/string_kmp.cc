@@ -40,5 +40,5 @@ int kmp(string text, string pattern) {
 }
 
 int main() {
-    std::cout << kmp("ABABCABABA", "ABC") << std::endl;
+    cout << kmp("ABABCABABA", "ABC") << endl;
 }

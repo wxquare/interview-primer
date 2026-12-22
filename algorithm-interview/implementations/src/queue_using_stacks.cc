@@ -4,38 +4,40 @@
 #include <iostream>
 #include <stack>
 #include <stdexcept>
+
+using namespace std;
 class StackQueue {
-    std::stack<int> input_, output_;
+    stack<int> input, output;
     void prepare() {
-        if (output_.empty())
-            while (!input_.empty()) {
-                output_.push(input_.top());
-                input_.pop();
+        if (output.empty())
+            while (!input.empty()) {
+                output.push(input.top());
+                input.pop();
             }
     }
 
   public:
     void push(int value) {
-        input_.push(value);
+        input.push(value);
     }
     int front() {
         prepare();
-        if (output_.empty())
-            throw std::out_of_range("empty queue");
-        return output_.top();
+        if (output.empty())
+            throw out_of_range("empty queue");
+        return output.top();
     }
     int pop() {
         int value = front();
-        output_.pop();
+        output.pop();
         return value;
     }
     bool empty() const {
-        return input_.empty() && output_.empty();
+        return input.empty() && output.empty();
     }
 };
 int main() {
     StackQueue queue;
     queue.push(1);
     queue.push(2);
-    std::cout << queue.pop() << '\n';
+    cout << queue.pop() << '\n';
 }

@@ -45,7 +45,7 @@ struct SegNode {
 class SegTree {
   private:
     SegNode *root;
-    inline void push_down(SegNode *rt) {
+    inline void pushDown(SegNode *rt) {
         // 判断是否需要push_down
         if (rt->lazy == 0)
             return;
@@ -63,7 +63,7 @@ class SegTree {
         return;
     }
 
-    inline void push_up(SegNode *rt) {
+    inline void pushUp(SegNode *rt) {
         rt->sum = 0; // noted
         SegNode *ll = rt->GetLeftChild();
         if (ll) {
@@ -89,12 +89,12 @@ class SegTree {
             return;
         }
         // 部分包含
-        push_down(rt);
+        pushDown(rt);
         if (rt->GetLeftChild())
             update(rt->GetLeftChild(), l, r, val);
         if (rt->GetRightChild())
             update(rt->GetRightChild(), l, r, val);
-        push_up(rt);
+        pushUp(rt);
     }
 
     int query(SegNode *rt, int l, int r) {

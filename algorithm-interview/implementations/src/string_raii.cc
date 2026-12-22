@@ -4,30 +4,30 @@ using namespace std;
 
 class CString {
   private:
-    char *m_pdata;
+    char *data;
 
   public:
     CString(const char *ptr = nullptr) {
         if (ptr == nullptr)
-            m_pdata = nullptr;
-        m_pdata = new char[strlen(ptr) + 1];
-        strcpy(m_pdata, ptr);
+            data = nullptr;
+        data = new char[strlen(ptr) + 1];
+        strcpy(data, ptr);
     }
     CString(const CString &a) {
-        if (a.m_pdata == nullptr)
-            this->m_pdata = nullptr;
-        this->m_pdata = new char[strlen(a.m_pdata) + 1];
-        strcpy(this->m_pdata, a.m_pdata);
+        if (a.data == nullptr)
+            this->data = nullptr;
+        this->data = new char[strlen(a.data) + 1];
+        strcpy(this->data, a.data);
     }
 
     CString(CString &&a) {
-        this->m_pdata = a.m_pdata;
-        a.m_pdata = nullptr;
+        this->data = a.data;
+        a.data = nullptr;
     }
 
     ~CString() {
-        if (this->m_pdata) {
-            delete[] this->m_pdata;
+        if (this->data) {
+            delete[] this->data;
         }
     }
 
@@ -35,39 +35,39 @@ class CString {
         if (this == &a)
             return *this;
 
-        if (this->m_pdata)
-            delete[] this->m_pdata;
-        this->m_pdata = new char[strlen(a.m_pdata) + 1];
-        strcpy(this->m_pdata, a.m_pdata);
+        if (this->data)
+            delete[] this->data;
+        this->data = new char[strlen(a.data) + 1];
+        strcpy(this->data, a.data);
         return *this;
     }
 
     CString operator+=(const CString &a) {
-        if (a.m_pdata == nullptr) {
+        if (a.data == nullptr) {
             return *this;
-        } else if (this->m_pdata == nullptr) {
+        } else if (this->data == nullptr) {
             return a;
         } else {
-            char *tmp = this->m_pdata;
-            this->m_pdata = new char[strlen(this->m_pdata) + strlen(a.m_pdata) + 1];
-            strcpy(this->m_pdata, tmp);
-            strcat(this->m_pdata, a.m_pdata);
+            char *tmp = this->data;
+            this->data = new char[strlen(this->data) + strlen(a.data) + 1];
+            strcpy(this->data, tmp);
+            strcat(this->data, a.data);
             delete[] tmp;
             return *this;
         }
     }
 
     friend CString operator+(const CString &a, const CString &b) {
-        char *res = new char[strlen(a.m_pdata) + strlen(b.m_pdata) + 1];
-        strcpy(res, a.m_pdata);
-        strcat(res, b.m_pdata);
+        char *res = new char[strlen(a.data) + strlen(b.data) + 1];
+        strcpy(res, a.data);
+        strcat(res, b.data);
         CString cs(res);
         delete[] res;
         return cs;
     }
 
     friend ostream &operator<<(ostream &os, const CString &a) {
-        os << a.m_pdata;
+        os << a.data;
         return os;
     }
 };
@@ -79,8 +79,8 @@ int main() {
     a = b;
     a += b;
     CString c = a + b;
-    std::cout << c << std::endl;
-    std::cout << a << std::endl;
+    cout << c << endl;
+    cout << a << endl;
 
     return 0;
 }

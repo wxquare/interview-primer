@@ -73,13 +73,13 @@ class CppTemplateBehaviorTest(unittest.TestCase):
 #include <cassert>
 int main() {
     char text[16] = "abcdef";
-    cstring_ops::move(text + 2, text, 4);
-    assert(cstring_ops::compare(text, "ababcd") == 0);
+    cstringOps::move(text + 2, text, 4);
+    assert(cstringOps::compare(text, "ababcd") == 0);
     char destination[16] = {};
-    cstring_ops::copy_string(destination, "hello");
-    cstring_ops::concatenate(destination, "!");
-    assert(cstring_ops::length(destination) == 6);
-    assert(cstring_ops::compare(destination, "hello!") == 0);
+    cstringOps::copyString(destination, "hello");
+    cstringOps::concatenate(destination, "!");
+    assert(cstringOps::length(destination) == 6);
+    assert(cstringOps::compare(destination, "hello!") == 0);
 }
 """))
 
@@ -89,12 +89,12 @@ int main() {
 #include <limits>
 int main() {
     int value = 0;
-    assert(integer_conversion::parse(" -2147483648 ", value));
+    assert(integerConversion::parse(" -2147483648 ", value));
     assert(value == std::numeric_limits<int>::min());
-    assert(!integer_conversion::parse("12x", value));
-    assert(!integer_conversion::parse("2147483648", value));
-    assert(integer_conversion::format(-255, 16) == "-ff");
-    assert(integer_conversion::format(10, 2) == "1010");
+    assert(!integerConversion::parse("12x", value));
+    assert(!integerConversion::parse("2147483648", value));
+    assert(integerConversion::format(-255, 16) == "-ff");
+    assert(integerConversion::format(10, 2) == "1010");
 }
 """))
 
@@ -104,9 +104,9 @@ int main() {
 int main() {
     std::vector<std::vector<char>> board(9, std::vector<char>(9, '.'));
     board[0][0] = '5'; board[1][1] = '3'; board[4][4] = '7';
-    assert(valid_sudoku(board));
+    assert(validSudoku(board));
     board[0][1] = '5';
-    assert(!valid_sudoku(board));
+    assert(!validSudoku(board));
 }
 """))
 
@@ -117,16 +117,16 @@ int main() {
 int main() {
     using Sort = void (*)(std::vector<int>&);
     const std::vector<Sort> sorts{
-        sorting_algorithms::bubble_sort,
-        sorting_algorithms::insertion_sort,
-        sorting_algorithms::selection_sort,
-        sorting_algorithms::shell_sort,
-        sorting_algorithms::quick_sort,
-        sorting_algorithms::merge_sort,
-        sorting_algorithms::counting_sort,
-        sorting_algorithms::radix_sort,
-        sorting_algorithms::bucket_sort,
-        sorting_algorithms::heap_sort,
+        sortingAlgorithms::bubbleSort,
+        sortingAlgorithms::insertionSort,
+        sortingAlgorithms::selectionSort,
+        sortingAlgorithms::shellSort,
+        sortingAlgorithms::quickSort,
+        sortingAlgorithms::mergeSort,
+        sortingAlgorithms::countingSort,
+        sortingAlgorithms::radixSort,
+        sortingAlgorithms::bucketSort,
+        sortingAlgorithms::heapSort,
     };
     for (Sort sort : sorts) {
         std::vector<int> values{5, 1, 3, 3, -2, 8, 0};
@@ -157,12 +157,12 @@ int main() {
         compile_and_run(include_driver("math_practice_snippets.cc", r"""
 #include <cassert>
 int main() {
-    assert(math_practice::is_prime(2));
-    assert(!math_practice::is_prime(9));
-    assert(math_practice::primes_up_to(10) == std::vector<int>({2, 3, 5, 7}));
-    assert(math_practice::gcd(18, 24) == 6);
-    assert(math_practice::lcm(6, 15) == 30);
-    assert(math_practice::power(3, 4) == 81);
+    assert(mathPractice::isPrime(2));
+    assert(!mathPractice::isPrime(9));
+    assert(mathPractice::primesUpTo(10) == std::vector<int>({2, 3, 5, 7}));
+    assert(mathPractice::gcd(18, 24) == 6);
+    assert(mathPractice::lcm(6, 15) == 30);
+    assert(mathPractice::power(3, 4) == 81);
 }
 """))
 
@@ -170,15 +170,15 @@ int main() {
         compile_and_run(include_driver("number_theory_algorithms.cc", r"""
 #include <cassert>
 int main() {
-    assert(number_theory::is_prime(97));
-    assert(!number_theory::is_prime(9));
-    assert(number_theory::primes_up_to(10) == std::vector<int>({2, 3, 5, 7}));
-    assert(number_theory::prime_factors(84) == std::vector<int>({2, 2, 3, 7}));
-    auto result = number_theory::extended_gcd(30, 18);
+    assert(numberTheory::isPrime(97));
+    assert(!numberTheory::isPrime(9));
+    assert(numberTheory::primesUpTo(10) == std::vector<int>({2, 3, 5, 7}));
+    assert(numberTheory::primeFactors(84) == std::vector<int>({2, 2, 3, 7}));
+    auto result = numberTheory::extendedGcd(30, 18);
     assert(result.gcd == 6);
     assert(30 * result.x + 18 * result.y == result.gcd);
-    assert(number_theory::mod_power(2, 10, 1'000'000'007) == 1024);
-    assert(number_theory::combination_mod(5, 2, 1'000'000'007) == 10);
+    assert(numberTheory::modPower(2, 10, 1'000'000'007) == 1024);
+    assert(numberTheory::combinationMod(5, 2, 1'000'000'007) == 10);
 }
 """))
 
@@ -186,9 +186,9 @@ int main() {
         compile_and_run(include_driver("digit_dp.cc", r"""
 #include <cassert>
 int main() {
-    assert(digit_dp::count_stepping_numbers("0", "21") == 13);
-    assert(digit_dp::count_stepping_numbers("10", "15") == 2);
-    assert(digit_dp::count_stepping_numbers("11", "11") == 0);
+    assert(digitDp::countSteppingNumbers("0", "21") == 13);
+    assert(digitDp::countSteppingNumbers("10", "15") == 2);
+    assert(digitDp::countSteppingNumbers("11", "11") == 0);
 }
 """))
 
@@ -196,12 +196,12 @@ int main() {
         compile_and_run(include_driver("graph_functional_graph_cycles.cc", r"""
 #include <cassert>
 int main() {
-    assert(graph_cycles::shortest_undirected_cycle(
+    assert(graphCycles::shortestUndirectedCycle(
         4, {{0, 1}, {1, 2}, {2, 0}, {2, 3}}) == 3);
-    assert(graph_cycles::shortest_undirected_cycle(
+    assert(graphCycles::shortestUndirectedCycle(
         4, {{0, 1}, {1, 2}, {2, 3}}) == -1);
-    assert(graph_cycles::longest_directed_cycle({1, 2, 0, 2}) == 3);
-    assert(graph_cycles::longest_directed_cycle({1, 2, -1}) == -1);
+    assert(graphCycles::longestDirectedCycle({1, 2, 0, 2}) == 3);
+    assert(graphCycles::longestDirectedCycle({1, 2, -1}) == -1);
 }
 """))
 
@@ -210,13 +210,13 @@ int main() {
 #include <cassert>
 int main() {
     Dinic flow(4);
-    flow.add_edge(0, 1, 2); flow.add_edge(0, 2, 3);
-    flow.add_edge(1, 2, 1); flow.add_edge(1, 3, 1);
-    flow.add_edge(2, 3, 2);
-    assert(flow.max_flow(0, 3) == 3);
+    flow.addEdge(0, 1, 2); flow.addEdge(0, 2, 3);
+    flow.addEdge(1, 2, 1); flow.addEdge(1, 3, 1);
+    flow.addEdge(2, 3, 2);
+    assert(flow.maxFlow(0, 3) == 3);
     Dinic parallel(2);
-    parallel.add_edge(0, 1, 2); parallel.add_edge(0, 1, 3);
-    assert(parallel.max_flow(0, 1) == 5);
+    parallel.addEdge(0, 1, 2); parallel.addEdge(0, 1, 3);
+    assert(parallel.maxFlow(0, 1) == 5);
 }
 """))
 

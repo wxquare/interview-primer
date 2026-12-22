@@ -2,6 +2,8 @@
 // getInstance O(1)，空间 O(1)；单例内部的可变业务状态仍需额外同步。
 // 运行：g++ -std=c++17 singleton_pattern.cc -o singleton && ./singleton
 #include <iostream>
+
+using namespace std;
 class Singleton {
     Singleton() = default;
     ~Singleton() = default;
@@ -15,5 +17,5 @@ class Singleton {
     }
 };
 int main() {
-    std::cout << std::boolalpha << (Singleton::getInstance() == Singleton::getInstance()) << '\n';
+    cout << boolalpha << (Singleton::getInstance() == Singleton::getInstance()) << '\n';
 }

@@ -1,5 +1,7 @@
 #include <iostream>
 
+using namespace std;
+
 struct BSTNode {
     int key;
     BSTNode *left;
@@ -103,7 +105,7 @@ void print(BSTNode *root) {
     if (root == nullptr)
         return;
     print(root->left);
-    std::cout << root->key << '\t';
+    cout << root->key << '\t';
     print(root->right);
 }
 
@@ -113,7 +115,7 @@ int main() {
     insert(root, 4);
     insert(root, 2);
     print(root);
-    std::cout << std::endl;
+    cout << endl;
     erase(root, 4);
     print(root);
     return 0;

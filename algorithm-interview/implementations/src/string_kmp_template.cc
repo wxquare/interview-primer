@@ -50,6 +50,6 @@ int kmp(string &text, string &pattern) {
 int main() {
     string text = "ABABDABACDABABCABAB";
     string pattern = "ABABCABAB";
-    std::cout << kmp(text, pattern) << std::endl;
+    cout << kmp(text, pattern) << endl;
     return 0;
 }

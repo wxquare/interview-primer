@@ -18,9 +18,9 @@
 
 | 文件 | 主题与包含内容 | 主要入口 / 核心类型 | 难度 |
 | --- | --- | --- | --- |
-| [sorting_algorithms_collection.cc](src/sorting_algorithms_collection.cc) | 排序算法合集：冒泡、插入、选择、希尔、快排、归并、基数、计数、桶与堆排序。 | `sorting_algorithms::*_sort` | ★★★ |
-| [number_theory_algorithms.cc](src/number_theory_algorithms.cc) | 数论与随机算法：素数筛、因子、GCD/LCM、扩欧、快速幂、组合数、采样与洗牌。 | `number_theory::is_prime`、`extended_gcd`、`mod_power` | ★★★ |
-| [string_algorithms_collection.cc](src/string_algorithms_collection.cc) | 字符串算法合集：KMP、Trie 与 AC 自动机。 | `kmp`、`Trie`、`acAutomaton` | ★★★★ |
+| [sorting_algorithms_collection.cc](src/sorting_algorithms_collection.cc) | 排序算法合集：冒泡、插入、选择、希尔、快排、归并、基数、计数、桶与堆排序。 | `sortingAlgorithms::*Sort` | ★★★ |
+| [number_theory_algorithms.cc](src/number_theory_algorithms.cc) | 数论与随机算法：素数筛、因子、GCD/LCM、扩欧、快速幂、组合数、采样与洗牌。 | `numberTheory::isPrime`、`extendedGcd`、`modPower` | ★★★ |
+| [string_algorithms_collection.cc](src/string_algorithms_collection.cc) | 字符串算法合集：KMP、Trie 与 AC 自动机。 | `kmp`、`Trie`、`ACAutomaton` | ★★★★ |
 | [range_query_algorithms.cc](src/range_query_algorithms.cc) | 区间更新与查询：差分数组、树状数组、动态开点线段树。 | `difference`、`FenwickTree`、`SegTree` | ★★★★ |
 | [knapsack_dp.cc](src/knapsack_dp.cc) | 背包 DP：0/1、完全、多重、二进制优化与混合背包。 | `zeroOnePack`、`completePack`、`boundedKnapsack`、`mixPack` | ★★★★ |
 | [graph_shortest_path_algorithms.cc](src/graph_shortest_path_algorithms.cc) | 最短路基础合集：无权 BFS、Dijkstra、Bellman-Ford、Floyd。 | `bfs`、`dijkstra`、`bellmanFord`、`floyd` | ★★★★ |
@@ -31,14 +31,15 @@
 
 | 文件 | 题目/用途 | 主入口或核心类型 | 难度 |
 | --- | --- | --- | --- |
-| [cache_lru.cc](src/cache_lru.cc) | LRU 缓存设计。 | `LRUCache` | ★★★ |
+| [cache_lru.cc](src/cache_lru.cc) | LRU 递进实现：基础、TTL、泛型 TTL、线程安全及组合版。 | `LRUCache`、`LRUCacheTTL`、`GenericLRUCacheTTL`、`ThreadSafeLRU`、`ThreadSafeLRUCacheTTL` | ★★★ |
+| [cache_lru.go](src/cache_lru.go) | Go LRU 递进实现：基础、TTL、泛型 TTL、线程安全及组合版。 | `LRUCache`、`LRUCacheTTL`、`GenericLRUCacheTTL`、`ThreadSafeLRU`、`ThreadSafeLRUCacheTTL` | ★★★ |
 | [cache_lfu.cc](src/cache_lfu.cc) | LFU 缓存设计。 | `LFUCache` | ★★★★ |
 | [union_find.cc](src/union_find.cc) | 并查集：连通性、合并与路径压缩。 | `UnionFind` | ★★ |
 | [fenwick_tree.cc](src/fenwick_tree.cc) | 树状数组：单点更新、前缀和与区间和。 | `FenwickTree` | ★★★ |
 | [segment_tree.cc](src/segment_tree.cc) | 动态开点线段树与懒标记。 | `SegTree` | ★★★★ |
 | [persistent_segment_tree.cc](src/persistent_segment_tree.cc) | 主席树：区间第 k 小。 | `PersistentSegmentTree` | ★★★★★ |
 | [sparse_table.cc](src/sparse_table.cc) | 静态区间最值查询。 | `SparseTableMin` | ★★★ |
-| [monotonic_structures.cc](src/monotonic_structures.cc) | 单调栈与单调队列。 | `next_greater_index`、`sliding_window_maximum` | ★★★ |
+| [monotonic_structures.cc](src/monotonic_structures.cc) | 单调栈与单调队列。 | `nextGreaterIndex`、`slidingWindowMaximum` | ★★★ |
 | [binary_search.cc](src/binary_search.cc) | 递归与迭代二分查找。 | `binarySearch` | ★ |
 | [binary_search_tree.cc](src/binary_search_tree.cc) | 二叉搜索树插入、查找与删除。 | `BinarySearchTree` | ★★★ |
 | [trie.cc](src/trie.cc) | 前缀树实现。 | `Trie` | ★★★ |
@@ -52,24 +53,24 @@
 | --- | --- | --- | --- |
 | [graph_bridges.cc](src/graph_bridges.cc) | 求无向图桥与割点。 | `BridgeAndCutVertex` | ★★★★ |
 | [tarjan.cc](src/tarjan.cc) | Tarjan 强连通分量。 | `tarjan` | ★★★★ |
-| [graph_zero_one_bfs.cc](src/graph_zero_one_bfs.cc) | 0-1 BFS。 | `zero_one_bfs` | ★★★ |
+| [graph_zero_one_bfs.cc](src/graph_zero_one_bfs.cc) | 0-1 BFS。 | `zeroOneBfs` | ★★★ |
 | [graph_minimum_spanning_tree.cc](src/graph_minimum_spanning_tree.cc) | Kruskal 最小生成树。 | `kruskal` | ★★★ |
 | [graph_topological_sort.cc](src/graph_topological_sort.cc) | Kahn 拓扑排序与环检测。 | `topologicalSort` | ★★★ |
 | [graph_bipartite_matching.cc](src/graph_bipartite_matching.cc) | 二分图判定与匈牙利匹配。 | `isBipartite`、`maximumMatching` | ★★★★ |
-| [graph_max_flow_dinic.cc](src/graph_max_flow_dinic.cc) | Dinic 最大流。 | `Dinic::add_edge`、`max_flow` | ★★★★★ |
+| [graph_max_flow_dinic.cc](src/graph_max_flow_dinic.cc) | Dinic 最大流。 | `Dinic::addEdge`、`maxFlow` | ★★★★★ |
 | [min_cost_max_flow.cc](src/min_cost_max_flow.cc) | 最小费用最大流。 | `MinCostMaxFlow` | ★★★★★ |
 | [traveling_salesman.cc](src/traveling_salesman.cc) | 状压 DP 求 TSP。 | `travelingSalesman` | ★★★★★ |
-| [manacher.cc](src/manacher.cc) | 线性最长回文子串。 | `longest_palindromic_substring` | ★★★★ |
+| [manacher.cc](src/manacher.cc) | 线性最长回文子串。 | `longestPalindromicSubstring` | ★★★★ |
 | [z_function.cc](src/z_function.cc) | Z 函数。 | `z_function` | ★★★ |
-| [digit_dp.cc](src/digit_dp.cc) | 数位 DP。 | `digit_dp::count_stepping_numbers` | ★★★★ |
-| [matrix_exponentiation.cc](src/matrix_exponentiation.cc) | 矩阵快速幂。 | `matrix_power` | ★★★ |
+| [digit_dp.cc](src/digit_dp.cc) | 数位 DP。 | `digitDp::countSteppingNumbers` | ★★★★ |
+| [matrix_exponentiation.cc](src/matrix_exponentiation.cc) | 矩阵快速幂。 | `matrixPower` | ★★★ |
 
 ## 工程与手撕代码示例
 
 | 文件 | 题目/用途 | 主入口或核心类型 | 难度 |
 | --- | --- | --- | --- |
 | [bounded_producer_consumer.cc](src/bounded_producer_consumer.cc) | C++ 有界生产者—消费者模型。 | `ProducerConsumer` | ★★★ |
-| [c_string_operations.cc](src/c_string_operations.cc) | C 风格字符串的复制、移动、填充、拼接、比较和长度操作。 | `cstring_ops` | ★★★ |
+| [c_string_operations.cc](src/c_string_operations.cc) | C 风格字符串的复制、移动、填充、拼接、比较和长度操作。 | `cstringOps` | ★★★ |
 | [concurrency_dining_philosophers.go](src/concurrency_dining_philosophers.go) | 哲学家进餐与死锁规避。 | `DiningPhilosophers` | ★★★★ |
 | [concurrency_h2o.go](src/concurrency_h2o.go) | 并发协调生成 H₂O。 | `H2O` | ★★★ |
 | [concurrency_producer_consumer.go](src/concurrency_producer_consumer.go) | Go 并发生产与消费。 | `main` | ★★★ |
@@ -93,7 +94,7 @@
 | --- | --- | --- | --- |
 | [graph_shortest_path_visiting_all_nodes.cc](src/graph_shortest_path_visiting_all_nodes.cc) | 访问所有节点的最短路径（状态压缩 BFS）。 | `shortestPathLength` | ★★★★★ |
 | [graph_a_star_eight_puzzle.cc](src/graph_a_star_eight_puzzle.cc) | 八数码 A* 搜索。 | `solvePuzzle` | ★★★★★ |
-| [interview_valid_sudoku.cc](src/interview_valid_sudoku.cc) | 判断 9×9 数独是否合法。 | `valid_sudoku` | ★★ |
+| [interview_valid_sudoku.cc](src/interview_valid_sudoku.cc) | 判断 9×9 数独是否合法。 | `validSudoku` | ★★ |
 
 ## 面经手撕与逻辑题单（70 题）
 
@@ -112,7 +113,7 @@
 | 实现栈 | [stack_array.cc](src/stack_array.cc) | 【动态数组栈；几何扩容与空栈边界】 |
 | 使用队列实现栈 | [stack_using_queues.cc](src/stack_using_queues.cc) | 【单队列入队后旋转；push O(n)、pop O(1)】 |
 | 使用栈实现队列 | [queue_using_stacks.cc](src/queue_using_stacks.cc) | 【输入/输出双栈；只在输出栈为空时转移】 |
-| 支持泛型和过期时间的 LRU 缓存 | [cache_lru_ttl.cc](src/cache_lru_ttl.cc) | 【泛型键值、每条记录 TTL；put 重置、get 不续期，先清过期再淘汰】 |
+| 支持过期时间与泛型的 LRU 缓存 | [cache_lru.cc](src/cache_lru.cc) | 【递进学习：普通 LRU → int 版 LRUCacheTTL → 泛型 GenericLRUCacheTTL；秒级 Unix 时间戳，put 重置 TTL，get 不续期，先清过期再淘汰】 |
 | 用数组实现 Map | [map_open_addressing.cc](src/map_open_addressing.cc) | 【数组 + 线性探测；墓碑删除、负载因子与扩容，无现成哈希表】 |
 
 ### 2. 并发、同步与异步
@@ -133,7 +134,7 @@
 | 使用 AQS 实现可重入公平锁 | [AqsFairReentrantLock.java](src/AqsFairReentrantLock.java) | 【AQS state 保存重入次数；公平队列、持有者检查、Condition 与限时获取】 |
 | 编写三个线程形成死锁的程序 | [concurrency_three_thread_deadlock.cc](src/concurrency_three_thread_deadlock.cc) | 【三锁环形等待 + 屏障；需显式 --deadlock，启用后不会自行结束】 |
 | 三个 goroutine 顺序打印 123，共循环 100 次 | [concurrency_print_123.go](src/concurrency_print_123.go) | 【三个令牌通道传递打印权；123 循环 100 次，最后一轮停止传递】 |
-| 线程安全的 LRU 缓存 | [cache_lru_thread_safe.cc](src/cache_lru_thread_safe.cc) | 【同一 mutex 保护哈希、链表移动和淘汰；返回值副本】 |
+| 线程安全的 LRU 缓存 | [cache_lru.cc](src/cache_lru.cc) | 【ThreadSafeLRU 保护基础 LRU；ThreadSafeLRUCacheTTL 组合泛型与 TTL；整体加锁、返回副本】 |
 | 两个栈实现线程安全队列 | [queue_two_stacks_thread_safe.cc](src/queue_two_stacks_thread_safe.cc) | 【模板双栈队列；互斥锁保护转移，支持 try_pop、阻塞 wait_pop 与 close；含 FIFO 和多生产者/多消费者测试】 |
 | 两个栈实现线程安全队列（Go） | [queue_two_stacks_thread_safe.go](src/queue_two_stacks_thread_safe.go) | 【int 双栈 + mutex/Cond；TryPop、WaitPop、Close，含 FIFO 与并发无丢失/重复校验】 |
 
@@ -221,7 +222,7 @@
 ```bash
 mkdir -p .agents/build
 # C++17；涉及线程的示例加 -pthread
-g++ -std=c++17 -pthread algorithm-interview/implementations/src/cache_lru_thread_safe.cc -o .agents/build/lru
+g++ -std=c++17 -pthread algorithm-interview/implementations/src/cache_lru.cc -o .agents/build/lru
 .agents/build/lru
 # Go 1.18+（泛型 Set 需要），每次指定一个文件
 go run algorithm-interview/implementations/src/concurrency_worker_pool.go

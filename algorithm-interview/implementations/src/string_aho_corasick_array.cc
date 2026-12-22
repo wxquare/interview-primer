@@ -70,7 +70,7 @@ void buildFailurePointer(TrieNode *root) {
 }
 
 // AC 自动机匹配
-void acAutomaton(TrieNode *root, string text) {
+void ACAutomaton(TrieNode *root, string text) {
     TrieNode *curr = root;
     for (int i = 0; i < text.length(); i++) {
         int idx = text[i] - 'a';
@@ -103,7 +103,7 @@ int main() {
     }
 
     buildFailurePointer(root);
-    acAutomaton(root, text);
+    ACAutomaton(root, text);
 
     return 0;
 }

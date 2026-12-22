@@ -62,11 +62,11 @@ void CustomPriorityQueue() {
     pq1.push(1);
     pq1.push(1);
     pq1.push(2);
-    std::cout << pq1.size() << '\t' << pq1.top() << std::endl;
+    cout << pq1.size() << '\t' << pq1.top() << endl;
     pq1.pop();
-    std::cout << pq1.size() << '\t' << pq1.top() << std::endl;
+    cout << pq1.size() << '\t' << pq1.top() << endl;
     pq1.pop();
-    std::cout << pq1.size() << '\t' << pq1.top() << std::endl;
+    cout << pq1.size() << '\t' << pq1.top() << endl;
 
     priority_queue<int, vector<int>, greater<int>> pq2; // 最小堆
     pq2.push(1);

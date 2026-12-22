@@ -10,31 +10,33 @@
 #include <stdexcept>
 #include <string>
 #include <unordered_map>
+
+using namespace std;
 class IpRateLimiter {
-    using Clock = std::chrono::steady_clock;
-    std::unordered_map<std::string, std::deque<Clock::time_point>> requests_;
-    std::mutex mutex_;
+    using Clock = chrono::steady_clock;
+    unordered_map<string, deque<Clock::time_point>> requests;
+    mutex mu;
 
   public:
-    bool allow(const std::string &ip) {
+    bool allow(const string &ip) {
         if (ip.empty())
-            throw std::invalid_argument("empty IP");
-        std::lock_guard<std::mutex> lock(mutex_);
+            throw invalid_argument("empty IP");
+        lock_guard<mutex> lock(mu);
         auto now = Clock::now();
-        auto &times = requests_[ip];
-        while (!times.empty() && times.front() <= now - std::chrono::seconds(1))
+        auto &times = requests[ip];
+        while (!times.empty() && times.front() <= now - chrono::seconds(1))
             times.pop_front();
         if (times.size() >= 10)
             return false;
         times.push_back(now);
         return true;
     }
-    void cleanup_idle() {
-        std::lock_guard<std::mutex> lock(mutex_);
-        auto cutoff = Clock::now() - std::chrono::seconds(1);
-        for (auto it = requests_.begin(); it != requests_.end();) {
+    void cleanupIdle() {
+        lock_guard<mutex> lock(mu);
+        auto cutoff = Clock::now() - chrono::seconds(1);
+        for (auto it = requests.begin(); it != requests.end();) {
             if (it->second.empty() || it->second.back() <= cutoff)
-                it = requests_.erase(it);
+                it = requests.erase(it);
             else
                 ++it;
         }
@@ -43,5 +45,5 @@ class IpRateLimiter {
 int main() {
     IpRateLimiter limiter;
     for (int i = 0; i < 11; ++i)
-        std::cout << std::boolalpha << limiter.allow("127.0.0.1") << '\n';
+        cout << boolalpha << limiter.allow("127.0.0.1") << '\n';
 }

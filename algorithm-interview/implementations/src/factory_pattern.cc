@@ -1,5 +1,7 @@
 #include <iostream>
 
+using namespace std;
+
 enum CTYPE { PRODUCTA, PRODUCTB };
 class Product {
   public:
@@ -10,14 +12,14 @@ class Product {
 class ProductA : public Product {
   public:
     void func() {
-        std::cout << "create ProductA..." << std::endl;
+        cout << "create ProductA..." << endl;
     }
 };
 
 class ProductB : public Product {
   public:
     void func() {
-        std::cout << "create ProductB..." << std::endl;
+        cout << "create ProductB..." << endl;
     }
 };
 

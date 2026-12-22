@@ -1,11 +1,13 @@
 #include <stdexcept>
 #include <vector>
 
-using Matrix = std::vector<std::vector<long long>>;
+using namespace std;
+
+using Matrix = vector<vector<long long>>;
 
 Matrix multiply(const Matrix &a, const Matrix &b, long long mod) {
     int n = a.size(), m = b[0].size(), inner = b.size();
-    Matrix result(n, std::vector<long long>(m));
+    Matrix result(n, vector<long long>(m));
     for (int i = 0; i < n; ++i)
         for (int k = 0; k < inner; ++k)
             if (a[i][k])
@@ -14,9 +16,9 @@ Matrix multiply(const Matrix &a, const Matrix &b, long long mod) {
     return result;
 }
 
-Matrix matrix_power(Matrix base, long long exponent, long long mod) {
+Matrix matrixPower(Matrix base, long long exponent, long long mod) {
     int n = base.size();
-    Matrix result(n, std::vector<long long>(n));
+    Matrix result(n, vector<long long>(n));
     for (int i = 0; i < n; ++i)
         result[i][i] = 1;
     while (exponent) {

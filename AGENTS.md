@@ -43,6 +43,21 @@ English for technical execution details.
 - Use Markdown for text work products unless another format is explicitly
   required.
 
+## C++ 面试代码命名与风格
+
+以下规则适用于本项目新增或修改的 C++ 面试代码，包括独立源码和文档中的 C++ 示例。以简洁、直观、方便面试手写和逐步学习为目标；既有代码按实际修改范围逐步统一。
+
+- 类、结构体、类型别名和模板类型参数使用大驼峰，如 `LRUCache`、`ThreadSafeLRU`、`Node`、`Key`、`Value`。常见缩写 `LRU`、`TTL` 保持全大写，组合类型名统一写作 `LRUCacheTTL`、`ThreadSafeLRUCacheTTL`。
+- 函数和方法使用小驼峰，通常以动词开头，如 `get`、`put`、`removeExpired`、`nowSeconds`。
+- 成员变量、参数和局部变量统一使用小驼峰，如 `cache`、`keyTable`、`capacity`、`ttlSeconds`。不使用下划线分词、成员变量尾部 `_` 或 `m_` 等前缀。
+- 含义清楚时允许常见短名，如迭代器 `it`、容量 `cap`、互斥锁 `mu`；不要为简短牺牲可读性。时间等带单位的数值应在名称中体现单位，如 `ttlSeconds`。
+- 独立练习 `.cc` 文件在头文件引用之后统一写 `using namespace std;`，正文直接使用 `list`、`unordered_map` 等标准库名称。可复用头文件不在全局导入命名空间，以免影响包含方。
+- 优先直接使用标准容器，用 `auto` 简化迭代器声明；仅在确实有助于理解时引入类型别名、辅助函数或抽象层。
+- 使用提前返回减少嵌套，保持控制流程直观。简化代码时仍须保留必要的边界处理和正确性约束。
+- 同一题目的递进版本保持相同的核心字段命名、数据结构约定和操作顺序，每一步突出新增能力，并用简短中文注释说明。
+- 中文注释重点解释问题约定、边界、复杂度和实现原因，避免逐行复述代码。工程扩展与测试不要淹没面试核心实现。
+- 排版遵循仓库根目录的 `.clang-format`：4 空格缩进、100 字符行宽。命名规则需要人工保持，格式化工具不会自动重命名标识符。
+
 ## 学习专题文档分层
 
 - `algorithm-interview/leetcode/README.md` 负责导航、粗粒度分类和完整题单；不在这里堆放完整推导、长表格或重复模板。

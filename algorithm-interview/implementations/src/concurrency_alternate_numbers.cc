@@ -5,22 +5,24 @@
 #include <iostream>
 #include <mutex>
 #include <thread>
+
+using namespace std;
 int main() {
-    std::mutex mutex;
-    std::condition_variable ready;
+    mutex mu;
+    condition_variable ready;
     int next = 1;
     auto print = [&](int parity) {
         for (;;) {
-            std::unique_lock<std::mutex> lock(mutex);
+            unique_lock<mutex> lock(mu);
             ready.wait(lock, [&] { return next > 10 || next % 2 == parity; });
             if (next > 10)
                 return;
-            std::cout << next++ << '\n';
+            cout << next++ << '\n';
             lock.unlock();
             ready.notify_all();
         }
     };
-    std::thread odd(print, 1), even(print, 0);
+    thread odd(print, 1), even(print, 0);
     odd.join();
     even.join();
 }

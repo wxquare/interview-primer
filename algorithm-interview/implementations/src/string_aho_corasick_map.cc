@@ -86,6 +86,6 @@ class Solution {
 int main(int argc, char const *argv[]) {
     string word = "aaaabaaacc";
     vector<string> forbidden = {"bcca", "aaa", "aabaa", "baaac"};
-    std::cout << Solution().longestValidSubstring(word, forbidden) << std::endl;
+    cout << Solution().longestValidSubstring(word, forbidden) << endl;
     return 0;
 }
