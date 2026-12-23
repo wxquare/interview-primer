@@ -57,7 +57,7 @@
 
 模板与题目：
 
-- [区间查询教学文档](../../templates/专题-区间查询与统计.md)
+- [区间查询教学文档](../../templates/2-数据结构.md#11-区间查询与统计)
 - [树状数组模板](../../implementations/src/fenwick_tree.cc)
 - [线段树模板](../../implementations/src/segment_tree.cc)
 - [主席树模板](../../implementations/src/persistent_segment_tree.cc)

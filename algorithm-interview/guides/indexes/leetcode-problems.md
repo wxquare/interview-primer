@@ -2,12 +2,18 @@
 
 [LeetCode 题目目录](../../leetcode/README.md) / [按来源索引](problems-by-source.md) / [按主题索引](problems-by-topic.md) / [按模式索引](problems-by-pattern.md)
 
-本索引覆盖 [leetcode/README.md](../../leetcode/README.md) 中出现的全部 LeetCode 题目，并补充仓库中尚未进入 README 题单的本地源码题。README 题单共 525 个唯一题目；仓库另有 140 个未进入 README 的本地源码题；索引另收录 1 个扩展题目，合计 666 条。README 题目没有本地源码时，题目标题直接链接到 LeetCode 原题；已有源码的补充条目链接到仓库文件。
+本索引覆盖 [leetcode/README.md](../../leetcode/README.md) 中出现的全部 LeetCode 题目，并补充仓库中尚未进入 README 题单的本地源码题。README 题单共 574 个唯一题目；仓库另有 126 个未进入 README 的本地源码题；索引另收录 1 个扩展题目，合计 701 条。README 题目没有本地源码时，题目标题直接链接到 LeetCode 原题；已有源码的补充条目链接到仓库文件。
 
 ## 基础算法
 
 | 题目 | 本地源码 |
 | --- | --- |
+| [443. 压缩字符串](https://leetcode.cn/problems/string-compression) | - |
+| [692. 前 K 个高频单词](https://leetcode.cn/problems/top-k-frequent-words) | - |
+| [763. 划分字母区间](https://leetcode.cn/problems/partition-labels) | - |
+| [973. 最接近原点的 K 个点](https://leetcode.cn/problems/k-closest-points-to-origin) | - |
+| [974. 和可被 K 整除的子数组](https://leetcode.cn/problems/subarray-sums-divisible-by-k) | - |
+| [992. K 个不同整数的子数组](https://leetcode.cn/problems/subarrays-with-k-different-integers) | - |
 | [125. 验证回文串](https://leetcode.cn/problems/valid-palindrome) | - |
 | [26. 删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array) | [26_remove_duplicates_from_sorted_array.cc](../../leetcode/基础算法/26_remove_duplicates_from_sorted_array.cc) |
 | [2938. 区分黑球与白球](https://leetcode.cn/problems/separate-black-and-white-balls) | - |
@@ -68,6 +74,15 @@
 
 | 题目 | 本地源码 |
 | --- | --- |
+| [432. 全 O(1) 的数据结构](https://leetcode.cn/problems/all-oone-data-structure) | - |
+| [715. Range 模块](https://leetcode.cn/problems/range-module) | - |
+| [765. 情侣牵手](https://leetcode.cn/problems/couples-holding-hands) | - |
+| [947. 移除最多的同行或同列石头](https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column) | - |
+| [959. 由斜杠划分区域](https://leetcode.cn/problems/regions-cut-by-slashes) | - |
+| [1032. 字符流](https://leetcode.cn/problems/stream-of-characters) | - |
+| [1206. 设计跳表](https://leetcode.cn/problems/design-skiplist) | - |
+| [1438. 绝对差不超过限制的最长连续子数组](https://leetcode.cn/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) | - |
+| [1696. 跳跃游戏 VI](https://leetcode.cn/problems/jump-game-vi) | - |
 | [48. 旋转图像](https://leetcode.cn/problems/rotate-image) | [48_rotate_image.cc](../../leetcode/基础算法/48_rotate_image.cc) |
 | [61. 旋转链表](https://leetcode.cn/problems/rotate-list) | [61_rotate_list.cc](../../leetcode/基础算法/61_rotate_list.cc) |
 | [189. 轮转数组](https://leetcode.cn/problems/rotate-array) | - |
@@ -300,6 +315,8 @@
 
 | 题目 | 本地源码 |
 | --- | --- |
+| [1250. 检查「好数组」](https://leetcode.cn/problems/check-if-it-is-a-good-array) | - |
+| [1835. 所有数对按位与结果的异或和](https://leetcode.cn/problems/find-xor-sum-of-all-pairs-bitwise-and) | - |
 | [89. 格雷编码](https://leetcode.cn/problems/gray-code) | - |
 | [204. 计数质数](https://leetcode.cn/problems/count-primes) | - |
 | [263. 丑数](https://leetcode.cn/problems/ugly-number) | - |
@@ -336,6 +353,12 @@
 
 | 题目 | 本地源码 |
 | --- | --- |
+| [35. 搜索插入位置](https://leetcode.cn/problems/search-insert-position) | - |
+| [78. 子集](https://leetcode.cn/problems/subsets) | - |
+| [90. 子集 II](https://leetcode.cn/problems/subsets-ii) | - |
+| [773. 滑动谜题](https://leetcode.cn/problems/sliding-puzzle) | - |
+| [1755. 最接近目标值的子序列和](https://leetcode.cn/problems/closest-subsequence-sum) | - |
+| [2035. 将数组分成两个数组并最小化数组和的差](https://leetcode.cn/problems/partition-array-into-two-arrays-to-minimize-sum-difference) | - |
 | [4. 寻找两个正序数组的中位数](https://leetcode.cn/problems/median-of-two-sorted-arrays) | [4_median_of_two_sorted_arrays.cc](../../leetcode/数据结构/4_median_of_two_sorted_arrays.cc) |
 | [34. 在排序数组中查找元素的第一个和最后一个位置](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array) | - |
 | [69. x 的平方根](https://leetcode.cn/problems/sqrtx) | [69_sqrt_x.cc](../../leetcode/数学/69_sqrt_x.cc) |
@@ -457,6 +480,9 @@
 
 | 题目 | 本地源码 |
 | --- | --- |
+| [2608. 图中的最短环](https://leetcode.cn/problems/shortest-cycle-in-a-graph) | - |
+| [2097. 合法重新排列数对](https://leetcode.cn/problems/valid-arrangement-of-pairs) | - |
+| [1820. 最多邀请的个数](https://leetcode.cn/problems/maximum-number-of-accepted-invitations) | - |
 | [684. 冗余连接](https://leetcode.cn/problems/redundant-connection) | [684_redundant_connection.cc](../../leetcode/图论/684_redundant_connection.cc) |
 | [721. 账户合并](https://leetcode.cn/problems/accounts-merge) | - |
 | [924. 尽量减少恶意软件的传播](https://leetcode.cn/problems/minimize-malware-spread) | - |
@@ -734,3 +760,17 @@
 | 题目 | 本地源码 |
 | --- | --- |
 | [1380. 矩阵中的幸运数](https://leetcode.cn/problems/lucky-numbers-in-a-matrix) | 待补 |
+
+## 并发与同步
+
+| 题目 | 本地源码 |
+| --- | --- |
+| [1114. 按序打印](https://leetcode.cn/problems/print-in-order) | - |
+| [1115. 交替打印 FooBar](https://leetcode.cn/problems/print-foobar-alternately) | - |
+| [1116. 打印零与奇偶数](https://leetcode.cn/problems/print-zero-even-odd) | - |
+| [1117. H2O 生成](https://leetcode.cn/problems/building-h2o) | - |
+| [1188. 设计有限阻塞队列](https://leetcode.cn/problems/design-bounded-blocking-queue) | - |
+| [1195. 多线程 Fizz Buzz](https://leetcode.cn/problems/fizz-buzz-multithreaded) | - |
+| [1226. 哲学家进餐](https://leetcode.cn/problems/the-dining-philosophers) | - |
+| [1242. 多线程网络爬虫](https://leetcode.cn/problems/web-crawler-multithreaded) | - |
+| [1279. 红绿灯路口](https://leetcode.cn/problems/traffic-light-controlled-intersection) | - |

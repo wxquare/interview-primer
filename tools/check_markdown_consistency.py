@@ -38,10 +38,6 @@ CANONICAL_TEMPLATES = tuple(
     f"{index}-{name}.md"
     for index, name in enumerate(CANONICAL_CATEGORIES, 1)
 )
-CROSS_TOPIC_TEMPLATES = (
-    "专题-区间查询与统计.md",
-    "专题-路径问题.md",
-)
 ALGORITHM_ROOT = Path("algorithm-interview")
 LEETCODE_ROOT = ALGORITHM_ROOT / "leetcode"
 TEMPLATE_ROOT = ALGORITHM_ROOT / "templates"
@@ -388,7 +384,7 @@ def validate_taxonomy_structure(root: Path) -> List[str]:
 
     template_root = root / TEMPLATE_ROOT
     if template_root.exists():
-        expected_templates = set(CANONICAL_TEMPLATES + CROSS_TOPIC_TEMPLATES)
+        expected_templates = set(CANONICAL_TEMPLATES) | {"7-智力与逻辑.md", "8-并发与同步.md"}
         actual_templates = {
             path.name
             for path in template_root.glob("*.md")
@@ -407,7 +403,7 @@ def validate_taxonomy_structure(root: Path) -> List[str]:
             match = re.match(r"^## (\d+)\. (.+)$", line)
             if match:
                 headings.append((int(match.group(1)), match.group(2)))
-        expected_headings = list(enumerate(CANONICAL_CATEGORIES, 1))
+        expected_headings = list(enumerate((*CANONICAL_CATEGORIES, "智力与逻辑", "并发与同步"), 1))
         if headings != expected_headings:
             errors.append(
                 f"{readme}:README 主分类不一致：实际 {headings}，"

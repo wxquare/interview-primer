@@ -18,7 +18,7 @@
 | 栈、队列与单调结构 | 需要维护最近极值、窗口极值或嵌套状态。 | [数据结构指南](../../templates/2-数据结构.md) | [monotonic_structures.cc](../../implementations/src/monotonic_structures.cc) | [239. 滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum) |
 | 并查集 | 动态合并集合并查询连通性。 | [数据结构指南](../../templates/2-数据结构.md) | [union_find.cc](../../implementations/src/union_find.cc) | [684. 冗余连接](https://leetcode.cn/problems/redundant-connection) |
 | Trie 与字符串结构 | 前缀查询、多模式匹配或字符串状态转移。 | [数据结构指南](../../templates/2-数据结构.md) | [string_algorithms_collection.cc](../../implementations/src/string_algorithms_collection.cc) | [208. 实现 Trie（前缀树）](https://leetcode.cn/problems/implement-trie-prefix-tree) |
-| 树状数组与线段树 | 单点/区间更新和区间聚合查询。 | [区间查询指南](../../templates/专题-区间查询与统计.md) | [range_query_algorithms.cc](../../implementations/src/range_query_algorithms.cc) | [307. 区域和检索 - 数组可修改](https://leetcode.cn/problems/range-sum-query-mutable) |
+| 树状数组与线段树 | 单点/区间更新和区间聚合查询。 | [区间查询指南](../../templates/2-数据结构.md#11-区间查询与统计) | [range_query_algorithms.cc](../../implementations/src/range_query_algorithms.cc) | [307. 区域和检索 - 数组可修改](https://leetcode.cn/problems/range-sum-query-mutable) |
 | 数据结构设计 | 要求 O(1) 访问、淘汰、频次或随机抽样。 | [数据结构指南](../../templates/2-数据结构.md) | [lru_cache_design.cc](../../implementations/src/lru_cache_design.cc) | [146. LRU 缓存](https://leetcode.cn/problems/lru-cache) |
 
 ## 数学
@@ -60,13 +60,19 @@
 
 | Template | Trigger | Note | Code | Related practice |
 | --- | --- | --- | --- | --- |
-| 前缀和与差分数组 | 静态区间和或批量区间更新。 | [区间查询指南](../../templates/专题-区间查询与统计.md) | [range_query_algorithms.cc](../../implementations/src/range_query_algorithms.cc) | [724. 寻找数组的中心下标](../../leetcode/基础算法/模拟/724_pivot_index.cc) |
-| 树状数组 | 单点更新与前缀和或区间和查询。 | [区间查询指南](../../templates/专题-区间查询与统计.md) | [fenwick_tree.cc](../../implementations/src/fenwick_tree.cc) | [307. 区域和检索 - 数组可修改](../../leetcode/图论/307_range_sum_query_mutable.cc) |
-| 线段树 | 自定义合并或懒更新的区间聚合。 | [区间查询指南](../../templates/专题-区间查询与统计.md) | [segment_tree.cc](../../implementations/src/segment_tree.cc) | [218. 天际线问题](../../leetcode/数据结构/218_the_skyline_problem.cc) |
+| 前缀和与差分数组 | 静态区间和或批量区间更新。 | [区间查询指南](../../templates/2-数据结构.md#11-区间查询与统计) | [range_query_algorithms.cc](../../implementations/src/range_query_algorithms.cc) | [724. 寻找数组的中心下标](../../leetcode/基础算法/模拟/724_pivot_index.cc) |
+| 树状数组 | 单点更新与前缀和或区间和查询。 | [区间查询指南](../../templates/2-数据结构.md#11-区间查询与统计) | [fenwick_tree.cc](../../implementations/src/fenwick_tree.cc) | [307. 区域和检索 - 数组可修改](../../leetcode/图论/307_range_sum_query_mutable.cc) |
+| 线段树 | 自定义合并或懒更新的区间聚合。 | [区间查询指南](../../templates/2-数据结构.md#11-区间查询与统计) | [segment_tree.cc](../../implementations/src/segment_tree.cc) | [218. 天际线问题](../../leetcode/数据结构/218_the_skyline_problem.cc) |
 | 可持久化线段树 | 不可变前缀版本上的离线顺序统计。 | [区间数据结构](../roadmap/03-advanced-topics.md#interval-data-structures) | [persistent_segment_tree.cc](../../implementations/src/persistent_segment_tree.cc) | [327. 区间和的个数](../../leetcode/数据结构/327_count_of_range_sum.cc) |
 
 ## 专题：路径问题
 
 | Template | Trigger | Note | Code | Related practice |
 | --- | --- | --- | --- | --- |
-| 路径问题选型与方案恢复 | 网格、树或图上的可达性、最优路径、路径计数或具体方案。 | [路径问题专题](../../templates/专题-路径问题.md) | [graph_shortest_path_algorithms.cc](../../implementations/src/graph_shortest_path_algorithms.cc) | [64. 最小路径和](https://leetcode.cn/problems/minimum-path-sum) |
+| 路径问题选型与方案恢复 | 网格、树或图上的可达性、最优路径、路径计数或具体方案。 | [路径问题专题](../../templates/6-图论.md#路径问题建模选型与方案恢复) | [graph_shortest_path_algorithms.cc](../../implementations/src/graph_shortest_path_algorithms.cc) | [64. 最小路径和](https://leetcode.cn/problems/minimum-path-sum) |
+
+## 并发与同步
+
+| Template | Trigger | Note | Code | Related practice |
+| --- | --- | --- | --- | --- |
+| 并发状态与同步 | 多线程共享状态、按序执行、阻塞等待或任务收尾。 | [并发与同步手册](../../templates/8-并发与同步.md) | [有界生产者消费者](../../implementations/src/bounded_producer_consumer.cc) | [1188. 设计有限阻塞队列](https://leetcode.cn/problems/design-bounded-blocking-queue) |

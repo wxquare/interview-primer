@@ -10,7 +10,7 @@
 
 专题文档约定：[LeetCode README](../leetcode/README.md) 负责粗粒度分类和完整题单，下面的 Markdown 模板负责系统学习、核心模板和 7 天复习闭环。
 
-## 六大分类
+## 八大分类
 
 | 文档 | 用途 |
 | --- | --- |
@@ -19,14 +19,9 @@
 | [3-数学.md](3-数学.md) | 数论、模运算、组合、数位、位运算、随机化和几何。 |
 | [4-搜索.md](4-搜索.md) | 二分、答案二分、BFS、DFS/回溯、逆向搜索和启发式搜索。 |
 | [5-动态规划.md](5-动态规划.md) | 状态定义、转移、背包和常见动态规划模型。 |
-| [6-图论.md](6-图论.md) | 图的建模、遍历、最短路、连通性和图上高级算法。 |
-
-## 跨分类专题
-
-| 文档 | 用途 |
-| --- | --- |
-| [专题-区间查询与统计.md](专题-区间查询与统计.md) | 前缀和、差分、树状数组、线段树、莫队和区间统计。 |
-| [专题-路径问题.md](专题-路径问题.md) | 网格、树和图上的路径建模、最优路径与方案恢复。 |
+| [6-图论.md](6-图论.md) | 图的建模、遍历、最短路、连通性和图上高级算法，含[路径选型与方案恢复](6-图论.md#路径问题建模选型与方案恢复)。 |
+| [7-智力与逻辑.md](7-智力与逻辑.md) | 第 7 类：7 道经典面试题的完整题面、模型推导、操作策略和 7 天复习安排。 |
+| [8-并发与同步.md](8-并发与同步.md) | 顺序协调、分组同步、阻塞队列、锁竞争、任务调度及本地扩展代码。 |
 
 ## 图论与树
 
@@ -65,7 +60,7 @@
 | [persistent_segment_tree.cc](../implementations/src/persistent_segment_tree.cc) | 主席树：按前缀版本插入离散值，并查询任意子数组的第 k 小值。 |
 | [sparse_table.cc](../implementations/src/sparse_table.cc) | ST 表：静态区间最小值预处理与 `O(1)` 查询。 |
 | [range_query_algorithms.cc](../implementations/src/range_query_algorithms.cc) | 包含差分数组区间增减、树状数组单点更新/区间和、动态开点线段树的区间更新与查询。 |
-| [专题-区间查询与统计.md](专题-区间查询与统计.md) | 教学文档：从选型、推导到 C++17 模板，覆盖前缀和/差分、离散化、BIT、线段树、莫队和随机哈希。 |
+| [区间查询与统计](2-数据结构.md#11-区间查询与统计) | 教学文档：从选型、推导到 C++17 模板，覆盖前缀和/差分、离散化、BIT、线段树、莫队和随机哈希。 |
 | [monotonic_structures.cc](../implementations/src/monotonic_structures.cc) | 单调栈求下一个更大元素下标，单调队列求滑动窗口最大值。 |
 | [sorting_algorithms_collection.cc](../implementations/src/sorting_algorithms_collection.cc) | 包含冒泡、插入、选择、希尔、快速、归并、基数、计数、桶和堆排序；同时给出数组与 `vector` 版快排/归并。 |
 | [quickselect_kth.cc](../implementations/src/quickselect_kth.cc) | 基于快速排序分区的递归 Quickselect，求第 k 小元素。 |
