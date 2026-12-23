@@ -19,6 +19,30 @@ from tools.check_markdown_consistency import (
 
 
 class MarkdownConsistencyTest(unittest.TestCase):
+    def test_solution_subpages_are_not_trailing_problem_slashes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write(root, "README.md",
+                       "[solution](https://leetcode.cn/problems/two-sum/solutions/123/example)\n")
+            self.assertEqual(validate_url_style(root), [])
+            self.write(root, "README.md",
+                       "[problem](https://leetcode.cn/problems/two-sum/)\n")
+            self.assertTrue(any("不应以 / 结尾" in error
+                                for error in validate_url_style(root)))
+
+    def test_links_inside_agents_worktree_are_checked(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / ".agents" / "worktrees" / "example"
+            root.mkdir(parents=True)
+            (root / "README.md").write_text("[missing](missing.md)\n")
+            hidden = root / ".agents"
+            hidden.mkdir()
+            (hidden / "notes.md").write_text("[ignored](ignored.md)\n")
+            errors = validate_local_links(root)
+            self.assertEqual(len(errors), 1)
+            self.assertIn("missing.md", errors[0])
+            self.assertNotIn("ignored.md", errors[0])
+
     def write(self, root: Path, name: str, content: str) -> Path:
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)

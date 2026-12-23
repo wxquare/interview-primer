@@ -2,7 +2,7 @@
 
 [LeetCode 题目目录](../../leetcode/README.md) / [按来源索引](problems-by-source.md) / [按主题索引](problems-by-topic.md) / [按模式索引](problems-by-pattern.md)
 
-本索引覆盖 [leetcode/README.md](../../leetcode/README.md) 中出现的全部 LeetCode 题目，并补充仓库中尚未进入 README 题单的本地源码题。README 题单共 525 个唯一题目；仓库另有 141 个未进入 README 的本地源码题；索引另收录 0 个扩展题目，合计 666 条。README 题目没有本地源码时，题目标题直接链接到 LeetCode 原题；补充条目按仓库源码链接。
+本索引覆盖 [leetcode/README.md](../../leetcode/README.md) 中出现的全部 LeetCode 题目，并补充仓库中尚未进入 README 题单的本地源码题。README 题单共 525 个唯一题目；仓库另有 140 个未进入 README 的本地源码题；索引另收录 1 个扩展题目，合计 666 条。README 题目没有本地源码时，题目标题直接链接到 LeetCode 原题；已有源码的补充条目链接到仓库文件。
 
 ## 基础算法
 
@@ -661,7 +661,6 @@
 | LeetCode 1340 | [1340_jump_game_v.cc](../../leetcode/动态规划/1340_jump_game_v.cc) |
 | LeetCode 1376 | [1376_time_needed_to_inform_all_employees.cc](../../leetcode/搜索/1376_time_needed_to_inform_all_employees.cc) |
 | LeetCode 1377 | [1377_frog_position_after_t_seconds.cc](../../leetcode/搜索/1377_frog_position_after_t_seconds.cc) |
-| LeetCode 1380 | [1380_lucky_numbers_in_a_matrix.cc](../../leetcode/数学/1380_lucky_numbers_in_a_matrix.cc) |
 | LeetCode 1381 | [1381_design_a_stack_with_increment_operation.cc](../../leetcode/数据结构/1381_design_a_stack_with_increment_operation.cc) |
 | LeetCode 1382 | [1382_balance_a_binary_search_tree.cc](../../leetcode/图论/1382_balance_a_binary_search_tree.cc) |
 | LeetCode 1383 | [1383_maximum_performance_of_a_team.cc](../../leetcode/数据结构/1383_maximum_performance_of_a_team.cc) |
@@ -729,3 +728,9 @@
 | LeetCode 2831 | [2831_longest_equal_subarray.cc](../../leetcode/数据结构/2831_longest_equal_subarray.cc) |
 | LeetCode 2835 | [2835_minimum_operations.cc](../../leetcode/基础算法/2835_minimum_operations.cc) |
 | LeetCode 2857 | [2857_count_pairs.cc](../../leetcode/基础算法/模拟/2857_count_pairs.cc) |
+
+## 扩展题目
+
+| 题目 | 本地源码 |
+| --- | --- |
+| [1380. 矩阵中的幸运数](https://leetcode.cn/problems/lucky-numbers-in-a-matrix) | 待补 |

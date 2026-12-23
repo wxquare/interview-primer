@@ -32,6 +32,7 @@
 | 文件 | 题目/用途 | 主入口或核心类型 | 难度 |
 | --- | --- | --- | --- |
 | [cache_lru.cc](src/cache_lru.cc) | LRU 递进实现：基础、TTL、泛型 TTL、线程安全及组合版。 | `LRUCache`、`LRUCacheTTL`、`GenericLRUCacheTTL`、`ThreadSafeLRU`、`ThreadSafeLRUCacheTTL` | ★★★ |
+| [custom_comparator.cc](src/custom_comparator.cc) | 排序、优先队列与 set 的自定义比较器。 | `compareNode`、`LowerPriority` | ★★ |
 | [cache_lru.go](src/cache_lru.go) | Go LRU 递进实现：基础、TTL、泛型 TTL、线程安全及组合版。 | `LRUCache`、`LRUCacheTTL`、`GenericLRUCacheTTL`、`ThreadSafeLRU`、`ThreadSafeLRUCacheTTL` | ★★★ |
 | [cache_lfu.cc](src/cache_lfu.cc) | LFU 缓存设计。 | `LFUCache` | ★★★★ |
 | [union_find.cc](src/union_find.cc) | 并查集：连通性、合并与路径压缩。 | `UnionFind` | ★★ |
@@ -84,8 +85,8 @@
 | [lua_token_rate_limit.lua](src/lua_token_rate_limit.lua) | Redis Lua 令牌桶限流脚本。 | Redis 脚本入口 | ★★★ |
 | [read_write_locker.cc](src/read_write_locker.cc) | 读写锁实现。 | `ReadWriteLock` | ★★★ |
 | [singleton_pattern.cc](src/singleton_pattern.cc) | 线程安全单例。 | `Singleton` | ★★ |
-| [string_raii.cc](src/string_raii.cc) | 自定义字符串的资源管理。 | `CString` | ★★★ |
-| [string_raii_copy_move.cc](src/string_raii_copy_move.cc) | 自定义字符串的拷贝与移动语义练习。 | `CString` | ★★★ |
+| [string_raii.cc](src/string_raii.cc) | 自定义字符串基础版，覆盖析构、深拷贝、空值和拼接。 | `CString` | ★★★ |
+| [string_raii_copy_move.cc](src/string_raii_copy_move.cc) | 在基础版上增加 noexcept 移动构造与移动赋值，移动后源对象可复用。 | `CString` | ★★★ |
 | [visitor_pattern.cc](src/visitor_pattern.cc) | 访问者模式示例。 | `Visitor` | ★★ |
 
 ## 独立题目
@@ -245,3 +246,22 @@ Redis 限流脚本的调用方式在源码注释中；MySQL 可重入锁需由�
 ## 后续拆分边界
 
 当前无需把同一算法领域的合集强行拆成几十个小文件；这些函数共享辅助逻辑且作为复习模板更易查阅。若后续要进一步模块化，优先拆分 `lru_cache_design.cc` 中尚未独立的 `MyHashMap` 与 `SkipList`，再处理 `number_theory_algorithms.cc` 中的随机采样部分。
+
+## 字符串示例验证
+
+基础版使用析构、拷贝构造与拷贝赋值管理独占缓冲区。进阶版保留相同字段与操作，
+增加 noexcept 移动构造和移动赋值。两版均把 nullptr 当作空串，支持空值复制、
+自赋值和自拼接；进阶版移动后的源对象为空且可继续赋值和拼接。
+示例按 C 风格字符串处理，不支持内嵌空字符。
+
+以下命令在仓库根目录执行，测试直接包含示例源码，同时验证独立 main 的输出。
+
+```bash
+python3 -B -m unittest discover -s tools -p 'test_cpp_strings.py'
+CSTRING_SANITIZE=1 python3 -B -m unittest discover -s tools -p 'test_cpp_strings.py'
+CSTRING_SANITIZE=1 CSTRING_SANITIZERS=undefined python3 -B -m unittest discover -s tools -p 'test_cpp_strings.py'
+```
+
+第二条命令启用 AddressSanitizer 与 UndefinedBehaviorSanitizer，需要编译器和运行环境支持。
+2026-12-22 本机 AddressSanitizer 在运行时初始化阶段报告
+sanitizer_malloc_mac.inc:189 内部检查失败，未获得 ASan 检查结果。

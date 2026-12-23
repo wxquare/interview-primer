@@ -66,7 +66,7 @@ REQUIRED_PATHS = (
 
 def markdown_files(root: Path) -> Iterable[Path]:
     for path in root.rglob("*.md"):
-        if ".git" not in path.parts and ".agents" not in path.parts:
+        if not {".git", ".agents"}.intersection(path.relative_to(root).parts):
             yield path
 
 
@@ -345,7 +345,7 @@ def validate_url_style(root: Path) -> List[str]:
                 line,
             ):
                 errors.append(f"{path}:{line_number}:LeetCode 链接包含异常路径")
-            if re.search(r"https://leetcode\.cn/problems/[^)\s/]+/\)?", line):
+            if re.search(r"https://leetcode\.cn/problems/[^)\s/]+/(?=[)#?\s]|$)", line):
                 errors.append(f"{path}:{line_number}:LeetCode 题目链接不应以 / 结尾")
     return errors
 
