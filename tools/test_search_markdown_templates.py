@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithm-interview/templates/4-搜索.md"
+HANDBOOK = ROOT / "algorithms/04-搜索.md"
 
 HARNESS = r"""
 template <typename T>

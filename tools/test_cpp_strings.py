@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from test_cpp_templates import IMPLEMENTATION_ROOT
+from document_code import example_source
 
 COMMON = r"""
 #include <cassert>
@@ -101,13 +101,15 @@ class CppStringBehaviorTest(unittest.TestCase):
     def test_string_examples(self):
         for filename in ("string_raii.cc", "string_raii_copy_move.cc"):
             with self.subTest(filename=filename):
-                source = IMPLEMENTATION_ROOT / filename
+                code = example_source(filename)
                 driver = (
-                    '#define CSTRING_NO_MAIN\n#include "' + source.as_posix() + '"\n'
+                    "#define CSTRING_NO_MAIN\n" + code
                     + COMMON.replace("EXTRA", MOVES if "copy_move" in filename else "")
                 )
-                with tempfile.TemporaryDirectory() as directory:
+                with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parents[1] / ".agents") as directory:
                     path = Path(directory)
+                    source = path / filename
+                    source.write_text(code)
                     (path / "driver.cc").write_text(driver)
                     compiler = os.environ.get("CXX", "c++")
                     flags = ["-std=c++17", "-Wall", "-Wextra", "-Wpedantic"]

@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithm-interview/templates/5-动态规划.md"
+HANDBOOK = ROOT / "algorithms/05-动态规划.md"
 
 HARNESS = r"""
 long long bruteIndependent(const vector<int>& values, const vector<int>& parent) {

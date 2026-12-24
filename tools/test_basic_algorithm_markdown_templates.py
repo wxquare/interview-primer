@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithm-interview/templates/1-基础算法.md"
+HANDBOOK = ROOT / "algorithms/01-基础算法.md"
 
 HARNESS = r"""
 string canonicalNumber(string digits) {
@@ -25,6 +25,20 @@ int bits(int mask) {
 }
 
 int main() {
+    CoordinateCompression<int> compression({30, 10, 30, 20});
+    assert(compression.size() == 3 && compression.index(20) == 1);
+    assert(compression.value(1) == 20);
+    LinearBasis basis;
+    basis.insert(3);
+    basis.insert(5);
+    assert(basis.maxXor() == 6 && basis.representable(6) && !basis.representable(1));
+    assert(longestPalindromicSubstring("babad").size() == 3);
+    assert(longestPalindromicSubstring("").empty());
+    assert(zFunction("aaaa") == vector<int>({4, 3, 2, 1}));
+    assert(zFunction("").empty());
+    Matrix fibonacci{{1, 1}, {1, 0}};
+    assert(matrixPower(fibonacci, 5, 1000000007LL)[0][1] == 5);
+    assert(matrixPower(fibonacci, 0, 1) == Matrix(2, vector<long long>(2)));
     srand(20261223);
     mt19937 random(20261223);
     assert(!sortedTwoSum({},0) && threeSum({}).empty());

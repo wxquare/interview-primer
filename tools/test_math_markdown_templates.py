@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithm-interview/templates/3-数学.md"
+HANDBOOK = ROOT / "algorithms/03-数学.md"
 
 RANDOM_DRIVER = r"""
 vector<int> scriptedDraws;

@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithm-interview/templates/2-数据结构.md"
+HANDBOOK = ROOT / "algorithms/02-数据结构.md"
 
 HARNESS = r"""
 struct ListFixture {
@@ -462,6 +462,84 @@ int main() {
     assert(validBST(extreme));freeTree(extreme);
     assert(nearbyAlmostDuplicate({INT_MIN,INT_MAX},1,4294967295LL));
     assert(!nearbyAlmostDuplicate({INT_MIN,INT_MAX},1,4294967294LL));
+
+    // Migrated handwritten containers are checked against standard-container models.
+    HashMap chained(1); ArrayMap probed(1); map<int,int> reference;
+    for (int step = 0; step < 1000; ++step) {
+        int key = (step * 37) % 101 - 50;
+        if (step % 3 == 0) {
+            bool expected = reference.erase(key) != 0;
+            assert(chained.erase(key) == expected && probed.erase(key) == expected);
+        } else {
+            reference[key] = step;
+            chained.put(key, step); probed.put(key, step);
+        }
+        assert(chained.size() == reference.size() && probed.size() == reference.size());
+        for (int candidate = -50; candidate <= 50; ++candidate) {
+            auto it = reference.find(candidate);
+            optional<int> expected = it == reference.end() ? nullopt : optional<int>(it->second);
+            assert(chained.get(candidate) == expected && probed.get(candidate) == expected);
+        }
+    }
+    ArrayStack arrayStack; QueueStack queueStack;
+    for (int i = 0; i < 100; ++i) { arrayStack.push(i); queueStack.push(i); }
+    for (int i = 99; i >= 0; --i) {
+        assert(arrayStack.top() == i && arrayStack.pop() == i);
+        assert(queueStack.top() == i && queueStack.pop() == i);
+    }
+    bool threw = false;
+    try { arrayStack.pop(); } catch (const out_of_range&) { threw = true; }
+    assert(threw);
+    TwoStackQueue queue;
+    assert(queue.empty() && !queue.front()); queue.push(1); queue.push(2);
+    assert(queue.front() == 1 && queue.pop() == 1); queue.push(3);
+    assert(queue.pop() == 2 && queue.pop() == 3 && !queue.pop());
+    LinkedList owned;
+    owned.pushBack(1); owned.pushBack(2); owned.pushFront(0);
+    assert(owned.eraseFirst(2)); owned.pushBack(3); owned.reverse();
+    ostringstream printed; auto* previous = cout.rdbuf(printed.rdbuf()); owned.print();
+    cout.rdbuf(previous); assert(printed.str() == "3 1 0 \n");
+    assert(owned.eraseFirst(3) && owned.eraseFirst(0) && owned.eraseFirst(1));
+    assert(owned.size() == 0 && !owned.eraseFirst(1)); owned.pushBack(5); owned.clear();
+    BinarySearchTree bst;
+    for (int value : {5,3,7,2,4,6,8}) assert(bst.insert(value));
+    assert(!bst.insert(5));
+    for (int value : {5,2,7,3,4,6,8}) { assert(bst.search(value)); assert(bst.erase(value)); }
+    assert(!bst.search(5) && !bst.erase(5));
+    WordTrie checked;
+    checked.insert(""); checked.insert("apple");
+    assert(checked.search("") && checked.search("a..le") && checked.startsWith("app"));
+    threw = false;
+    try { checked.insert("Bad"); } catch (const invalid_argument&) { threw = true; }
+    assert(threw && !checked.search("bad"));
+    long long now = 100;
+    LRUCacheTTL timed(2, [&] { return now; });
+    timed.put(1,10,100); timed.put(2,20,1); assert(timed.get(2) == 20);
+    now = 101; timed.put(3,30,5);
+    assert(timed.get(1) == 10 && timed.get(2) == -1 && timed.get(3) == 30);
+    now = 102; timed.put(3,31,10); now = 106; assert(timed.get(3) == 31);
+    now = 112; assert(timed.get(3) == -1);
+    GenericLRUCacheTTL<string,string> generic(1, [&] { return now; });
+    generic.put("key","value",1); assert(generic.get("key") == "value");
+    now = 113; assert(!generic.get("key"));
+    threw = false;
+    try { generic.put("key","value",0); } catch (const invalid_argument&) { threw = true; }
+    assert(threw);
+    ThreadSafeLRU shared(64);
+    ThreadSafeLRUCacheTTL<int,int> sharedTTL(64, [] { return 0LL; });
+    vector<thread> workers;
+    for (int worker = 0; worker < 4; ++worker)
+        workers.emplace_back([&,worker] {
+            for (int i = 0; i < 16; ++i) {
+                int key = worker * 16 + i;
+                shared.put(key,key); sharedTTL.put(key,key,10);
+                assert(shared.get(key) == key && sharedTTL.get(key) == key);
+            }
+        });
+    for (auto& worker : workers) worker.join();
+    for (int key = 0; key < 64; ++key)
+        assert(shared.get(key) == key && sharedTTL.get(key) == key);
+
     cout << "Data structure handbook runtime assertions passed" << endl;
 }
 """
@@ -472,7 +550,7 @@ class DataStructureHandbookTests(unittest.TestCase):
         compiler = shutil.which("c++")
         self.assertIsNotNone(compiler, "A C++17 compiler is required")
         snippets = re.findall(r"```cpp\n(.*?)\n```", HANDBOOK.read_text(), re.S)
-        source = "#include <cassert>\n#include <climits>\n#include <iostream>\n#include <random>\n"
+        source = "#include <cassert>\n#include <climits>\n#include <iostream>\n#include <random>\n#include <thread>\n"
         source += "\n".join(snippets) + HARNESS
         temporary_root = ROOT / ".agents"
         temporary_root.mkdir(exist_ok=True)
@@ -481,7 +559,7 @@ class DataStructureHandbookTests(unittest.TestCase):
             executable = Path(directory) / "templates"
             cpp.write_text(source)
             compiled = subprocess.run(
-                [compiler, "-std=c++17", "-pedantic-errors", "-fsanitize=undefined",
+                [compiler, "-std=c++17", "-pthread", "-pedantic-errors", "-fsanitize=undefined",
                  str(cpp), "-o", str(executable)],
                 check=False, capture_output=True, text=True, timeout=60,
             )

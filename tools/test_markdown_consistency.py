@@ -54,7 +54,7 @@ class MarkdownConsistencyTest(unittest.TestCase):
             root = Path(directory)
             readme = self.write(
                 root,
-                "algorithm-interview/leetcode/README.md",
+                "algorithms/LeetCode题单.md",
                 """## 题单
 ### 1. 数组
 - [1. 两数之和](https://leetcode.cn/problems/two-sum)【哈希】
@@ -120,12 +120,12 @@ class MarkdownConsistencyTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             readme = self.write(
-                root, "algorithm-interview/leetcode/README.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
+                root, "algorithms/LeetCode题单.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
             )
-            self.write(root, "algorithm-interview/leetcode/数组/3_c.cc", "// source\n")
+            self.write(root, "src/leetcode/数组/3_c.cc", "// source\n")
             index = self.write(
                 root,
-                "algorithm-interview/guides/indexes/leetcode-problems.md",
+                "docs/indexes/LeetCode源码索引.md",
                 "| [2. B](https://leetcode.cn/problems/b) | - |\n",
             )
             errors = validate_problem_index_coverage(root, readme, index)
@@ -135,12 +135,12 @@ class MarkdownConsistencyTest(unittest.TestCase):
     def test_index_source_link_must_match_row_problem_id(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            self.write(root, "algorithm-interview/leetcode/数组/2_wrong.cc", "// source\n")
+            self.write(root, "src/leetcode/数组/2_wrong.cc", "// source\n")
             index = self.write(
                 root,
-                "algorithm-interview/guides/indexes/leetcode-problems.md",
+                "docs/indexes/LeetCode源码索引.md",
                 "| [1. A](https://leetcode.cn/problems/a) | "
-                "[2_wrong.cc](../../leetcode/数组/2_wrong.cc) |\n",
+                "[2_wrong.cc](../../src/leetcode/数组/2_wrong.cc) |\n",
             )
             errors = validate_index_source_identity(root, index)
             self.assertTrue(any("题号与源码文件名不一致" in error for error in errors))
@@ -149,13 +149,11 @@ class MarkdownConsistencyTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             readme = self.write(
-                root, "algorithm-interview/leetcode/README.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
+                root, "algorithms/LeetCode题单.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
             )
-            self.write(root, "algorithm-interview/leetcode/数组/1_a.cc", "// source\n")
-            self.write(root, "algorithm-interview/leetcode/数组/2_b.sql", "-- source\n")
-            self.write(root, "algorithm-interview/剑指offer/src/offer1_a.cc", "// source\n")
-            self.write(root, "algorithm-interview/implementations/src/example.go", "package main\n")
-            self.write(root, "algorithm-interview/implementations/src/concurrency.go", "package main\n")
+            self.write(root, "src/leetcode/数组/1_a.cc", "// source\n")
+            self.write(root, "src/leetcode/数组/2_b.sql", "-- source\n")
+            self.write(root, "src/sword-offer/offer1_a.cc", "// source\n")
             statistics = repository_statistics(root, readme)
             self.assertEqual(statistics.leetcode_sources, 2)
             self.assertEqual(statistics.readme_problems, 1)
@@ -166,13 +164,13 @@ class MarkdownConsistencyTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             readme = self.write(
-                root, "algorithm-interview/leetcode/README.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
+                root, "algorithms/LeetCode题单.md", "- [1. A](https://leetcode.cn/problems/a)【a】\n"
             )
-            self.write(root, "algorithm-interview/leetcode/数组/1_a.cc", "// source\n")
+            self.write(root, "src/leetcode/数组/1_a.cc", "// source\n")
             self.write(root, "README.md", "- LeetCode：99 个源码文件，覆盖 C++。\n")
             self.write(
                 root,
-                "algorithm-interview/guides/indexes/leetcode-problems.md",
+                "docs/indexes/LeetCode源码索引.md",
                 "README 题单共 99 个唯一题目；仓库另有 99 个本地源码题，合计 198 条。\n",
             )
             errors = validate_documented_statistics(root, readme)
@@ -184,7 +182,7 @@ class MarkdownConsistencyTest(unittest.TestCase):
             root = Path(directory)
             self.write(
                 root,
-                "algorithm-interview/guides/indexes/problems-by-topic.md",
+                "docs/indexes/按主题索引.md",
                 "| Problem | Difficulty | Pattern | Key idea | Source | Review |\n"
                 "| --- | --- | --- | --- | --- | --- |\n"
                 "| 1. 两数之和 | Easy | 哈希 | 记录补数 | source.cc | `new` |\n",
@@ -197,7 +195,7 @@ class MarkdownConsistencyTest(unittest.TestCase):
             root = Path(directory)
             self.write(
                 root,
-                "algorithm-interview/guides/indexes/problems-by-topic.md",
+                "docs/indexes/按主题索引.md",
                 "个人记录可以在本地使用 `review` 状态。\n",
             )
             self.assertEqual(
@@ -216,18 +214,38 @@ class MarkdownConsistencyTest(unittest.TestCase):
                 "图论",
                 "模拟",
             ):
-                (root / "algorithm-interview/leetcode" / name).mkdir(parents=True)
-            self.write(root, "algorithm-interview/templates/6-基本算法.md", "# 基本算法\n")
+                (root / "src/leetcode" / name).mkdir(parents=True)
+            self.write(root, "algorithms/6-基本算法.md", "# 基本算法\n")
             errors = validate_taxonomy_structure(root)
             self.assertTrue(any("一级分类目录" in error for error in errors))
             self.assertTrue(any("模板文件" in error for error in errors))
+
+    def test_taxonomy_accepts_migrated_lists_and_rejects_unexpected_templates(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            templates = (
+                "01-基础算法.md", "02-数据结构.md", "03-数学.md", "04-搜索.md",
+                "05-动态规划.md", "06-图论.md", "07-智力与逻辑.md",
+                "08-并发与同步.md", "09-业务实现与工程工具.md",
+                "LeetCode-Top100.md", "LeetCode-Top300.md",
+                "LeetCode题单.md", "剑指Offer题单.md",
+            )
+            for filename in templates:
+                self.write(root, f"algorithms/{filename}", "# 文档\n")
+            headings = ("基础算法", "数据结构", "数学", "搜索", "动态规划", "图论", "智力与逻辑", "并发与同步")
+            self.write(root, "algorithms/LeetCode题单.md", "".join(
+                f"## {index}. {name}\n" for index, name in enumerate(headings, 1)
+            ))
+            self.assertEqual(validate_taxonomy_structure(root), [])
+            self.write(root, "algorithms/unexpected.md", "# 意外文档\n")
+            self.assertTrue(any("模板文件" in error for error in validate_taxonomy_structure(root)))
 
     def test_taxonomy_rejects_readme_heading_order(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             self.write(
                 root,
-                "algorithm-interview/leetcode/README.md",
+                "algorithms/LeetCode题单.md",
                 "## 1. 数据结构\n## 2. 基础算法\n## 3. 数学\n"
                 "## 4. 搜索\n## 5. 动态规划\n## 6. 图论\n",
             )
@@ -237,32 +255,30 @@ class MarkdownConsistencyTest(unittest.TestCase):
     def test_numbered_template_title_must_match_filename(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            self.write(root, "algorithm-interview/templates/1-基础算法.md", "# 基本算法专题复习手册\n")
+            self.write(root, "algorithms/01-基础算法.md", "# 基本算法专题复习手册\n")
             errors = validate_template_titles(root)
             self.assertTrue(any("一级标题" in error for error in errors))
 
     def test_required_paths_report_missing_new_domain_roots(self):
         with tempfile.TemporaryDirectory() as directory:
             errors = validate_required_paths(Path(directory))
-            self.assertTrue(any("algorithm-interview/README.md" in error for error in errors))
-            self.assertTrue(any("system-design-interview/README.md" in error for error in errors))
+            self.assertTrue(any("algorithms/README.md" in error for error in errors))
+            self.assertTrue(any("system-design/README.md" in error for error in errors))
 
     def test_required_paths_pass_for_new_domain_roots(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             required = (
                 "README.md",
-                "algorithm-interview/README.md",
-                "algorithm-interview/leetcode/README.md",
-                "algorithm-interview/guides/indexes/leetcode-problems.md",
-                "algorithm-interview/implementations/README.md",
-                "algorithm-interview/implementations/src",
-                "algorithm-interview/templates",
-                "system-design-interview/README.md",
-                "system-design-interview/question-bank/backend-1000-foundations.md",
-                "system-design-interview/question-bank/system-design-ecommerce-180.md",
-                "system-design-interview/question-bank/system-design-general-100.md",
-                "system-design-interview/question-bank/ai-agent-engineering.md",
+                "algorithms/README.md",
+                "algorithms/LeetCode题单.md",
+                "docs/indexes/LeetCode源码索引.md",
+                "algorithms",
+                "system-design/README.md",
+                "system-design/01-后端基础.md",
+                "system-design/03-电商系统设计.md",
+                "system-design/02-通用系统设计.md",
+                "system-design/04-AI与Agent工程.md",
             )
             for name in required:
                 path = root / name

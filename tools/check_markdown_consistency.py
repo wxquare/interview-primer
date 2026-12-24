@@ -21,10 +21,10 @@ INDEX_PROBLEM = re.compile(r"^\| (?:\[(\d+)\.|LeetCode (\d+)\b|(\d+)\.)")
 LOCAL_PROBLEM = re.compile(r"^(\d+)_.*\.(?:cc|go|lua|py|sql)$")
 SOURCE_SUFFIXES = {".cc", ".go", ".hpp", ".lua", ".py", ".sql"}
 PUBLIC_PROBLEM_INDEXES = (
-    "problems-by-topic.md",
-    "problems-by-pattern.md",
-    "problems-by-difficulty.md",
-    "problems-by-source.md",
+    "按主题索引.md",
+    "按模式索引.md",
+    "按难度索引.md",
+    "按来源索引.md",
 )
 CANONICAL_CATEGORIES = (
     "基础算法",
@@ -35,28 +35,26 @@ CANONICAL_CATEGORIES = (
     "图论",
 )
 CANONICAL_TEMPLATES = tuple(
-    f"{index}-{name}.md"
+    f"{index:02d}-{name}.md"
     for index, name in enumerate(CANONICAL_CATEGORIES, 1)
 )
-ALGORITHM_ROOT = Path("algorithm-interview")
-LEETCODE_ROOT = ALGORITHM_ROOT / "leetcode"
-TEMPLATE_ROOT = ALGORITHM_ROOT / "templates"
-INDEX_ROOT = ALGORITHM_ROOT / "guides" / "indexes"
-IMPLEMENTATION_ROOT = ALGORITHM_ROOT / "implementations"
-SYSTEM_DESIGN_ROOT = Path("system-design-interview")
+ALGORITHM_ROOT = Path("algorithms")
+LEETCODE_ROOT = Path("src/leetcode")
+PROBLEM_LIST = ALGORITHM_ROOT / "LeetCode题单.md"
+TEMPLATE_ROOT = ALGORITHM_ROOT
+INDEX_ROOT = Path("docs/indexes")
+SYSTEM_DESIGN_ROOT = Path("system-design")
 REQUIRED_PATHS = (
     Path("README.md"),
     ALGORITHM_ROOT / "README.md",
-    LEETCODE_ROOT / "README.md",
-    INDEX_ROOT / "leetcode-problems.md",
-    IMPLEMENTATION_ROOT / "README.md",
-    IMPLEMENTATION_ROOT / "src",
+    PROBLEM_LIST,
+    INDEX_ROOT / "LeetCode源码索引.md",
     TEMPLATE_ROOT,
     SYSTEM_DESIGN_ROOT / "README.md",
-    SYSTEM_DESIGN_ROOT / "question-bank" / "backend-1000-foundations.md",
-    SYSTEM_DESIGN_ROOT / "question-bank" / "system-design-ecommerce-180.md",
-    SYSTEM_DESIGN_ROOT / "question-bank" / "system-design-general-100.md",
-    SYSTEM_DESIGN_ROOT / "question-bank" / "ai-agent-engineering.md",
+    SYSTEM_DESIGN_ROOT / "01-后端基础.md",
+    SYSTEM_DESIGN_ROOT / "03-电商系统设计.md",
+    SYSTEM_DESIGN_ROOT / "02-通用系统设计.md",
+    SYSTEM_DESIGN_ROOT / "04-AI与Agent工程.md",
 )
 
 
@@ -157,7 +155,6 @@ class RepositoryStatistics:
     leetcode_sources: int
     leetcode_languages: tuple[str, ...]
     offer_sources: int
-    other_sources: int
     readme_problems: int
     local_only_problems: int
     index_only_problems: int
@@ -190,14 +187,13 @@ def repository_statistics(root: Path, readme: Path) -> RepositoryStatistics:
     )
     readme_ids = set(extract_problem_counts(readme))
     local_ids = extract_local_problem_ids(root)
-    index_path = root / INDEX_ROOT / "leetcode-problems.md"
+    index_path = root / INDEX_ROOT / "LeetCode源码索引.md"
     index_ids = extract_index_problem_ids(index_path) if index_path.exists() else set()
     expected_ids = readme_ids | local_ids
     return RepositoryStatistics(
         leetcode_sources=len(leetcode_sources),
         leetcode_languages=languages,
-        offer_sources=len(_source_files(root / ALGORITHM_ROOT / "剑指offer")),
-        other_sources=len(_source_files(root / IMPLEMENTATION_ROOT)),
+        offer_sources=len(_source_files(root / "src/sword-offer")),
         readme_problems=len(readme_ids),
         local_only_problems=len(local_ids - readme_ids),
         index_only_problems=len(index_ids - expected_ids),
@@ -208,7 +204,7 @@ def repository_statistics(root: Path, readme: Path) -> RepositoryStatistics:
 def validate_documented_statistics(root: Path, readme: Path) -> List[str]:
     statistics = repository_statistics(root, readme)
     errors: List[str] = []
-    index = root / INDEX_ROOT / "leetcode-problems.md"
+    index = root / INDEX_ROOT / "LeetCode源码索引.md"
     index_text = index.read_text(encoding="utf-8") if index.exists() else ""
     expected_index = (
         f"README 题单共 {statistics.readme_problems} 个唯一题目；仓库另有 "
@@ -384,7 +380,11 @@ def validate_taxonomy_structure(root: Path) -> List[str]:
 
     template_root = root / TEMPLATE_ROOT
     if template_root.exists():
-        expected_templates = set(CANONICAL_TEMPLATES) | {"7-智力与逻辑.md", "8-并发与同步.md"}
+        expected_templates = set(CANONICAL_TEMPLATES) | {
+            "07-智力与逻辑.md", "08-并发与同步.md", "09-业务实现与工程工具.md",
+            "LeetCode-Top100.md", "LeetCode-Top300.md",
+            "LeetCode题单.md", "剑指Offer题单.md",
+        }
         actual_templates = {
             path.name
             for path in template_root.glob("*.md")
@@ -396,7 +396,7 @@ def validate_taxonomy_structure(root: Path) -> List[str]:
                 f"期望 {sorted(expected_templates)}"
             )
 
-    readme = leetcode_root / "README.md"
+    readme = root / PROBLEM_LIST
     if readme.exists():
         headings = []
         for _, line in lines_without_code(readme):
@@ -448,8 +448,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     args = parser.parse_args(argv)
 
     root = args.root.resolve()
-    readme = (args.readme or root / LEETCODE_ROOT / "README.md").resolve()
-    index = root / INDEX_ROOT / "leetcode-problems.md"
+    readme = (args.readme or root / PROBLEM_LIST).resolve()
+    index = root / INDEX_ROOT / "LeetCode源码索引.md"
     baseline = args.baseline.resolve() if args.baseline else None
     errors = []
     errors.extend(validate_required_paths(root))
