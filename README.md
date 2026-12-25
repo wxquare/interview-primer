@@ -22,7 +22,7 @@
 可将需要的代码块保存到 `.agents/` 后运行；也可直接运行从文档提取代码的测试：
 
 ```bash
-python3 -B -m unittest discover -s tools -p 'test_cpp_strings.py'
+python3 -B -m unittest discover -s tools -p 'test_cpp_templates.py'
 ```
 
 更多示例见[手撕代码与算法实现](docs/indexes/专题模板索引.md)，测试命令与覆盖范围见[示例验证说明](docs/示例验证.md)。

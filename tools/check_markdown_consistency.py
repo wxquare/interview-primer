@@ -403,7 +403,7 @@ def validate_taxonomy_structure(root: Path) -> List[str]:
             match = re.match(r"^## (\d+)\. (.+)$", line)
             if match:
                 headings.append((int(match.group(1)), match.group(2)))
-        expected_headings = list(enumerate((*CANONICAL_CATEGORIES, "智力与逻辑", "并发与同步"), 1))
+        expected_headings = list(enumerate((*CANONICAL_CATEGORIES, "智力与逻辑", "并发与同步", "业务实现与工程工具"), 1))
         if headings != expected_headings:
             errors.append(
                 f"{readme}:README 主分类不一致：实际 {headings}，"

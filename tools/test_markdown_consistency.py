@@ -232,7 +232,7 @@ class MarkdownConsistencyTest(unittest.TestCase):
             )
             for filename in templates:
                 self.write(root, f"algorithms/{filename}", "# 文档\n")
-            headings = ("基础算法", "数据结构", "数学", "搜索", "动态规划", "图论", "智力与逻辑", "并发与同步")
+            headings = ("基础算法", "数据结构", "数学", "搜索", "动态规划", "图论", "智力与逻辑", "并发与同步", "业务实现与工程工具")
             self.write(root, "algorithms/LeetCode题单.md", "".join(
                 f"## {index}. {name}\n" for index, name in enumerate(headings, 1)
             ))

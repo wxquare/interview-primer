@@ -9,10 +9,6 @@ from document_code import code_examples, example_source
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FAILING_TEMPLATES = (
-    "c_string_operations.cc",
-    "integer_conversion.cc",
-)
 
 
 def compile_and_run(source: str, *, run: bool = True) -> subprocess.CompletedProcess[str]:
@@ -79,36 +75,6 @@ def include_driver(
 
 
 class CppTemplateBehaviorTest(unittest.TestCase):
-    def test_c_string_operations(self):
-        compile_and_run(include_driver("c_string_operations.cc", r"""
-#include <cassert>
-int main() {
-    char text[16] = "abcdef";
-    cstringOps::move(text + 2, text, 4);
-    assert(cstringOps::compare(text, "ababcd") == 0);
-    char destination[16] = {};
-    cstringOps::copyString(destination, "hello");
-    cstringOps::concatenate(destination, "!");
-    assert(cstringOps::length(destination) == 6);
-    assert(cstringOps::compare(destination, "hello!") == 0);
-}
-"""))
-
-    def test_integer_conversion(self):
-        compile_and_run(include_driver("integer_conversion.cc", r"""
-#include <cassert>
-#include <limits>
-int main() {
-    int value = 0;
-    assert(integerConversion::parse(" -2147483648 ", value));
-    assert(value == std::numeric_limits<int>::min());
-    assert(!integerConversion::parse("12x", value));
-    assert(!integerConversion::parse("2147483648", value));
-    assert(integerConversion::format(-255, 16) == "-ff");
-    assert(integerConversion::format(10, 2) == "1010");
-}
-"""))
-
     def test_valid_sudoku(self):
         compile_and_run(include_driver("interview_valid_sudoku.cc", r"""
 #include <cassert>

@@ -1,16 +1,23 @@
-"""Extract independently named examples from the business handbook."""
+"""Extract independently named examples from business and system design documents."""
 
 from pathlib import Path
 import re
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HANDBOOK = ROOT / "algorithms/09-业务实现与工程工具.md"
+EXAMPLE_DOCUMENTS = (
+    ROOT / "algorithms/09-业务实现与工程工具.md",
+    ROOT / "system-design/02-通用系统设计.md",
+)
 
 
 def code_examples():
     pattern = r"<!-- implementation: ([^\n]+) -->\s*```(\w+)\n(.*?)\n```"
-    matches = re.findall(pattern, HANDBOOK.read_text(encoding="utf-8"), re.S)
+    matches = [
+        match
+        for path in EXAMPLE_DOCUMENTS
+        for match in re.findall(pattern, path.read_text(encoding="utf-8"), re.S)
+    ]
     examples = {}
     for filename, language, source in matches:
         if filename in examples:

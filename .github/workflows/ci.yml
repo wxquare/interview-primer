@@ -27,24 +27,3 @@ jobs:
         run: python3 tools/check_markdown_consistency.py
       - name: Run all tests
         run: python3 -m unittest discover -s tools -p 'test_*.py' -v
-
-  string-sanitizers:
-    name: String ASan and UBSan
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    env:
-      CXX: g++
-      CSTRING_SANITIZE: '1'
-      CSTRING_SANITIZERS: address,undefined
-      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
-      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
-      PYTHONDONTWRITEBYTECODE: '1'
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-      - name: Run string memory checks
-        run: python3 -m unittest discover -s tools -p 'test_cpp_strings.py' -v

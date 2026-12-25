@@ -33,3 +33,5 @@ output.pdf
 *.log
 .vscode/
 /main.go
+/main.cc
+/main.lua
